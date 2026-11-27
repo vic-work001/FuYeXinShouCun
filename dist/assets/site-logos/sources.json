@@ -1,0 +1,287 @@
+{
+  "LinkedIn": {
+    "path": "assets/site-logos/linkedin-com.ico",
+    "source": "https://www.linkedin.com/favicon.ico",
+    "homepage": "https://www.linkedin.com/"
+  },
+  "Freelancer": {
+    "path": "assets/site-logos/freelancer-com.ico",
+    "source": "https://www.freelancer.com/favicon.ico",
+    "homepage": "https://www.freelancer.com/"
+  },
+  "圆领": {
+    "path": "assets/site-logos/yuanling-com.png",
+    "source": "https://www.yuanling.com/logo.png",
+    "homepage": "https://www.yuanling.com/"
+  },
+  "猪八戒网": {
+    "path": "assets/site-logos/zbj-com.ico",
+    "source": "https://s.zbjimg.com/img/favicon.ico",
+    "homepage": "https://www.zbj.com/"
+  },
+  "Upwork": {
+    "path": "assets/site-logos/upwork-com.ico",
+    "source": "https://www.upwork.com/favicon.ico",
+    "homepage": "https://www.upwork.com/"
+  },
+  "Fiverr": {
+    "path": "assets/site-logos/fiverr-com.png",
+    "source": "https://fiverr-res.cloudinary.com/npm-assets/layout-service/favicon.59f6a31.ico",
+    "homepage": "https://www.fiverr.com/"
+  },
+  "Toptal": {
+    "path": "assets/site-logos/toptal-com.ico",
+    "source": "https://www.toptal.com/favicon.ico",
+    "homepage": "https://www.toptal.com/"
+  },
+  "Contra": {
+    "path": "assets/site-logos/contra-com.png",
+    "source": "data:image/png;base64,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",
+    "homepage": "https://contra.com/"
+  },
+  "Dribbble": null,
+  "电鸭社区": {
+    "path": "assets/site-logos/eleduck-com.png",
+    "source": "https://eleduck.com/static/favicon.ico",
+    "homepage": "https://eleduck.com/"
+  },
+  "远程.work": {
+    "path": "assets/site-logos/yuancheng-work.png",
+    "source": "https://yuancheng.work/wp-content/themes/yuancheng/assets/img/icons/apple-touch-icon.png",
+    "homepage": "https://yuancheng.work/"
+  },
+  "We Work Remotely": {
+    "path": "assets/site-logos/weworkremotely-com.ico",
+    "source": "https://weworkremotely.com/favicon.ico",
+    "homepage": "https://weworkremotely.com/"
+  },
+  "Remote OK": {
+    "path": "assets/site-logos/remoteok-com.png",
+    "source": "https://remoteok.com/assets/favicon-32x32.png?1756575589",
+    "homepage": "https://remoteok.com/"
+  },
+  "Remotive": {
+    "path": "assets/site-logos/remotive-com.ico",
+    "source": "https://remotive.com/remotive_website_layout/static/src/img/favicon.ico",
+    "homepage": "https://remotive.com/"
+  },
+  "Wellfound": {
+    "path": "assets/site-logos/wellfound-com.ico",
+    "source": "https://reach.wellfound.com/assets/favicon-e42a577e2f467509d228c4411d236f4e8b3085565860374f06710f3fffab4808.ico",
+    "homepage": "https://wellfound.com/"
+  },
+  "FlexJobs": {
+    "path": "assets/site-logos/flexjobs-com.png",
+    "source": "https://www.flexjobs.com/favicon.ico",
+    "homepage": "https://www.flexjobs.com/"
+  },
+  "BOSS直聘": {
+    "path": "assets/site-logos/zhipin-com.ico",
+    "source": "https://static.zhipin.com/favicon.ico",
+    "homepage": "https://www.zhipin.com/"
+  },
+  "智联招聘": {
+    "path": "assets/site-logos/zhaopin-com.ico",
+    "source": "https://common-bucket.zhaopin.cn/img/zhilian-ico/zhilian-ico-1.0.0.png",
+    "homepage": "https://www.zhaopin.com/"
+  },
+  "前程无忧": {
+    "path": "assets/site-logos/51job-com.png",
+    "source": "https://fecdn.51jobcdn.com/fe/public/icons/favicon51.ico",
+    "homepage": "https://www.51job.com/"
+  },
+  "猎聘": {
+    "path": "assets/site-logos/liepin-com.ico",
+    "source": "https://concat.lietou-static.com/fe-www-pc/v6/static/images/favicon.371e30de.ico",
+    "homepage": "https://www.liepin.com/"
+  },
+  "拉勾招聘": null,
+  "实习僧": {
+    "path": "assets/site-logos/shixiseng-com.ico",
+    "source": "https://sxsimg.xiaoyuanzhao.com/static/img/favicon.ico",
+    "homepage": "https://www.shixiseng.com/"
+  },
+  "应届生求职网": {
+    "path": "assets/site-logos/yingjiesheng-com.ico",
+    "source": "https://img01.51jobcdn.com/im/yjs/logo_arc.ico",
+    "homepage": "https://www.yingjiesheng.com/"
+  },
+  "国聘": {
+    "path": "assets/site-logos/iguopin-com.png",
+    "source": "https://www.iguopin.com/logo192.png",
+    "homepage": "https://www.iguopin.com/"
+  },
+  "国家大学生就业服务平台": {
+    "path": "assets/site-logos/ncss-cn.ico",
+    "source": "https://t3.chei.com.cn/ncss/favicon.ico",
+    "homepage": "https://www.ncss.cn/"
+  },
+  "V2EX酷工作": {
+    "path": "assets/site-logos/v2ex-com.png",
+    "source": "https://www.v2ex.com/favicon.ico",
+    "homepage": "https://www.v2ex.com/go/jobs"
+  },
+  "脉脉": {
+    "path": "assets/site-logos/maimai-cn.ico",
+    "source": "https://maimai.cn/n/platform/favicon.ico",
+    "homepage": "https://maimai.cn/"
+  },
+  "豆瓣小组": {
+    "path": "assets/site-logos/douban-com.ico",
+    "source": "https://www.douban.com/favicon.ico",
+    "homepage": "https://www.douban.com/group/"
+  },
+  "OneForma": {
+    "path": "assets/site-logos/oneforma-com.png",
+    "source": "https://www.oneforma.com/app/uploads/2026/06/oneforma-fmark-150x150.png",
+    "homepage": "https://www.oneforma.com/"
+  },
+  "Toloka / Mindrift": {
+    "path": "assets/site-logos/toloka-ai.svg",
+    "source": "https://framerusercontent.com/images/2lNh6PMZDfBGICVDjVwrhPOg.svg",
+    "homepage": "https://toloka.ai/get-started"
+  },
+  "MTurk": {
+    "path": "assets/site-logos/mturk-com.ico",
+    "source": "https://www.mturk.com/assets/images/favicon.ico",
+    "homepage": "https://www.mturk.com/"
+  },
+  "Swagbucks": {
+    "path": "assets/site-logos/swagbucks-com.ico",
+    "source": "https://www.swagbucks.com/favicon.ico",
+    "homepage": "https://www.swagbucks.com/"
+  },
+  "程序员客栈": {
+    "path": "assets/site-logos/proginn-com.png",
+    "source": "https://stacdn.proginn.com/favicon_new.ico",
+    "homepage": "https://www.proginn.com/"
+  },
+  "实现网": {
+    "path": "assets/site-logos/shixian-com.ico",
+    "source": "https://shixian.com/assets/favicon-d7e1bd3ff5eeeb7edaf14ccaa86e3c8146757bf9e0cf7b4fa729dc581d160096.ico",
+    "homepage": "https://shixian.com/jobs"
+  },
+  "猿急送": {
+    "path": "assets/site-logos/yuanjisong-com.ico",
+    "source": "https://www.yuanjisong.com/favicon.ico",
+    "homepage": "https://www.yuanjisong.com/"
+  },
+  "米画师": {
+    "path": "assets/site-logos/mihuashi-com.ico",
+    "source": "https://js-assets.mihuashi.com/mhs-assets/legacy/favicon.ico",
+    "homepage": "https://www.mihuashi.com/"
+  },
+  "千图网": {
+    "path": "assets/site-logos/58pic-com.ico",
+    "source": "https://www.58pic.com/favicon.ico",
+    "homepage": "https://www.58pic.com/"
+  },
+  "汇图网": {
+    "path": "assets/site-logos/huitu-com.ico",
+    "source": "https://www.huitu.com/fav.ico",
+    "homepage": "https://www.huitu.com/"
+  },
+  "视觉中国供稿人": null,
+  "站酷海洛": {
+    "path": "assets/site-logos/hellorf-com.ico",
+    "source": "https://public-static.hellorf.com/favicon.ico",
+    "homepage": "https://www.hellorf.com/"
+  },
+  "图虫": {
+    "path": "assets/site-logos/tuchong-com.ico",
+    "source": "https://static-prod.ituchong.com/tc-common-fe-static/images/tuchong_pc/favicon.ico",
+    "homepage": "https://tuchong.com/"
+  },
+  "光厂": {
+    "path": "assets/site-logos/vjshi-com.png",
+    "source": "https://www.vjshi.com/favicon.ico",
+    "homepage": "https://www.vjshi.com/"
+  },
+  "小米主题设计师站": null,
+  "微信公众平台": {
+    "path": "assets/site-logos/mp-weixin-qq-com.png",
+    "source": "https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico",
+    "homepage": "https://mp.weixin.qq.com/"
+  },
+  "头条号": {
+    "path": "assets/site-logos/mp-toutiao-com.png",
+    "source": "https://sf1-cdn-tos.toutiaostatic.com/obj/ttfe/pgcfe/sz/mp_logo.png",
+    "homepage": "https://mp.toutiao.com/"
+  },
+  "百家号": {
+    "path": "assets/site-logos/baijiahao-baidu-com.ico",
+    "source": "https://bjhstatic.cdn.bcebos.com/favicon.ico",
+    "homepage": "https://baijiahao.baidu.com/"
+  },
+  "知乎（含盐选创作）": {
+    "path": "assets/site-logos/zhihu-com.ico",
+    "source": "https://static.zhihu.com/heifetz/favicon.ico",
+    "homepage": "https://www.zhihu.com/"
+  },
+  "起点中文网": {
+    "path": "assets/site-logos/qidian-com.ico",
+    "source": "https://www.qidian.com/favicon.ico",
+    "homepage": "https://www.qidian.com/"
+  },
+  "番茄小说": {
+    "path": "assets/site-logos/fanqienovel-com.png",
+    "source": "https://p1-tt.byteimg.com/origin/novel-static/a3621391ca2e537045168afda6722ee9",
+    "homepage": "https://fanqienovel.com/"
+  },
+  "晋江文学城": {
+    "path": "assets/site-logos/jjwxc-net.ico",
+    "source": "https://www.jjwxc.net/favicon.ico",
+    "homepage": "https://www.jjwxc.net/"
+  },
+  "七猫中文网": {
+    "path": "assets/site-logos/qimao-com.ico",
+    "source": "https://cdn-front.qimao.com/global/static/images/favicon2022.ico",
+    "homepage": "https://www.qimao.com/"
+  },
+  "17K作者中心": {
+    "path": "assets/site-logos/author-17k-com.ico",
+    "source": "https://author.17k.com/favicon.ico",
+    "homepage": "https://author.17k.com/information/index.html"
+  },
+  "喜马拉雅有声制作": {
+    "path": "assets/site-logos/a-ximalaya-com.png",
+    "source": "https://s1.xmcdn.com/yx/quick-upload/last/build/favicon.ico",
+    "homepage": "https://a.ximalaya.com/"
+  },
+  "配音圈": {
+    "path": "assets/site-logos/peiyinquan-com.png",
+    "source": "https://www.peiyinquan.com/logo.png",
+    "homepage": "https://www.peiyinquan.com/home"
+  },
+  "猫耳FM": {
+    "path": "assets/site-logos/missevan-com.ico",
+    "source": "https://s1.maoercdn.com/assets/images/index/favicon.ico",
+    "homepage": "https://www.missevan.com/"
+  },
+  "哔哩哔哩创作中心": {
+    "path": "assets/site-logos/member-bilibili-com.ico",
+    "source": "https://static.hdslb.com/images/favicon.ico",
+    "homepage": "https://member.bilibili.com/"
+  },
+  "虎牙直播": {
+    "path": "assets/site-logos/huya-com.png",
+    "source": "https://www.huya.com/favicon.ico",
+    "homepage": "https://www.huya.com/"
+  },
+  "斗鱼直播": {
+    "path": "assets/site-logos/douyu-com.ico",
+    "source": "https://www.douyu.com/favicon.ico",
+    "homepage": "https://www.douyu.com/"
+  },
+  "淘宝联盟": null,
+  "京东联盟": {
+    "path": "assets/site-logos/union-jd-com.ico",
+    "source": "https://www.jd.com/favicon.ico",
+    "homepage": "https://union.jd.com/"
+  },
+  "美团联盟": {
+    "path": "assets/site-logos/union-meituan-com.png",
+    "source": "https://p0.meituan.net/travelcube/ba8ffd9e91ba069f1d6cd352cd5b9e93803.png",
+    "homepage": "https://union.meituan.com/"
+  }
+}
