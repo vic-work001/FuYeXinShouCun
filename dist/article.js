@@ -11,3 +11,5 @@ if(!article){document.querySelector('#article-title').textContent='暂未找到�
  }
  const related=document.querySelector('#related');const group=article.source?.split('/')[0];const entries=Object.entries(routeArticles).filter(([key,a])=>key!==id&&a.source?.split('/')[0]===group).slice(0,3);if(entries.length){const h=document.createElement('h2');h.textContent='继续读';related.append(h);for(const [key,a] of entries){const link=document.createElement('a');link.href='article.html?id='+key;link.textContent=a.title+' →';related.append(link)}}
 }
+
+const fromNode=Number(new URLSearchParams(location.search).get('node'));if(Number.isInteger(fromNode)&&fromNode>=1&&fromNode<=27){const back=document.querySelector('.article-breadcrumb a');back.href='learning.html#node='+fromNode+'&tab=method';back.textContent='← 回到刚才的问题';document.querySelectorAll('#related a').forEach(a=>a.href+='&node='+fromNode)}
