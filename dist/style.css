@@ -103,3 +103,8 @@ dialog{position:fixed!important;inset:0;margin:auto;max-height:calc(100dvh - 48p
 @media(min-width:1000px){header,footer{max-width:1510px}main{max-width:1510px;padding-left:32px;padding-right:32px}#resources{max-width:1440px}.rest{max-width:1440px}.resource-layout{grid-template-columns:145px minmax(0,1fr);gap:24px}.resource-layout .card .links,.resource-layout .card:last-child .links{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .resource strong{display:block;position:relative;padding-right:19px;overflow-wrap:anywhere}.resource strong:after{position:absolute;right:0;top:0;margin:0}.resource strong .site-logo{display:inline-block;vertical-align:middle;margin-right:7px}.resource strong .tag{display:inline-block;margin-left:5px}.resource:focus-visible{outline:none}.card:focus:not(:focus-visible),.cards:focus:not(:focus-visible){outline:none}
 
+
+/* Homepage address: readable secondary brand line. */
+.brand small.brand-domain{display:flex;align-items:center;gap:6px;width:max-content;margin-top:4px;color:#526c39;font:650 15px/1.25 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.2px}
+.brand-domain:before{content:'';display:block;flex:none;width:5px;height:5px;background:#839958;box-shadow:2px 2px 0 #dce5c7}
+@media(max-width:760px){.brand small.brand-domain{font-size:13px;line-height:1.25;margin-top:4px;gap:5px}.brand-domain:before{width:4px;height:4px}}

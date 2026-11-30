@@ -36,3 +36,8 @@
 /* Number badges sit in the corner so the artwork keeps its complete silhouette. */
 @media(min-width:761px){#journey-map{padding-top:8px;padding-bottom:8px}#journey-map:before{top:28px}#journey-map .map-stop{padding:13px 8px 15px}.stage-step{position:absolute;left:12px;top:12px;margin:0;width:24px;height:20px}#journey-map .landmark{width:104px;height:130px;margin:0 0 5px}#journey-map .map-stop strong{font-size:18px}.stage-description{margin-top:5px;font-size:12px}}
 @media(max-width:760px){#journey-map{align-items:stretch}#journey-map .map-stop{justify-content:flex-start}#journey-map .landmark{height:70px}#journey-map .map-stop strong{min-height:36px;display:flex;align-items:center;justify-content:center}}
+
+.article-directory-link{display:flex;flex:none;align-items:center;justify-content:center;gap:18px;padding:12px 17px;border:1px solid #bac9a0;background:#edf1df;color:#50683a;font-size:14px;font-weight:600;white-space:nowrap;box-shadow:3px 3px 0 #dce3cb}
+.article-directory-link:hover{background:#dfe9c8;border-color:#7e965b}.article-directory-link span{font-size:17px;color:#83956a}
+@media(max-width:1100px){.reading-heading{flex-direction:row;align-items:center;gap:16px}.reading-heading>div{min-width:0}}
+@media(max-width:760px){.reading-heading{flex-wrap:wrap;gap:12px}.reading-heading>div{width:100%}.article-directory-link{font-size:12px;padding:8px 12px;gap:12px;box-shadow:2px 2px 0 #dce3cb}}
