@@ -7,3 +7,32 @@
 .search-platforms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:28px}.search-platforms .reading-card{margin:0}.search-explain{font-size:12px;color:#8c967c}@media(max-width:760px){.search-platforms{grid-template-columns:1fr}}
 
 .seo-directory{max-width:1100px;margin:48px auto;padding:24px;border-top:2px solid #c5d0ae}.seo-directory h2{font-size:22px}.seo-directory details{padding:10px 0}.seo-directory summary{cursor:pointer;color:#3b512e}.seo-directory li{margin:10px 0;line-height:1.7}.seo-directory a{color:#3b512e;text-decoration:underline}
+
+/* Compact journey: isolate stage navigation from global header button styles. */
+.reading-heading{padding:28px 0 18px}.reading-heading h1{font-size:32px;line-height:1.4;margin:9px 0 12px}.reading-heading .eyebrow{font-size:11px;letter-spacing:1.5px}
+#journey-map{margin:0 0 18px;padding:14px 0;background:transparent;border-bottom:0;gap:16px;isolation:isolate}
+#journey-map:before{left:7%;right:7%;top:109px;bottom:auto;border-top:2px dashed #bdc69f;z-index:-1}
+#journey-map .map-stop{display:flex;flex-direction:column;align-items:center;gap:0;padding:15px 8px 17px;min-width:0;border:0!important;border-radius:0;clip-path:var(--pixel-cut);background:#cbd3b6!important;color:#60704f;transition:background .18s,transform .18s;isolation:isolate}
+#journey-map .map-stop:before{content:'';position:absolute;inset:1px;z-index:-1;clip-path:var(--pixel-cut);background:#f8f6e9;pointer-events:none}
+#journey-map .map-stop.selected{background:#56703c!important}
+#journey-map .map-stop.selected:before{inset:2px;background:#eaf0da}
+#journey-map .map-stop:hover{background:#8a9f69!important;transform:translateY(-3px)}
+#journey-map .map-stop:hover:before{background:#eff2e2}
+#journey-map .map-stop.selected:hover:before{background:#e5edce}
+#journey-map .map-stop:focus-visible{outline:none;background:#c38b25!important}
+#journey-map .map-stop:focus-visible:before{inset:3px;background:#fff8de}
+#journey-map .map-stop:active{transform:translateY(1px)}
+#journey-map .map-stop:active:before{inset:2px!important}
+.stage-step{display:flex;align-items:center;justify-content:center;width:26px;height:22px;border:1px solid #c4cdb0;background:#f1f2e5;color:#85916d;font:12px/1 sans-serif;letter-spacing:1px;margin-bottom:2px}
+.selected .stage-step{background:#56703c;border-color:#56703c;color:#fff}
+#journey-map .landmark{flex:none;width:144px;height:122px;margin:0 0 5px;background-size:500% auto;image-rendering:auto}
+#journey-map .map-stop strong{padding:0 2px;margin:0;border:0;clip-path:none;background:transparent;color:#526440;font:400 19px/1.4 VillageComic,'PingFang SC',sans-serif;text-align:center}
+#journey-map .map-stop.selected strong{color:#354d29}
+.stage-description{font:12px/1.7 'PingFang SC',sans-serif;color:#818a70;margin-top:6px;text-align:center}
+.motion-controls{margin:0 0 20px}.motion-controls button{font-size:11px;padding:5px 9px;color:#76855d;background:transparent;border-color:#d1d8c0}
+@media(max-width:1100px) and (min-width:761px){#journey-map{gap:10px}#journey-map .map-stop strong{font-size:16px}.stage-description{font-size:11px}#journey-map .landmark{width:126px;height:114px}}
+@media(max-width:760px){.reading-heading{padding:23px 0 15px}.reading-heading h1{font-size:26px}.reading-heading .eyebrow{font-size:10px}.reading-heading p{font-size:13px}#journey-map{gap:5px;padding:3px 0 8px;margin-bottom:8px}#journey-map:before{top:57px;left:7%;right:7%}#journey-map .map-stop{padding:10px 2px 12px}.stage-step{width:20px;height:18px;font-size:10px;margin-bottom:3px}#journey-map .landmark{width:60px;height:60px;max-width:100%;margin-bottom:6px}#journey-map .map-stop strong{font-size:12px;line-height:1.5;padding:0 1px;max-width:100%}.stage-description{display:none}.motion-controls{margin:0 0 14px}}
+@media(prefers-reduced-motion:reduce){#journey-map .map-stop{transition:none}#journey-map .map-stop:hover{transform:none}}
+/* Number badges sit in the corner so the artwork keeps its complete silhouette. */
+@media(min-width:761px){#journey-map{padding-top:8px;padding-bottom:8px}#journey-map:before{top:28px}#journey-map .map-stop{padding:13px 8px 15px}.stage-step{position:absolute;left:12px;top:12px;margin:0;width:24px;height:20px}#journey-map .landmark{width:104px;height:130px;margin:0 0 5px}#journey-map .map-stop strong{font-size:18px}.stage-description{margin-top:5px;font-size:12px}}
+@media(max-width:760px){#journey-map{align-items:stretch}#journey-map .map-stop{justify-content:flex-start}#journey-map .landmark{height:70px}#journey-map .map-stop strong{min-height:36px;display:flex;align-items:center;justify-content:center}}
