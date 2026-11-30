@@ -1,0 +1,9 @@
+# Only content-hashed assets are immutable; HTML and data retain revalidation.
+/assets/village-spring-day-v6.aa2716e733.webp
+  Cache-Control: public, max-age=31536000, immutable
+/assets/stage-pixel-atlas.3374994cee.webp
+  Cache-Control: public, max-age=31536000, immutable
+/assets/side-hustle-shop-logo-selected.4472720fc9.webp
+  Cache-Control: public, max-age=31536000, immutable
+/assets/fonts/village-ui.b0ce4576cf.woff2
+  Cache-Control: public, max-age=31536000, immutable
