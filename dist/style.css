@@ -106,5 +106,7 @@ dialog{position:fixed!important;inset:0;margin:auto;max-height:calc(100dvh - 48p
 
 /* Homepage address: readable secondary brand line. */
 .brand small.brand-domain{display:flex;align-items:center;gap:6px;width:max-content;margin-top:4px;color:#526c39;font:650 15px/1.25 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.2px}
-.brand-domain:before{content:'';display:block;flex:none;width:5px;height:5px;background:#839958;box-shadow:2px 2px 0 #dce5c7}
+.brand-domain:before{content:none;display:none}
 @media(max-width:760px){.brand small.brand-domain{font-size:13px;line-height:1.25;margin-top:4px;gap:5px}.brand-domain:before{width:4px;height:4px}}
+
+.brand small.brand-domain:before{content:none;display:none}
