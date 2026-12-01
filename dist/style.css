@@ -120,3 +120,7 @@ dialog{position:fixed!important;inset:0;margin:auto;max-height:calc(100dvh - 48p
 
 /* 标题使用更深的村庄绿 */
 h1,h2,h3,h4,h5,h6{color:#273d21 !important}
+
+/* Brand subtitle */
+.brand small.brand-domain{display:block;width:max-content;max-width:100%;color:#202020;font:600 14px/1.5 "PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.04em;margin-top:5px;white-space:nowrap}
+@media(max-width:760px){.brand small.brand-domain{font-size:12px;letter-spacing:0;margin-top:4px}}
