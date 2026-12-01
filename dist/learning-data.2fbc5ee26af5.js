@@ -1,0 +1,472 @@
+const learningSections=[
+  {
+    "id": "general",
+    "name": "综合平台",
+    "items": [
+      [
+        "国家职业教育智慧教育平台",
+        "国家平台，免费职业技能课程与实训资源。",
+        "https://vocational.smartedu.cn/"
+      ],
+      [
+        "中国就业网",
+        "人社部就业培训门户，提供就业创业资讯、技能培训及相关服务入口。",
+        "https://chinajob.mohrss.gov.cn/"
+      ],
+      [
+        "国家开放大学终身教育平台",
+        "办公、摄影、英语及实用技能，权限以课程页为准。",
+        "https://le.ouchn.cn/home"
+      ],
+      [
+        "网易云课堂",
+        "职业技能与兴趣课程，免费及付费内容并存。",
+        "https://study.163.com/"
+      ],
+      [
+        "新浪公开课",
+        "高校公开课与讲座资料，部分旧视频可能失效。",
+        "https://open.sina.com.cn/"
+      ],
+      [
+        "大学生自学网",
+        "大学课程与软件视频教程聚合，部分旧资源需确认。",
+        "http://v.dxsbb.com/"
+      ],
+      [
+        "TED",
+        "科技、人文与创意演讲，适合拓展视野。",
+        "https://www.ted.com/"
+      ],
+      [
+        "我要自学网",
+        "办公、设计、剪辑及编程教程，部分内容收费。",
+        "https://www.51zxw.net/"
+      ],
+      [
+        "哔哩哔哩知识区",
+        "知识视频与教程，课程质量及收费依作者而异。",
+        "https://www.bilibili.com/c/knowledge/"
+      ],
+      [
+        "江苏智慧教育云平台",
+        "省级教育资源入口，访问及课程权限以页面为准。",
+        "https://mskzkt.jse.edu.cn/smartedu/"
+      ],
+      [
+        "国家高等教育智慧教育平台",
+        "高校课程汇聚入口，具体学习权限以开课平台为准。",
+        "https://higher.smartedu.cn/home"
+      ],
+      [
+        "国家数字图书馆",
+        "检索阅读图书、期刊及音视频，部分资源需读者账号。",
+        "https://read.nlc.cn/"
+      ],
+      [
+        "国图公开课",
+        "国家图书馆公开课程与读书推荐，面向公众学习。",
+        "https://open.nlc.cn/onlineedu/client/index.htm"
+      ],
+      [
+        "智慧职教",
+        "职业教育课程与教学资源，部分内容需账号。",
+        "https://www.icve.com.cn/index"
+      ],
+      [
+        "人社部教育培训入口",
+        "人社部门教育培训服务入口，课程与权限以页面为准。",
+        "https://jc.mohrss.gov.cn/gateway/base/home"
+      ],
+      [
+        "Coursera",
+        "高校与企业在线课程，部分课程可免费预览首模块；完整学习及证书按课程规则收费。",
+        "https://www.coursera.org/"
+      ],
+      [
+        "edX",
+        "高校在线课程与专业项目，部分课程可免费旁听，认证证书及学位项目另行收费。",
+        "https://www.edx.org/"
+      ],
+      [
+        "可汗学院",
+        "非营利免费教育平台，学习数学、科学、计算机及人文基础，支持多语言。",
+        "https://www.khanacademy.org/"
+      ],
+      [
+        "Academic Earth",
+        "汇集大学公开课程，按学科查找学习资源，实际课程权限以提供方为准。",
+        "https://academicearth.org/"
+      ],
+      [
+        "Canvas Network",
+        "面向教育工作者等学习者的开放在线课程，课程开放时间与参与要求各不相同。",
+        "https://www.canvas.net/"
+      ],
+      [
+        "Skillshare",
+        "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+        "https://www.skillshare.com/"
+      ],
+      [
+        "Aquent Gymnasium",
+        "提供设计、网页开发与用户体验等免费在线课程和短教程。",
+        "https://thegymnasium.com/"
+      ],
+      [
+        "MasterClass",
+        "由各领域从业者讲授写作、烹饪、表演与创意等课程，主要通过付费会员学习。",
+        "https://www.masterclass.com/"
+      ],
+      [
+        "LinkedIn Learning",
+        "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+        "https://www.linkedin.com/learning/"
+      ],
+      [
+        "Alison",
+        "商业、技术、健康与语言课程可免费学习，完成后的证书或文凭通常需另行购买。",
+        "https://alison.com/"
+      ],
+      [
+        "Udemy",
+        "商业、编程、设计与营销等课程市场，免费与付费课程并存，费用按具体课程显示。",
+        "https://www.udemy.com/"
+      ],
+      [
+        "Connections Academy",
+        "面向美国符合条件学生的K–12在线公立学校项目，招生地区和入学资格有限制。",
+        "https://www.connectionsacademy.com/"
+      ],
+      [
+        "TED-Ed",
+        "以教育动画和配套问题学习科学、人文等知识，也可用于教师组织课堂讨论。",
+        "https://ed.ted.com/"
+      ],
+      [
+        "学习资料网（待核验）",
+        "学习资料站点入口；当前访问受限，资源范围、下载权限和费用尚待进一步核实。",
+        "https://www.xxzl.com/"
+      ],
+      [
+        "Open Culture",
+        "汇集公开课程、有声书及文化教育资源，具体访问权限和许可由原提供方决定。",
+        "https://www.openculture.com/"
+      ]
+    ]
+  },
+  {
+    "id": "university",
+    "name": "高校公开课",
+    "items": [
+      [
+        "MIT OpenCourseWare",
+        "MIT开放课程资料，包括讲义、作业及部分课程视频，可免费查阅，不授予学位。",
+        "https://ocw.mit.edu/"
+      ],
+      [
+        "Open Yale Courses",
+        "耶鲁大学精选课程的免费录像与配套材料，涵盖人文、社科和基础科学。",
+        "https://oyc.yale.edu/"
+      ],
+      [
+        "OpenLearn",
+        "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+        "https://www.open.edu/openlearn/"
+      ],
+      [
+        "Stanford Online",
+        "斯坦福大学在线学习入口，免费课程与付费专业、证书等项目并存。",
+        "https://online.stanford.edu/"
+      ],
+      [
+        "Harvard Extension School",
+        "哈佛扩展学院课程、证书与学位项目信息，正式课程通常收费，按招生条件申请。",
+        "https://extension.harvard.edu/"
+      ],
+      [
+        "University of the People",
+        "在线大学，免学费模式仍涉及申请及课程评估费用，学位要求以官方说明为准。",
+        "https://www.uopeople.edu/"
+      ],
+      [
+        "Open Learning Initiative",
+        "卡内基梅隆大学开放学习项目，提供自学及教学课程，部分课程免费、部分收费。",
+        "https://oli.cmu.edu/"
+      ],
+      [
+        "UC San Diego Podcasts",
+        "加州大学圣地亚哥分校课程录音与讲座入口，部分内容需校内账号访问。",
+        "https://podcast.ucsd.edu/"
+      ],
+      [
+        "University of Oxford Podcasts",
+        "牛津大学公开讲座、访谈与教学音视频资源，按系列和主题浏览。",
+        "https://podcasts.ox.ac.uk/"
+      ],
+      [
+        "中国大学MOOC",
+        "高校课程，免费与付费并存，证书可能收费。",
+        "https://www.icourse163.org/"
+      ],
+      [
+        "学堂在线",
+        "清华大学发起，提供开放课程及付费学习服务。",
+        "https://www.xuetangx.com/"
+      ],
+      [
+        "华文慕课",
+        "北京大学创办，公益开放的中文高校课程平台。",
+        "https://www.chinesemooc.org/"
+      ],
+      [
+        "超星慕课",
+        "高校课程与教学平台，部分课程需学校账号。",
+        "https://mooc1.chaoxing.com/"
+      ]
+    ]
+  },
+  {
+    "id": "ai",
+    "name": "AI学习",
+    "items": [
+      [
+        "Datawhale",
+        "中文开源教程，从Python、数据分析学到大模型应用。",
+        "https://github.com/datawhalechina"
+      ],
+      [
+        "百度飞桨AI Studio",
+        "AI课程与项目实训，算力及服务按平台规则使用。",
+        "https://aistudio.baidu.com/"
+      ],
+      [
+        "科大讯飞AI大学堂",
+        "AI应用、编程与大模型课程，免费及付费内容并存。",
+        "https://www.aidaxue.com/"
+      ],
+      [
+        "Microsoft Learn",
+        "免费自学AI、Copilot与云开发，考试等另计。",
+        "https://learn.microsoft.com/zh-cn/training/"
+      ],
+      [
+        "IBM SkillsBuild",
+        "免费AI基础、数字技能与职业能力学习资源。",
+        "https://skillsbuild.org/"
+      ],
+      [
+        "Elements of AI",
+        "面向非技术人群的AI基础课程，部分证书收费。",
+        "https://www.elementsofai.com/"
+      ],
+      [
+        "Google机器学习速成课",
+        "免费学习模型训练、评估与机器学习基础。",
+        "https://developers.google.com/machine-learning/crash-course?hl=zh-cn"
+      ],
+      [
+        "Kaggle Learn",
+        "免费Python、数据分析与机器学习短课程。",
+        "https://www.kaggle.com/learn"
+      ],
+      [
+        "Hugging Face课程",
+        "免费学习大模型与Agent，项目运行费用另计。",
+        "https://huggingface.co/learn"
+      ],
+      [
+        "fast.ai",
+        "有编程基础后，通过项目学习深度学习。",
+        "https://course.fast.ai/"
+      ],
+      [
+        "DeepLearning.AI短课程",
+        "学习RAG与Agent等应用，免费期限按课程确认。",
+        "https://www.deeplearning.ai/short-courses/"
+      ],
+      [
+        "AWS Skill Builder",
+        "云与生成式AI免费课程，部分实验和订阅收费。",
+        "https://aws.amazon.com/training/digital/"
+      ],
+      [
+        "WaytoAGI／通往AGI之路",
+        "中文AI知识库与工具导航，查找学习资料和应用实践。",
+        "https://www.waytoagi.com/zh"
+      ],
+      [
+        "堆友学习",
+        "AI设计学习与实践入口，课程和工具权限以页面为准。",
+        "https://d.design/study"
+      ],
+      [
+        "微软生成式AI入门",
+        "微软开源课程，从基础概念到生成式AI应用开发。",
+        "https://microsoft.github.io/generative-ai-for-beginners/#/"
+      ],
+      [
+        "Toolify",
+        "AI工具发现与分类导航，不是系统课程平台。",
+        "https://www.toolify.ai/"
+      ]
+    ]
+  },
+  {
+    "id": "english",
+    "name": "英语学习",
+    "items": [
+      [
+        "LetMeEnglish",
+        "免费文法、词汇与听力练习，中文解释。",
+        "https://letmeenglish.com/"
+      ],
+      [
+        "BBC Learning English",
+        "英语听力、词汇与发音学习，部分地区访问受限。",
+        "https://www.bbc.co.uk/learningenglish/"
+      ],
+      [
+        "British Council LearnEnglish",
+        "分级听说读写资源，付费课程另列。",
+        "https://learnenglish.britishcouncil.org/"
+      ],
+      [
+        "中国高校外语慕课平台",
+        "外语课程与学习资源，开课和权限按课程确认。",
+        "https://moocs.unipus.cn/"
+      ],
+      [
+        "YouGlish",
+        "在真实视频语境中查单词发音与用法，部分功能收费。",
+        "https://youglish.com/"
+      ],
+      [
+        "Qwerty Learner",
+        "通过键盘打字练习记忆英语单词。",
+        "https://qwerty.kaiyi.cool/"
+      ],
+      [
+        "EngLearner",
+        "英语学习资源导航，汇集雅思、托福、四六级及原版阅读工具。",
+        "https://www.englearner.site/cn/index.html"
+      ],
+      [
+        "LingoHut",
+        "多语言词汇与听力练习，可从中文入口选择英语。",
+        "https://www.lingohut.com/zh"
+      ],
+      [
+        "巴别英语",
+        "通过影视片段练习英语听力与跟读，权限以页面为准。",
+        "https://www.babelabc.cn/"
+      ],
+      [
+        "English Daily",
+        "用真实材料练习英语听说读写，并提供AI反馈。",
+        "https://englishdaily.ai/"
+      ],
+      [
+        "Class Central",
+        "综合课程检索平台，可查找英语课程，费用以开课方为准。",
+        "https://www.classcentral.com/"
+      ],
+      [
+        "Memrise",
+        "通过真实语境视频与互动练习学习英语及其他语言，免费与付费功能并存。",
+        "https://www.memrise.com/"
+      ]
+    ]
+  },
+  {
+    "id": "computing",
+    "name": "计算机学习",
+    "items": [
+      [
+        "oeasy",
+        "中文计算机与软件操作教程，适合按主题自学。",
+        "https://oeasy.org/"
+      ],
+      [
+        "Sabe",
+        "英文编程教程与开发知识，适合Web入门。",
+        "https://sabe.io/"
+      ],
+      [
+        "GitHub",
+        "查找开源项目与学习资料，不是统一课程平台。",
+        "https://github.com/"
+      ],
+      [
+        "freeCodeCamp",
+        "免费编程课程与项目练习，含中文内容。",
+        "https://www.freecodecamp.org/chinese/"
+      ],
+      [
+        "Harvard CS50",
+        "免费计算机入门课程，认证种类需区分。",
+        "https://cs50.harvard.edu/x/"
+      ],
+      [
+        "MDN Web Docs",
+        "学习HTML、CSS和JavaScript的开放文档。",
+        "https://developer.mozilla.org/zh-CN/docs/Learn_web_development"
+      ],
+      [
+        "Cisco Networking Academy",
+        "网络安全与Python等课程，免费自学及其他班型并存。",
+        "https://www.netacad.com/"
+      ],
+      [
+        "W3School",
+        "中文Web开发教程，学习HTML、CSS与JavaScript。",
+        "https://www.w3school.com.cn/"
+      ],
+      [
+        "菜鸟教程",
+        "编程语言与开发基础教程，配合示例自学。",
+        "https://www.runoob.com/"
+      ],
+      [
+        "菜鸟工具",
+        "在线代码运行、格式转换与开发辅助工具。",
+        "https://www.jyshare.com/"
+      ],
+      [
+        "码农书籍网",
+        "IT书籍介绍与电子书资源入口，使用前核实来源授权。",
+        "https://www.manongbook.com/"
+      ],
+      [
+        "CSDN",
+        "技术博客、开发经验与课程，免费付费内容并存。",
+        "https://www.csdn.net/"
+      ],
+      [
+        "蓝桥云课",
+        "编程课程与在线实验，课程和实验权限以页面为准。",
+        "https://www.lanqiao.cn/courses/"
+      ],
+      [
+        "Codecademy",
+        "交互式学习Python、JavaScript及网页开发；基础内容与付费学习路径并存。",
+        "https://www.codecademy.com/"
+      ],
+      [
+        "Code.org",
+        "通过循序渐进的互动课程学习计算机科学与编程基础，适合初学者及基础教育。",
+        "https://code.org/"
+      ],
+      [
+        "CodeHS",
+        "面向学校和个人的计算机科学课程平台，涵盖编程、教学与练习；有免费及付费服务。",
+        "https://codehs.com/"
+      ],
+      [
+        "Apple Developer",
+        "苹果官方开发文档、教程与示例代码，学习iOS、macOS等应用开发。",
+        "https://developer.apple.com/"
+      ]
+    ]
+  }
+];
