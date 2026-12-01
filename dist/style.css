@@ -128,3 +128,5 @@ h1,h2,h3,h4,h5,h6{color:#273d21 !important}
 /* Prevent direct selection of published text; keep editable controls usable. */
 body{-webkit-user-select:none;user-select:none}
 input,textarea,[contenteditable="true"],[contenteditable="plaintext-only"],input *,textarea *,[contenteditable="true"] *,[contenteditable="plaintext-only"] *{-webkit-user-select:text;user-select:text}
+
+.next-step-link{margin-left:auto;display:inline-block;padding:11px 19px;background:#faf6e8;border:2px solid #354d29;box-shadow:3px 3px 0 #bac79e;color:#354d29;text-decoration:none;font-size:14px;white-space:nowrap}.next-step-link:hover,.next-step-link:focus-visible{background:#dce8c9;outline-color:#d7a72d}.next-step-link:active{transform:translate(2px,2px);box-shadow:none}@media(max-width:760px){.next-step-link{margin-left:0}}

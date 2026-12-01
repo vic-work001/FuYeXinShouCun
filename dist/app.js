@@ -1,5 +1,4 @@
 const groups=[
-{id:'gov',name:'政务信息',desc:'先照顾好生活的基本盘',icon:'♧',items:[['失业登记','官方入口 · 按参保地与常住地要求办理','https://www.12333.gov.cn/','官方'],['灵活就业社保','查询参保服务 · 缴费标准以当地为准','https://si.12333.gov.cn/','官方'],['职业能力探索','国家大学生就业服务 · 适合毕业生','https://www.ncss.cn/','官方'],['劳动维权渠道','12333 咨询 · 保留合同与工资记录','https://www.12333.gov.cn/','官方']]},
 {id:'jobs',name:'求职渠道',desc:'找一份工作，也找一种生活方式',icon:'⌑',items:[['BOSS 直聘','国内全职 · 入职前核实公司与合同','https://www.zhipin.com/'],['电鸭社区','远程与外包 · 适合有作品或经验的人','https://eleduck.com/'],['Remote OK','海外远程 · 留意英语和时区要求','https://remoteok.com/'],['Upwork','国际自由职业 · 注意平台费用与收款','https://www.upwork.com/']]},
 {id:'side',name:'技能学习',desc:'学会一项技能，积累自己的作品',icon:'⌂',items:[['编程入门','按项目练习，逐步积累作品','https://www.freecodecamp.org/chinese/'],['设计基础','从设计基础与练习开始','https://www.canva.cn/learn/'],['开放课程','探索适合自己的学习方向','https://www.icourse163.org/'],['技能练习计划','把目标拆成小练习，定期复盘','#practice','练习']]},
 {id:'tools',name:'工具推荐',desc:'让重复的事省一点力',icon:'⚒',items:[['超级简历','简历编辑 · 导出前确认付费规则','https://www.wondercv.com/'],['Kimi','AI 阅读与整理 · 重要信息自行核实','https://www.kimi.com/'],['k6 压测工具','面向开发者 · 仅测试获授权的系统','https://grafana.com/oss/k6/'],['飞书文档','写作与协作 · 留意文档分享权限','https://www.feishu.cn/product/docs']]},
@@ -8,10 +7,10 @@ const groups=[
 const jobsGroup=groups.find(g=>g.id==='jobs');jobsGroup.name='副业渠道';jobsGroup.desc='接单、远程与自由职业的起点';
 groups.splice(groups.findIndex(g=>g.id==='books'),1);
 const sitesGroup={id:'sites',name:'资源网站',desc:'收藏值得反复打开的资源入口',items:[['免费编程学习','课程与项目练习','https://www.freecodecamp.org/chinese/'],['开放课程平台','查找感兴趣的学习内容','https://www.icourse163.org/'],['远程工作社区','了解远程与自由职业机会','https://eleduck.com/'],['协作文档工具','整理与分享自己的资料','https://www.feishu.cn/product/docs']]};
-groups.push(sitesGroup);const categoryOrder=['jobs','side','sites','tools','books','gov'];groups.sort((a,b)=>categoryOrder.indexOf(a.id)-categoryOrder.indexOf(b.id));
+groups.push(sitesGroup);const categoryOrder=['jobs','side','sites','tools','books'];groups.sort((a,b)=>categoryOrder.indexOf(a.id)-categoryOrder.indexOf(b.id));
 groups.find(g=>g.id==='tools').items.push(['稿定设计','海报、封面和模板设计工具；创作者合作另按官方要求申请','https://www.gaoding.com/']);
 // Layout preview: preserve original resources and append clearly labeled samples.
-for(const g of groups){if(['jobs','side','sites','tools'].includes(g.id))continue;const originals=[...g.items];g.items=Array.from({length:['books','gov'].includes(g.id)?8:16},(_,i)=>{const item=[...originals[i%originals.length]];if(i>=originals.length){item[0]+=' · 示例 '+(i-originals.length+1);item[1]='重复数据，仅供布局预览 · '+item[1]}return item})}
+for(const g of groups){if(['jobs','side','sites','tools'].includes(g.id))continue;const originals=[...g.items];g.items=Array.from({length:['books'].includes(g.id)?8:16},(_,i)=>{const item=[...originals[i%originals.length]];if(i>=originals.length){item[0]+=' · 示例 '+(i-originals.length+1);item[1]='重复数据，仅供布局预览 · '+item[1]}return item})}
 jobsGroup.sections=channelSections;jobsGroup.items=channelSections.flatMap(section=>section.items.map(item=>[...item,'',section.name]));
 const learningGroup=groups.find(g=>g.id==='side');learningGroup.sections=learningSections;learningGroup.items=learningSections.flatMap(section=>section.items.map(item=>[...item,'',section.name]));
 sitesGroup.sections=resourceSections;sitesGroup.items=resourceSections.flatMap(section=>section.items.map(item=>[...item,'',section.name]));
@@ -25,7 +24,6 @@ if(mediaSection){sitesGroup.sections=sitesGroup.sections.filter(section=>section
 const sourcingSection=resourceSections.find(section=>section.id==='sourcing');
 if(sourcingSection){sitesGroup.sections=sitesGroup.sections.filter(section=>section.id!=='sourcing');sitesGroup.items=sitesGroup.sections.flatMap(section=>section.items);groups.splice(groups.findIndex(group=>group.id==='sites')+1,0,{id:'sourcing',name:'进货摆摊',desc:'批发货源、选品与厂家询价入口',items:sourcingSection.items})}
 const pixelPaths={sourcing:'M2 2h12v3H2zM1 5h14v2H1zM3 8h2v5h6V8h2v7H3zM6 8h4v2H6z',media:'M2 2h12v12H2zM4 4v3h3V4zM9 4h3v2H9zM9 8h3v2H9zM4 9h3v3H4zM9 11h3v1H9z',gov:'M4 2h8v2H4zM2 4h12v2H2zM3 7h2v6H3zM7 7h2v6H7zM11 7h2v6h-2zM1 14h14v2H1z',sites:'M2 2h12v12H2zM4 4v8h8V4zM5 5h6v2H5zM5 9h6v2H5z',jobs:'M5 2h6v2H5zM3 4h10v2H3zM1 6h14v8H1zM3 8v4h10V8zM7 7h2v3H7z',side:'M1 3h6v2H3v8h4v2H1zM9 3h6v12H9v-2h4V5H9zM7 4h2v12H7z',tools:'M2 1h3v2H4v3h3V5h2v3L5 12H3v2H1v-3l5-5H2zM10 9h2v2h2v2h1v2h-3v-2h-2z',books:'M2 1h11v2H4v10h9v2H2zM5 4h7v2H5zM5 8h7v2H5z'};function pixelIcon(id){return '<svg class="pixel-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="'+pixelPaths[id]+'"/></svg>'}
-groups.find(group=>group.id==='gov').items.unshift(['一图知晓 · 政务图解','200条官方图解与视频入口，按就业、社保、权益及培训分类','policy-guides.html']);
 const expandedGroups=new Set();
 const $=s=>document.querySelector(s);const requestedCategory=new URLSearchParams(location.search).get('category');let selected=groups.some(group=>group.id===requestedCategory)?requestedCategory:'all';const search=$('#search');
 function render(){
