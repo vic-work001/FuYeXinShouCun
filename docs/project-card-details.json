@@ -1,0 +1,104 @@
+{
+  "anli-audiopen": {
+    "skill": "语音转写、文字整理与基本开发",
+    "cost": "先测试识别和整理效果；接口成本按实际用量核算",
+    "channel": "向有口述整理需求的人演示",
+    "risk": "录音隐私、识别错误和新增事实"
+  },
+  "anli-labelgurus": {
+    "skill": "包装设计、印刷文件与行业沟通",
+    "cost": "先用现有工具做样稿；金额未确认",
+    "channel": "面向明确品类展示相关包装作品",
+    "risk": "印刷规格、素材许可与修改范围"
+  },
+  "anli-kelsey-vetter-co": {
+    "skill": "内容策划、账号运营与复盘",
+    "cost": "先做单次诊断；工具及人工成本另算",
+    "channel": "展示账号诊断或运营样例",
+    "risk": "账号权限、平台规则与过度承诺"
+  },
+  "anli-punchline-copy": {
+    "skill": "需求访谈、文案写作和编辑",
+    "cost": "先完成一项明确交付；金额未确认",
+    "channel": "展示对应页面或邮件的文案样稿",
+    "risk": "虚构卖点、效果承诺与无限修改"
+  },
+  "anli-pretty-neat": {
+    "skill": "整理规划、现场沟通和物品分类",
+    "cost": "先从小区域开始；交通及工具费用需核算",
+    "channel": "先确认本地客户的一处具体需求",
+    "risk": "物品处置需本人同意、隐私及现场安全"
+  },
+  "anli-fresh-look-mobile-detailing": {
+    "skill": "车辆清洁、现场沟通和操作能力",
+    "cost": "先核实场地与现有设备；金额未确认",
+    "channel": "在可服务范围展示清洁项目",
+    "risk": "污水处理、车漆损伤与场地条件"
+  },
+  "yiren-excel-lianxi-tiku-yueru-2wan": {
+    "skill": "Excel知识、题目设计和反馈设计",
+    "cost": "先试做一道互动题；开发费用未确认",
+    "channel": "找目标学习者亲自试做",
+    "risk": "题目准确性、兼容性与持续维护"
+  },
+  "yiren-jietu-meihua-gongju-yueru-3800": {
+    "skill": "界面开发、图像处理和使用测试",
+    "cost": "先做单一美化功能；金额未确认",
+    "channel": "向经常展示截图的人演示成品",
+    "risk": "素材许可、导出质量与重复竞争"
+  },
+  "yiren-notion-moban-yueru-17wu-meiyuan": {
+    "skill": "工作流程整理、Notion和使用说明",
+    "cost": "先做可复用流程；付费工具非必选",
+    "channel": "展示模板解决的具体任务",
+    "risk": "模板复制权限、兼容性和售后范围"
+  },
+  "yiren-saas-pinpai-guanwang-yueru-1wan3": {
+    "skill": "品牌表达、网站搭建与项目沟通",
+    "cost": "先做样板；域名、托管等另行核算",
+    "channel": "用有针对性的样板展示交付能力",
+    "risk": "范围扩张、素材许可与维护责任"
+  },
+  "yiren-shuzhuo-zhaopian-youjian-tongxun-yueru-2000": {
+    "skill": "选题编辑、采访整理和持续发布",
+    "cost": "先试做少量内容；金额未确认",
+    "channel": "与主题相关的参与者和读者交流",
+    "risk": "图片许可、隐私与持续更新成本"
+  },
+  "yigeren-tiktokshop-kaidian-wubu": {
+    "skill": "商品选择、内容制作和订单履约",
+    "cost": "先确认市场与主体；费用需分地区核算",
+    "channel": "验证商品场景与目标买家需求",
+    "risk": "入驻资格、规则差异和跨境履约"
+  },
+  "xianyu-yigeren-maihuo-qibu": {
+    "skill": "商品描述、拍摄和交易沟通",
+    "cost": "先处理已有闲置；进货成本另算",
+    "channel": "如实展示商品，回应相关询问",
+    "risk": "经营身份、商品状态和售后争议"
+  },
+  "douyin-xiaodian-yigeren-qibu-dianxing": {
+    "skill": "商品运营、内容制作和履约",
+    "cost": "保证金、商品和履约费用按类目确认",
+    "channel": "围绕商品使用场景做内容测试",
+    "risk": "主体与类目限制、退货和库存"
+  },
+  "xiaohongshu-dianpu-yigeren-qibu": {
+    "skill": "内容表达、商品运营和售后",
+    "cost": "先核对可经营类目；金额未确认",
+    "channel": "展示商品使用场景与真实信息",
+    "risk": "素材真实性、平台规则与售后"
+  },
+  "yigeren-dulizhan-shopify-gongju": {
+    "skill": "商品表达、网站配置和履约",
+    "cost": "域名、订阅、支付及推广分别核算",
+    "channel": "先验证具体商品的触达渠道",
+    "risk": "支付资格、流量成本与跨境履约"
+  },
+  "yigeren-yamaxun-qibu-chengben-jihua": {
+    "skill": "商品调研、合规准备和履约",
+    "cost": "销售计划、佣金、物流分别核算",
+    "channel": "核对站点与品类，再测试商品需求",
+    "risk": "主体资质、库存及平台规则"
+  }
+}

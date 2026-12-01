@@ -96,3 +96,7 @@ for i,name in enumerate(projectTypes):
 (dist/'authorized-policy.json').write_text(json.dumps([{k:r[k] for k in ['id','title','href','policyTopic','status','source']} for r in records if r['collection']=='policy'],ensure_ascii=False,indent=2),encoding='utf8')
 print('Policy articles:',sum(r['collection']=='policy' for r in records))
 print('Built',len(records),'adaptation drafts; manual rewrites',len(manual));print({name:sum(r['stage']==i+1 for r in records) for i,name in enumerate(stages)})
+
+# Preserve the approved project/method/tools/policy presentation after regeneration.
+import subprocess,sys
+subprocess.run([sys.executable,str(root/'scripts/improve-experience.py')],check=True)
