@@ -124,3 +124,7 @@ h1,h2,h3,h4,h5,h6{color:#273d21 !important}
 /* Brand subtitle */
 .brand small.brand-domain{display:block;width:max-content;max-width:100%;color:#454740;font:400 12px/1.5 "PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:0;margin-top:5px;white-space:nowrap}
 @media(max-width:760px){.brand small.brand-domain{font-size:10.5px;letter-spacing:0;margin-top:4px}}
+
+/* Prevent direct selection of published text; keep editable controls usable. */
+body{-webkit-user-select:none;user-select:none}
+input,textarea,[contenteditable="true"],[contenteditable="plaintext-only"],input *,textarea *,[contenteditable="true"] *,[contenteditable="plaintext-only"] *{-webkit-user-select:text;user-select:text}
