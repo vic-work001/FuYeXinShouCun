@@ -25,6 +25,7 @@ if(mediaSection){sitesGroup.sections=sitesGroup.sections.filter(section=>section
 const sourcingSection=resourceSections.find(section=>section.id==='sourcing');
 if(sourcingSection){sitesGroup.sections=sitesGroup.sections.filter(section=>section.id!=='sourcing');sitesGroup.items=sitesGroup.sections.flatMap(section=>section.items);groups.splice(groups.findIndex(group=>group.id==='sites')+1,0,{id:'sourcing',name:'进货摆摊',desc:'批发货源、选品与厂家询价入口',items:sourcingSection.items})}
 const pixelPaths={sourcing:'M2 2h12v3H2zM1 5h14v2H1zM3 8h2v5h6V8h2v7H3zM6 8h4v2H6z',media:'M2 2h12v12H2zM4 4v3h3V4zM9 4h3v2H9zM9 8h3v2H9zM4 9h3v3H4zM9 11h3v1H9z',gov:'M4 2h8v2H4zM2 4h12v2H2zM3 7h2v6H3zM7 7h2v6H7zM11 7h2v6h-2zM1 14h14v2H1z',sites:'M2 2h12v12H2zM4 4v8h8V4zM5 5h6v2H5zM5 9h6v2H5z',jobs:'M5 2h6v2H5zM3 4h10v2H3zM1 6h14v8H1zM3 8v4h10V8zM7 7h2v3H7z',side:'M1 3h6v2H3v8h4v2H1zM9 3h6v12H9v-2h4V5H9zM7 4h2v12H7z',tools:'M2 1h3v2H4v3h3V5h2v3L5 12H3v2H1v-3l5-5H2zM10 9h2v2h2v2h1v2h-3v-2h-2z',books:'M2 1h11v2H4v10h9v2H2zM5 4h7v2H5zM5 8h7v2H5z'};function pixelIcon(id){return '<svg class="pixel-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="'+pixelPaths[id]+'"/></svg>'}
+groups.find(group=>group.id==='gov').items.unshift(['一图知晓 · 政务图解','200条官方图解与视频入口，按就业、社保、权益及培训分类','policy-guides.html']);
 const expandedGroups=new Set();
 const $=s=>document.querySelector(s);const requestedCategory=new URLSearchParams(location.search).get('category');let selected=groups.some(group=>group.id===requestedCategory)?requestedCategory:'all';const search=$('#search');
 function render(){
@@ -45,6 +46,7 @@ function render(){
    const links=document.createElement('div');links.className='links';
    for(const [name,note,url,tag] of section.items){const a=document.createElement('a');a.className='resource';a.href=url;
     if(/^https?:\/\//i.test(url)){a.href='resource.html?name='+encodeURIComponent(name)+'&url='+encodeURIComponent(url);a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',name+'（新窗口查看介绍）')}
+    else if(url==='policy-guides.html'){a.target='_blank';a.rel='noopener noreferrer'}
     else if(url==='#practice'||url==='#risk')a.addEventListener('click',e=>{e.preventDefault();openDialog(url==='#practice'?'practice':'risk')});else{a.removeAttribute('href');a.setAttribute('aria-disabled','true')}
     const strong=document.createElement('strong');strong.textContent=name;if(typeof siteLogos!=='undefined'&&siteLogos[name]){const logo=document.createElement('img');logo.className='site-logo';logo.src=siteLogos[name];logo.alt='';logo.width=22;logo.height=22;logo.loading='lazy';logo.onerror=()=>logo.remove();strong.prepend(logo)}if(tag){const t=document.createElement('span');t.className='tag';t.textContent=tag;strong.append(t)}const small=document.createElement('small');small.textContent=note;a.append(strong,small);links.append(a)
    }wrap.append(links);

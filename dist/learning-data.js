@@ -19,21 +19,6 @@ const learningSections=[
         "https://le.ouchn.cn/home"
       ],
       [
-        "中国大学MOOC",
-        "高校课程，免费与付费并存，证书可能收费。",
-        "https://www.icourse163.org/"
-      ],
-      [
-        "学堂在线",
-        "清华大学发起，提供开放课程及付费学习服务。",
-        "https://www.xuetangx.com/"
-      ],
-      [
-        "华文慕课",
-        "北京大学创办，公益开放的中文高校课程平台。",
-        "https://www.chinesemooc.org/"
-      ],
-      [
         "网易云课堂",
         "职业技能与兴趣课程，免费及付费内容并存。",
         "https://study.163.com/"
@@ -69,21 +54,6 @@ const learningSections=[
         "https://mskzkt.jse.edu.cn/smartedu/"
       ],
       [
-        "超星慕课",
-        "高校课程与教学平台，部分课程需学校账号。",
-        "https://mooc1.chaoxing.com/"
-      ],
-      [
-        "MIT OpenCourseWare",
-        "免费开放的大学课程资料，以英文为主。",
-        "https://ocw.mit.edu/"
-      ],
-      [
-        "OpenLearn",
-        "英国开放大学免费课程，涵盖职场与通识。",
-        "https://www.open.edu/openlearn/free-courses"
-      ],
-      [
         "国家高等教育智慧教育平台",
         "高校课程汇聚入口，具体学习权限以开课平台为准。",
         "https://higher.smartedu.cn/home"
@@ -107,6 +77,152 @@ const learningSections=[
         "人社部教育培训入口",
         "人社部门教育培训服务入口，课程与权限以页面为准。",
         "https://jc.mohrss.gov.cn/gateway/base/home"
+      ],
+      [
+        "Coursera",
+        "高校与企业在线课程，部分课程可免费预览首模块；完整学习及证书按课程规则收费。",
+        "https://www.coursera.org/"
+      ],
+      [
+        "edX",
+        "高校在线课程与专业项目，部分课程可免费旁听，认证证书及学位项目另行收费。",
+        "https://www.edx.org/"
+      ],
+      [
+        "可汗学院",
+        "非营利免费教育平台，学习数学、科学、计算机及人文基础，支持多语言。",
+        "https://www.khanacademy.org/"
+      ],
+      [
+        "Academic Earth",
+        "汇集大学公开课程，按学科查找学习资源，实际课程权限以提供方为准。",
+        "https://academicearth.org/"
+      ],
+      [
+        "Canvas Network",
+        "面向教育工作者等学习者的开放在线课程，课程开放时间与参与要求各不相同。",
+        "https://www.canvas.net/"
+      ],
+      [
+        "Skillshare",
+        "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+        "https://www.skillshare.com/"
+      ],
+      [
+        "Aquent Gymnasium",
+        "提供设计、网页开发与用户体验等免费在线课程和短教程。",
+        "https://thegymnasium.com/"
+      ],
+      [
+        "MasterClass",
+        "由各领域从业者讲授写作、烹饪、表演与创意等课程，主要通过付费会员学习。",
+        "https://www.masterclass.com/"
+      ],
+      [
+        "LinkedIn Learning",
+        "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+        "https://www.linkedin.com/learning/"
+      ],
+      [
+        "Alison",
+        "商业、技术、健康与语言课程可免费学习，完成后的证书或文凭通常需另行购买。",
+        "https://alison.com/"
+      ],
+      [
+        "Udemy",
+        "商业、编程、设计与营销等课程市场，免费与付费课程并存，费用按具体课程显示。",
+        "https://www.udemy.com/"
+      ],
+      [
+        "Connections Academy",
+        "面向美国符合条件学生的K–12在线公立学校项目，招生地区和入学资格有限制。",
+        "https://www.connectionsacademy.com/"
+      ],
+      [
+        "TED-Ed",
+        "以教育动画和配套问题学习科学、人文等知识，也可用于教师组织课堂讨论。",
+        "https://ed.ted.com/"
+      ],
+      [
+        "学习资料网（待核验）",
+        "学习资料站点入口；当前访问受限，资源范围、下载权限和费用尚待进一步核实。",
+        "https://www.xxzl.com/"
+      ],
+      [
+        "Open Culture",
+        "汇集公开课程、有声书及文化教育资源，具体访问权限和许可由原提供方决定。",
+        "https://www.openculture.com/"
+      ]
+    ]
+  },
+  {
+    "id": "university",
+    "name": "高校公开课",
+    "items": [
+      [
+        "MIT OpenCourseWare",
+        "MIT开放课程资料，包括讲义、作业及部分课程视频，可免费查阅，不授予学位。",
+        "https://ocw.mit.edu/"
+      ],
+      [
+        "Open Yale Courses",
+        "耶鲁大学精选课程的免费录像与配套材料，涵盖人文、社科和基础科学。",
+        "https://oyc.yale.edu/"
+      ],
+      [
+        "OpenLearn",
+        "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+        "https://www.open.edu/openlearn/"
+      ],
+      [
+        "Stanford Online",
+        "斯坦福大学在线学习入口，免费课程与付费专业、证书等项目并存。",
+        "https://online.stanford.edu/"
+      ],
+      [
+        "Harvard Extension School",
+        "哈佛扩展学院课程、证书与学位项目信息，正式课程通常收费，按招生条件申请。",
+        "https://extension.harvard.edu/"
+      ],
+      [
+        "University of the People",
+        "在线大学，免学费模式仍涉及申请及课程评估费用，学位要求以官方说明为准。",
+        "https://www.uopeople.edu/"
+      ],
+      [
+        "Open Learning Initiative",
+        "卡内基梅隆大学开放学习项目，提供自学及教学课程，部分课程免费、部分收费。",
+        "https://oli.cmu.edu/"
+      ],
+      [
+        "UC San Diego Podcasts",
+        "加州大学圣地亚哥分校课程录音与讲座入口，部分内容需校内账号访问。",
+        "https://podcast.ucsd.edu/"
+      ],
+      [
+        "University of Oxford Podcasts",
+        "牛津大学公开讲座、访谈与教学音视频资源，按系列和主题浏览。",
+        "https://podcasts.ox.ac.uk/"
+      ],
+      [
+        "中国大学MOOC",
+        "高校课程，免费与付费并存，证书可能收费。",
+        "https://www.icourse163.org/"
+      ],
+      [
+        "学堂在线",
+        "清华大学发起，提供开放课程及付费学习服务。",
+        "https://www.xuetangx.com/"
+      ],
+      [
+        "华文慕课",
+        "北京大学创办，公益开放的中文高校课程平台。",
+        "https://www.chinesemooc.org/"
+      ],
+      [
+        "超星慕课",
+        "高校课程与教学平台，部分课程需学校账号。",
+        "https://mooc1.chaoxing.com/"
       ]
     ]
   },
@@ -180,11 +296,6 @@ const learningSections=[
         "https://www.waytoagi.com/zh"
       ],
       [
-        "Coursera",
-        "高校与企业课程平台，可查找AI课程，学习及证书费用按课程确认。",
-        "https://www.coursera.org/"
-      ],
-      [
         "堆友学习",
         "AI设计学习与实践入口，课程和工具权限以页面为准。",
         "https://d.design/study"
@@ -209,11 +320,6 @@ const learningSections=[
         "LetMeEnglish",
         "免费文法、词汇与听力练习，中文解释。",
         "https://letmeenglish.com/"
-      ],
-      [
-        "可汗学院",
-        "用英语学习学科知识，适合练习学术阅读与听力。",
-        "https://www.khanacademy.org/"
       ],
       [
         "BBC Learning English",
@@ -264,6 +370,11 @@ const learningSections=[
         "Class Central",
         "综合课程检索平台，可查找英语课程，费用以开课方为准。",
         "https://www.classcentral.com/"
+      ],
+      [
+        "Memrise",
+        "通过真实语境视频与互动练习学习英语及其他语言，免费与付费功能并存。",
+        "https://www.memrise.com/"
       ]
     ]
   },
@@ -335,6 +446,26 @@ const learningSections=[
         "蓝桥云课",
         "编程课程与在线实验，课程和实验权限以页面为准。",
         "https://www.lanqiao.cn/courses/"
+      ],
+      [
+        "Codecademy",
+        "交互式学习Python、JavaScript及网页开发；基础内容与付费学习路径并存。",
+        "https://www.codecademy.com/"
+      ],
+      [
+        "Code.org",
+        "通过循序渐进的互动课程学习计算机科学与编程基础，适合初学者及基础教育。",
+        "https://code.org/"
+      ],
+      [
+        "CodeHS",
+        "面向学校和个人的计算机科学课程平台，涵盖编程、教学与练习；有免费及付费服务。",
+        "https://codehs.com/"
+      ],
+      [
+        "Apple Developer",
+        "苹果官方开发文档、教程与示例代码，学习iOS、macOS等应用开发。",
+        "https://developer.apple.com/"
       ]
     ]
   }
