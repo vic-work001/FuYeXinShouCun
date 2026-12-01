@@ -1,0 +1,746 @@
+[
+  {
+    "id": "YA020",
+    "title": "在海淀做OPC一人公司怎么申请：10万元创业资金分两年发，认定要看员工数和Token采购额",
+    "href": "cases/authorized/beijing-haidian-opc-renzheng-shenbao.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/beijing-haidian-opc-renzheng-shenbao/"
+  },
+  {
+    "id": "YA021",
+    "title": "北京一人公司能领什么：市级OPC方案的全栈资源包最高10万元，石景山区再加最高200万元",
+    "href": "cases/authorized/beijing-yirengongsi-opc-shiji-shijingshan-zhengce.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/beijing-yirengongsi-opc-shiji-shijingshan-zhengce/"
+  },
+  {
+    "id": "YA022",
+    "title": "在北京一个人开公司，注册地址怎么办：住宅不行、网络地址限个体户，集群注册看各区规定",
+    "href": "cases/authorized/beijing-yirengongsi-zhuce-dizhi-banfa.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/beijing-yirengongsi-zhuce-dizhi-banfa/"
+  },
+  {
+    "id": "YA023",
+    "title": "被平台通知侵权怎么办：提交不侵权声明，十五日内的处理规则",
+    "href": "cases/authorized/beipingtai-tongzhi-qinquan-shengming-shiwu-ri.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/beipingtai-tongzhi-qinquan-shengming-shiwu-ri/"
+  },
+  {
+    "id": "YA024",
+    "title": "变更法定代表人、地址和注册资本要在30日内办：不办会被罚1万到10万元",
+    "href": "cases/authorized/biangeng-faren-dizhi-zhuceziben-sanshiri-fakuan.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/biangeng-faren-dizhi-zhuceziben-sanshiri-fakuan/"
+  },
+  {
+    "id": "YA025",
+    "title": "不交社保的账有多大：滞纳金每天万分之五，罚款最高欠缴额的3倍，工伤要自己赔",
+    "href": "cases/authorized/buyao-shebao-de-zhang-zhaiwu-chufa.html",
+    "policyTopic": "失业与社保",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/buyao-shebao-de-zhang-zhaiwu-chufa/"
+  },
+  {
+    "id": "YA027",
+    "title": "长沙一个人做智能体和一人公司：经开区十条、算力券、望城OPC创业中心能得到什么",
+    "href": "cases/authorized/changsha-yigeren-zhinengti-opc-jingkaiqu-shitiao.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/changsha-yigeren-zhinengti-opc-jingkaiqu-shitiao/"
+  },
+  {
+    "id": "YA028",
+    "title": "在长沙一个人开公司：住宅能当注册地址吗、一址多照和集群注册怎么用（湖南规定）",
+    "href": "cases/authorized/changsha-yirengongsi-zhusuo-zhuce-zhuzhai.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/changsha-yirengongsi-zhusuo-zhuce-zhuzhai/"
+  },
+  {
+    "id": "YA030",
+    "title": "成都一人公司怎么申请算力券、入驻社区：抵扣最高50%，每家每年最高500万元，高新区一周入驻",
+    "href": "cases/authorized/chengdu-suanlijuan-opc-shequ-ruzhu.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/chengdu-suanlijuan-opc-shequ-ruzhu/"
+  },
+  {
+    "id": "YA031",
+    "title": "重庆OPC社区怎么入驻：“满天星”行动计划，首批在两江新区等区，南岸区已规划20个",
+    "href": "cases/authorized/chongqing-manxingxing-opc-shequ-ruzhu.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/chongqing-manxingxing-opc-shequ-ruzhu/"
+  },
+  {
+    "id": "YA032",
+    "title": "重庆人工智能一人公司十二条：一次性创业补贴最高8000元，个人创业担保贷款最高50万元",
+    "href": "cases/authorized/chongqing-shiertiao-opc-chuangye-butie.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/chongqing-shiertiao-opc-chuangye-butie/"
+  },
+  {
+    "id": "YA034",
+    "title": "辞职单干前要准备什么？社保、主体、现金流",
+    "href": "cases/authorized/cizhi-dangan-qian-zhunbei.html",
+    "policyTopic": "失业与社保",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/cizhi-dangan-qian-zhunbei/"
+  },
+  {
+    "id": "YA035",
+    "title": "辞职单干社保怎么接：北京灵活就业最低档养老月缴1454元，医保等待期要算进去",
+    "href": "cases/authorized/cizhi-danggan-shebao-zenme-jie.html",
+    "policyTopic": "失业与社保",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/cizhi-danggan-shebao-zenme-jie/"
+  },
+  {
+    "id": "YA036",
+    "title": "辞职后能领失业金吗：要“非本人意愿”，办理期限是六十日",
+    "href": "cases/authorized/cizhi-hou-neng-ling-shiye-jin-ma.html",
+    "policyTopic": "失业与社保",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/cizhi-hou-neng-ling-shiye-jin-ma/"
+  },
+  {
+    "id": "YA037",
+    "title": "辞职要提前多久通知：三十日、试用期三日，还有这几种可以马上走",
+    "href": "cases/authorized/cizhi-yao-tiqian-duojiu-tongzhi.html",
+    "policyTopic": "劳动与离职",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/cizhi-yao-tiqian-duojiu-tongzhi/"
+  },
+  {
+    "id": "YA040",
+    "title": "从副业到一人公司：什么时候该辞职？",
+    "href": "cases/authorized/cong-fuye-dao-yirengongsi.html",
+    "policyTopic": "劳动与离职",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/cong-fuye-dao-yirengongsi/"
+  },
+  {
+    "id": "YA042",
+    "title": "收到的电子发票和银行电子回单能不能只存电子版：入账归档要同时满足这几条",
+    "href": "cases/authorized/dianzi-fapiao-dianzi-huidan-ruzhang-guidang.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/dianzi-fapiao-dianzi-huidan-ruzhang-guidang/"
+  },
+  {
+    "id": "YA043",
+    "title": "电子合同有没有法律效力：电子签名法的可靠电子签名四个条件和证据规则",
+    "href": "cases/authorized/dianzi-hetong-falv-xiaoli-dianzi-qianming-fa.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/dianzi-hetong-falv-xiaoli-dianzi-qianming-fa/"
+  },
+  {
+    "id": "YA052",
+    "title": "客户拖着不付款，能不能直接解除合同：催告后合理期限、通知到达、一年内行使这三步别漏",
+    "href": "cases/authorized/duifang-bufukuan-jiechu-hetong-sanbu.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/duifang-bufukuan-jiechu-hetong-sanbu/"
+  },
+  {
+    "id": "YA053",
+    "title": "发票管理办法里和一个人做生意有关的六条：电子发票同效、代开、虚开罚款",
+    "href": "cases/authorized/fapiao-guanli-banfa-yigeren-liutiao.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/fapiao-guanli-banfa-yigeren-liutiao/"
+  },
+  {
+    "id": "YA056",
+    "title": "上班族接私活、做副业，收入怎么交个税：劳务报酬和经营所得别搞混",
+    "href": "cases/authorized/fuye-shouru-zenme-jiao-geshui-laowu-jingying.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/fuye-shouru-zenme-jiao-geshui-laowu-jingying/"
+  },
+  {
+    "id": "YA060",
+    "title": "个人独资企业是什么：一个人投资、个人财产担责，设立和注销要走哪几步",
+    "href": "cases/authorized/geren-duzi-qiye-shi-shenme-wuxian-zeren.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geren-duzi-qiye-shi-shenme-wuxian-zeren/"
+  },
+  {
+    "id": "YA062",
+    "title": "个人接单怎么开发票：自然人按次纳税，平台还要向税务局报送你的收入信息",
+    "href": "cases/authorized/geren-jiedan-daikai-fapiao-pingtai-baosong-shuixin.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geren-jiedan-daikai-fapiao-pingtai-baosong-shuixin/"
+  },
+  {
+    "id": "YA065",
+    "title": "做微信小程序怎么选主体：个体户最多注册5个，类目对不上会被判违规",
+    "href": "cases/authorized/geren-xiaochengxu-zhuti-leimu-xuanze.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geren-xiaochengxu-zhuti-leimu-xuanze/"
+  },
+  {
+    "id": "YA067",
+    "title": "用个人账户收经营款，税务能查到吗：纳税义务、账户信息协助和核定征收",
+    "href": "cases/authorized/geren-zhanghu-shou-jingying-kuan-shuiwu-fengxian.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geren-zhanghu-shou-jingying-kuan-shuiwu-fengxian/"
+  },
+  {
+    "id": "YA068",
+    "title": "个体户和小公司开对公账户怎么办：营业执照正本、3个工作日后才能付款、银行不得一刀切要材料",
+    "href": "cases/authorized/geti-xiaogongsi-duigong-zhanghu-kaihu-yaoqiu.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geti-xiaogongsi-duigong-zhanghu-kaihu-yaoqiu/"
+  },
+  {
+    "id": "YA069",
+    "title": "个体户的债务算谁的：个人经营用个人财产，家庭经营用家庭财产",
+    "href": "cases/authorized/getihu-zhaiwu-suan-shui-de-jiating-caichan.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/getihu-zhaiwu-suan-shui-de-jiating-caichan/"
+  },
+  {
+    "id": "YA070",
+    "title": "个体户想转成公司或个独：变更登记怎么办，哪六项条件要先满足",
+    "href": "cases/authorized/getihu-zhuanxing-qiye-biangeng-dengji.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/getihu-zhuanxing-qiye-biangeng-dengji/"
+  },
+  {
+    "id": "YA072",
+    "title": "公司不用了也不注销会怎样：吊销满三年可被强制注销，清算义务人和股东责任不会因此消失",
+    "href": "cases/authorized/gongsi-buyong-le-bu-zhuxiao-houguo-diaoxiao.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/gongsi-buyong-le-bu-zhuxiao-houguo-diaoxiao/"
+  },
+  {
+    "id": "YA075",
+    "title": "公司注销完整流程：15日内成立清算组、债权人公告45日、再办社保和银行销户",
+    "href": "cases/authorized/gongsi-zhuxiao-wanzheng-liucheng-qingsuanzu-gonggao.html",
+    "policyTopic": "失业与社保",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/gongsi-zhuxiao-wanzheng-liucheng-qingsuanzu-gonggao/"
+  },
+  {
+    "id": "YA076",
+    "title": "公众号写稿赚的钱怎么交税：稿酬减按百分之七十，汇算清缴三月一日到六月三十日",
+    "href": "cases/authorized/gongzhonghao-gaochou-laowu-baochou-jiaoshui.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/gongzhonghao-gaochou-laowu-baochou-jiaoshui/"
+  },
+  {
+    "id": "YA079",
+    "title": "海珠区一人公司扶持措施：一次性经营扶持最高30万元，订单量和算力分档补贴",
+    "href": "cases/authorized/guangzhou-haizhu-opc-zhichi-cuoshi.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/guangzhou-haizhu-opc-zhichi-cuoshi/"
+  },
+  {
+    "id": "YA080",
+    "title": "广州做一人公司还有哪些钱可以申请：白云区算力券补助10%，创业资助10000元一次性发放",
+    "href": "cases/authorized/guangzhou-opc-baiyun-guangdong-yicixing-zizhu.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/guangzhou-opc-baiyun-guangdong-yicixing-zizhu/"
+  },
+  {
+    "id": "YA081",
+    "title": "在广州一个人开公司：住宅能不能做注册地址、一址多照怎么办、最快0.5天办结",
+    "href": "cases/authorized/guangzhou-yirengongsi-zhuce-dizhi-kaiban.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/guangzhou-yirengongsi-zhuce-dizhi-kaiban/"
+  },
+  {
+    "id": "YA082",
+    "title": "用国内服务器建站要先 ICP 备案：腾讯云建站指南的五个步骤与活动位",
+    "href": "cases/authorized/guonei-fuwuqi-jianzhan-beian-wubu.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/guonei-fuwuqi-jianzhan-beian-wubu/"
+  },
+  {
+    "id": "YA085",
+    "title": "杭州“AI+OPC”三年行动计划怎么读：15条举措，社区认定看800平方米和30个工位",
+    "href": "cases/authorized/hangzhou-ai-opc-sannian-xingdong-jihua.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/hangzhou-ai-opc-sannian-xingdong-jihua/"
+  },
+  {
+    "id": "YA087",
+    "title": "在杭州一个人开公司：住所登记填一张承诺书，OPC社区可以工位注册",
+    "href": "cases/authorized/hangzhou-yirengongsi-zhuce-dizhi-chengnuo.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/hangzhou-yirengongsi-zhuce-dizhi-chengnuo/"
+  },
+  {
+    "id": "YA088",
+    "title": "合肥一个人做OPC能拿到什么：高新区算力补贴、OPC社区、安徽省行动方案各是什么",
+    "href": "cases/authorized/hefei-yigeren-opc-shequ-suanli-butie.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/hefei-yigeren-opc-shequ-suanli-butie/"
+  },
+  {
+    "id": "YA091",
+    "title": "简易注销要满足什么条件：全体投资人承诺、公示20日，被冻结股权、行政处罚未执行完都不能走",
+    "href": "cases/authorized/jianyi-zhuxiao-tiaojian-chengnuoshu-gongshi-ershiri.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/jianyi-zhuxiao-tiaojian-chengnuoshu-gongshi-ershiri/"
+  },
+  {
+    "id": "YA093",
+    "title": "接单收款前合同的法律基础：民法典的书面形式、广告是不是要约、格式条款无效、违约金",
+    "href": "cases/authorized/jiedan-shoukuan-hetong-falv-jichu-minfadian.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/jiedan-shoukuan-hetong-falv-jichu-minfadian/"
+  },
+  {
+    "id": "YA098",
+    "title": "离职补偿 N+1 怎么算：N 看工作年限，+1 是提前通知的一个月工资",
+    "href": "cases/authorized/lizhi-buchang-n-jia-1-zenme-suan.html",
+    "policyTopic": "劳动与离职",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/lizhi-buchang-n-jia-1-zenme-suan/"
+  },
+  {
+    "id": "YA099",
+    "title": "离职带走客户资料自己单干，算不算侵犯商业秘密：判断标准和罚款幅度",
+    "href": "cases/authorized/lizhi-dai-zou-kehu-ziliao-shangye-mimi.html",
+    "policyTopic": "劳动与离职",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/lizhi-dai-zou-kehu-ziliao-shangye-mimi/"
+  },
+  {
+    "id": "YA100",
+    "title": "离职证明、工资和档案：公司十五日内要办完什么，没办怎么办",
+    "href": "cases/authorized/lizhi-zhengming-gongzi-dang-an-banwan.html",
+    "policyTopic": "劳动与离职",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/lizhi-zhengming-gongzi-dang-an-banwan/"
+  },
+  {
+    "id": "YA101",
+    "title": "辞职自己干会不会违反竞业限制：最长两年、要给补偿，这几条先看清楚",
+    "href": "cases/authorized/lizhi-zidan-jingye-xianzhi-xieyi.html",
+    "policyTopic": "劳动与离职",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/lizhi-zidan-jingye-xianzhi-xieyi/"
+  },
+  {
+    "id": "YA102",
+    "title": "卖货、起店名撞了别人的商标会怎样：七种侵权情形和赔偿怎么算",
+    "href": "cases/authorized/maihuo-qi-dianming-shangbiao-qinquan-peichang.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/maihuo-qi-dianming-shangbiao-qinquan-peichang/"
+  },
+  {
+    "id": "YA105",
+    "title": "没有营业执照做生意会怎么样：哪些不算无照经营，罚款上限是多少",
+    "href": "cases/authorized/meiyou-yingye-zhizhao-zuo-shengyi-fakuan.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/meiyou-yingye-zhizhao-zuo-shengyi-fakuan/"
+  },
+  {
+    "id": "YA106",
+    "title": "南京一个人做AI创业能找谁：市级政策、软件谷10条、建邺江宁江北的OPC社区怎么看",
+    "href": "cases/authorized/nanjing-yigeren-ai-chuangye-opc-shequ-zhengce.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/nanjing-yigeren-ai-chuangye-opc-shequ-zhengce/"
+  },
+  {
+    "id": "YA107",
+    "title": "在南京一个人开公司怎么办：住宅能不能当注册地址、一照多址怎么备案、改住所交什么",
+    "href": "cases/authorized/nanjing-yirengongsi-zhuce-dizhi-zenme-ban.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/nanjing-yirengongsi-zhuce-dizhi-zenme-ban/"
+  },
+  {
+    "id": "YA112",
+    "title": "欠款过了三年还能要吗：诉讼时效从知道起算，起诉、催款、对方认账会中断",
+    "href": "cases/authorized/qiankuan-susong-shixiao-sannian-yingshou.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/qiankuan-susong-shixiao-sannian-yingshou/"
+  },
+  {
+    "id": "YA113",
+    "title": "请人干活算不算雇员：劳动关系的三个成立条件，和承揽合同的区别",
+    "href": "cases/authorized/qing-ren-ganhuo-laodong-guanxi-chengdian-chenglan.html",
+    "policyTopic": "劳动与离职",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/qing-ren-ganhuo-laodong-guanxi-chengdian-chenglan/"
+  },
+  {
+    "id": "YA114",
+    "title": "青岛支持OPC的三批政策清单：算力补贴、模型券、房租减免和住宿保障各是什么",
+    "href": "cases/authorized/qingdao-opc-zhengce-qingdan-yigeren-gongsi.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/qingdao-opc-zhengce-qingdan-yigeren-gongsi/"
+  },
+  {
+    "id": "YA115",
+    "title": "在青岛一个人开OPC公司怎么办：0.5个工作日办结、住所承诺制、线上线下怎么走",
+    "href": "cases/authorized/qingdao-yirengongsi-kaiban-zhusuo-chengnuo.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/qingdao-yirengongsi-kaiban-zhusuo-chengnuo/"
+  },
+  {
+    "id": "YA118",
+    "title": "临港新片区做一人公司：最长3年免租期、算力补贴最高80%、担保贷款最高500万元",
+    "href": "cases/authorized/shanghai-lingang-chaoji-geti-opc-cuoshi.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shanghai-lingang-chaoji-geti-opc-cuoshi/"
+  },
+  {
+    "id": "YA120",
+    "title": "在上海一个人开公司，注册地址怎么选：住宅要改用途，一址多照只有三种情形",
+    "href": "cases/authorized/shanghai-yirengongsi-zhuce-dizhi-xuanze.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shanghai-yirengongsi-zhuce-dizhi-xuanze/"
+  },
+  {
+    "id": "YA121",
+    "title": "生意淡了先歇业还是直接注销：歇业备案最长3年，期间年报照报，恢复经营要30日内公示",
+    "href": "cases/authorized/shengyi-dan-le-xieye-haishi-zhuxiao-xieye-beian.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shengyi-dan-le-xieye-haishi-zhuxiao-xieye-beian/"
+  },
+  {
+    "id": "YA123",
+    "title": "深圳市级一人公司（OPC）政策：训力券最高1000万元，毕业5年内可申请创业担保贷款",
+    "href": "cases/authorized/shenzhen-opc-xingdong-jihua-yirengongsi.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shenzhen-opc-xingdong-jihua-yirengongsi/"
+  },
+  {
+    "id": "YA124",
+    "title": "在深圳一个人开公司：办妥登记、税务、刻章一个工作日，没有办公室可以托管地址",
+    "href": "cases/authorized/shenzhen-yirengongsi-kaiban-dizhi-tuoguan.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shenzhen-yirengongsi-kaiban-dizhi-tuoguan/"
+  },
+  {
+    "id": "YA126",
+    "title": "做视频号带货怎么起步：个体户店只能关联各1个账号，带货者一年只能换绑1次",
+    "href": "cases/authorized/shipinhao-daihuo-yigeren-qibu.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shipinhao-daihuo-yigeren-qibu/"
+  },
+  {
+    "id": "YA130",
+    "title": "收款开发票的基础规定：电子发票同等效力、取得发票不得改金额、虚开最高罚50万元",
+    "href": "cases/authorized/shoukuan-kaifapiao-jichu-guiding-xukai-fakuan.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shoukuan-kaifapiao-jichu-guiding-xukai-fakuan/"
+  },
+  {
+    "id": "YA135",
+    "title": "数电发票怎么开、怎么红冲：号码20位、免费平台开票、红字确认单72小时内要确认",
+    "href": "cases/authorized/shudian-fapiao-zenme-kai-hongchong-queren.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shudian-fapiao-zenme-kai-hongchong-queren/"
+  },
+  {
+    "id": "YA136",
+    "title": "税务稽查会查什么、怎么查：稽查局的权限、检查程序和你的权利",
+    "href": "cases/authorized/shuiwu-jicha-zenme-cha-chengxu-quanli.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shuiwu-jicha-zenme-cha-chengxu-quanli/"
+  },
+  {
+    "id": "YA139",
+    "title": "苏州一个人做AI创业能拿到什么：市级行动计划、园区措施、姑苏OPC社区各给了什么",
+    "href": "cases/authorized/suzhou-yigeren-ai-chuangye-opc-zhichi.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/suzhou-yigeren-ai-chuangye-opc-zhichi/"
+  },
+  {
+    "id": "YA142",
+    "title": "怎么开淘宝店：16岁可开个人店，自然人和个体户最多开3个店",
+    "href": "cases/authorized/taobao-yigeren-kaidian-qibu.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/taobao-yigeren-kaidian-qibu/"
+  },
+  {
+    "id": "YA144",
+    "title": "天津“一人公司”九条措施怎么用：个人创业一件事、创业券、创客驿站和担保贷款",
+    "href": "cases/authorized/tianjin-yirengongsi-jiutiao-cuoshi-yongfa.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/tianjin-yirengongsi-jiutiao-cuoshi-yongfa/"
+  },
+  {
+    "id": "YA147",
+    "title": "偷税、漏报、少报会怎样：补税加罚款，追征期对偷税不设上限",
+    "href": "cases/authorized/toushui-loubao-shaobao-houguo-zhuizhengqi-fakuan.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/toushui-loubao-shaobao-houguo-zhuizhengqi-fakuan/"
+  },
+  {
+    "id": "YA153",
+    "title": "微信支付商户接入：不收申请费、费率 0.6%-1%、个体户要备哪三样材料",
+    "href": "cases/authorized/weixin-zhifu-shanghu-jierutiaojian.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/weixin-zhifu-shanghu-jierutiaojian/"
+  },
+  {
+    "id": "YA157",
+    "title": "武汉OPC生态社区怎么选：认定要核心办公面积3000平方米，截至2026年5月已建成30个",
+    "href": "cases/authorized/wuhan-opc-shengtai-shequ-ruzhu.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/wuhan-opc-shengtai-shequ-ruzhu/"
+  },
+  {
+    "id": "YA159",
+    "title": "在武汉一个人开公司：注册地址只填承诺书，托管地址和隔间登记怎么用",
+    "href": "cases/authorized/wuhan-yirengongsi-zhuce-dizhi-chengnuo.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/wuhan-yirengongsi-zhuce-dizhi-chengnuo/"
+  },
+  {
+    "id": "YA161",
+    "title": "在厦门一个人开公司：一个工作日办结、免费刻章和思明区OPC开办一类事怎么用",
+    "href": "cases/authorized/xiamen-yirengongsi-kaiban-yiri-banjie-mianfei-kezhang.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/xiamen-yirengongsi-kaiban-yiri-banjie-mianfei-kezhang/"
+  },
+  {
+    "id": "YA162",
+    "title": "西安一个人做AI创业：OPC创新社区、实训营、1万元一次性创业补贴和担保贷款怎么对上号",
+    "href": "cases/authorized/xian-yigeren-ai-chuangye-opc-shequ-butie.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/xian-yigeren-ai-chuangye-opc-shequ-butie/"
+  },
+  {
+    "id": "YA167",
+    "title": "几千块货款怎么追：小额诉讼两个月审结、一审终审，支付令15日内不异议就能申请执行",
+    "href": "cases/authorized/xiaoe-huokuan-xiaoe-susong-zhifuling.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/xiaoe-huokuan-xiaoe-susong-zhifuling/"
+  },
+  {
+    "id": "YA172",
+    "title": "要不要入驻OPC社区：免租工位背后的条件是什么，先看这4件事",
+    "href": "cases/authorized/yaobuyao-ruzhu-opc-shequ-mianzu-gongwei-tiaojian.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yaobuyao-ruzhu-opc-shequ-mianzu-gongwei-tiaojian/"
+  },
+  {
+    "id": "YA174",
+    "title": "注册公司要登记哪些事项：名称、住所、法定代表人和三个工作日办结",
+    "href": "cases/authorized/yige-ren-zhuce-gongsi-dengji-shixiang-yaodian.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yige-ren-zhuce-gongsi-dengji-shixiang-yaodian/"
+  },
+  {
+    "id": "YA176",
+    "title": "做跨境电商出口怎么起步：个体户也在免税范围内，收款和代垫费用有三条规矩",
+    "href": "cases/authorized/yigeren-kuajing-chukou-qibu-guize.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yigeren-kuajing-chukou-qibu-guize/"
+  },
+  {
+    "id": "YA179",
+    "title": "做生意医保怎么选：灵活就业职工医保还是居民医保，断缴3个月是个分界线",
+    "href": "cases/authorized/yigeren-zuo-shengyi-yibao-zenme-xuan.html",
+    "policyTopic": "失业与社保",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yigeren-zuo-shengyi-yibao-zenme-xuan/"
+  },
+  {
+    "id": "YA199",
+    "title": "纯线上工作室怎么登记：向经营者住所地申请，网络经营场所要单独标注",
+    "href": "cases/authorized/yirengongsi-gongzuoshi-chunxianshang-jingying-changsuo.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-gongzuoshi-chunxianshang-jingying-changsuo/"
+  },
+  {
+    "id": "YA200",
+    "title": "工作室算不算个体户：登记类型里只有个体工商户，名称要标明「（个体工商户）」",
+    "href": "cases/authorized/yirengongsi-gongzuoshi-dengji-leixing-buguan-getihu.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-gongzuoshi-dengji-leixing-buguan-getihu/"
+  },
+  {
+    "id": "YA201",
+    "title": "多处接单怎么登记、关停怎么走：多个经营场所全部上照、简易注销十日内无异议即办",
+    "href": "cases/authorized/yirengongsi-gongzuoshi-duochu-jiedan-zhuxiao-chuli.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-gongzuoshi-duochu-jiedan-zhuxiao-chuli/"
+  },
+  {
+    "id": "YA203",
+    "title": "劳务报酬怎么被预扣：每次收入额为应纳税所得额、超额累进预扣率",
+    "href": "cases/authorized/yirengongsi-laowu-peikou-shui-kou-zeli.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-laowu-peikou-shui-kou-zeli/"
+  },
+  {
+    "id": "YA205",
+    "title": "明码标价的责任怎么分：经营者、平台和从轻免罚的三条线",
+    "href": "cases/authorized/yirengongsi-mingma-biaojia-zeren-fen.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-mingma-biaojia-zeren-fen/"
+  },
+  {
+    "id": "YA208",
+    "title": "做无货源店：个人年交易额累计不超过10万元可不登记，但要留好原始合同和交易记录",
+    "href": "cases/authorized/yirengongsi-wuhuoyuan-yigeren-qibu-liucun.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-wuhuoyuan-yigeren-qibu-liucun/"
+  },
+  {
+    "id": "YA211",
+    "title": "一人公司的有限责任什么时候保不住：出资不到位、抽逃出资、滥用独立地位逃债都要担责",
+    "href": "cases/authorized/yirengongsi-youxian-zeren-baobuzhu-sanzhong.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-youxian-zeren-baobuzhu-sanzhong/"
+  },
+  {
+    "id": "YA213",
+    "title": "第一单合同什么时候成立：书面签名盖章，或者订单提交成功",
+    "href": "cases/authorized/yirengongsi-ziyou-zhiye-hetong-chengli-tiao-jian.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-ziyou-zhiye-hetong-chengli-tiao-jian/"
+  },
+  {
+    "id": "YA214",
+    "title": "合同写什么、违约怎么赔：八类一般条款与两种违约金约定方式",
+    "href": "cases/authorized/yirengongsi-ziyou-zhiye-hetong-tiaokuan-weiyue-jisuan.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-ziyou-zhiye-hetong-tiaokuan-weiyue-jisuan/"
+  },
+  {
+    "id": "YA215",
+    "title": "用别人的图片、文章、字体做内容会侵权吗：赔偿从五百元到五百万元",
+    "href": "cases/authorized/yong-bieren-tupian-wenzhang-zuopin-zhuzuoquan-qinquan.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yong-bieren-tupian-wenzhang-zuopin-zhuzuoquan-qinquan/"
+  },
+  {
+    "id": "YA216",
+    "title": "员工纠纷找仲裁：时效一年、45日内审结、小额案件一裁终局，起诉期限别错过",
+    "href": "cases/authorized/yuangong-jiufen-zhongcai-shixiao-yinian-yicai-zhongju.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yuangong-jiufen-zhongcai-shixiao-yinian-yicai-zhongju/"
+  },
+  {
+    "id": "YA217",
+    "title": "员工用公司名义签的合同，公司认不认：职务行为、越权代表和善意相对人怎么算",
+    "href": "cases/authorized/yuangong-yong-gongsi-mingyi-qian-hetong-renbuting.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yuangong-yong-gongsi-mingyi-qian-hetong-renbuting/"
+  },
+  {
+    "id": "YA219",
+    "title": "上班之余做副业，公司能因此辞退你吗：劳动合同法里的两处红线",
+    "href": "cases/authorized/zaizhi-zuo-fuye-hui-bei-cizhi-ma.html",
+    "policyTopic": "劳动与离职",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zaizhi-zuo-fuye-hui-bei-cizhi-ma/"
+  },
+  {
+    "id": "YA220",
+    "title": "找代账公司前先看三件事：谁来管账本凭证、合同里写什么、公司注销后档案怎么办",
+    "href": "cases/authorized/zhao-daizhang-gongsi-qian-xian-kan-dangan-hetong.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zhao-daizhang-gongsi-qian-xian-kan-dangan-hetong/"
+  },
+  {
+    "id": "YA221",
+    "title": "招第一个帮手前的社保清单：先看工伤，用工30日内登记，新条例9月20日起公积金也能谈",
+    "href": "cases/authorized/zhao-diyi-ge-bangshou-shebao-qingdan.html",
+    "policyTopic": "失业与社保",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zhao-diyi-ge-bangshou-shebao-qingdan/"
+  },
+  {
+    "id": "YA226",
+    "title": "家里的住宅能不能当注册地址：民法典、登记条例和个体户规定各怎么说",
+    "href": "cases/authorized/zhuzhai-zuo-zhuce-dizhi-jingying-changsuo.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zhuzhai-zuo-zhuce-dizhi-jingying-changsuo/"
+  },
+  {
+    "id": "YA227",
+    "title": "线上接单收到的钱怎么交个税：平台预扣后还要汇算清缴，三月一日至六月三十日办理",
+    "href": "cases/authorized/zixun-jiedan-laowu-baochou-geshui-yusuan-huisuan.html",
+    "policyTopic": "税务与发票",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zixun-jiedan-laowu-baochou-geshui-yusuan-huisuan/"
+  },
+  {
+    "id": "YA229",
+    "title": "做AI小项目注册个体户还是公司才能拿政策：杭州、陕西认个体户和个独，海淀要看股权",
+    "href": "cases/authorized/zuo-ai-xiaoxiangmu-zhuce-getihu-haishi-gongsi-na-zhengce.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zuo-ai-xiaoxiangmu-zhuce-getihu-haishi-gongsi-na-zhengce/"
+  }
+]

@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>
 const stageSymbols={1:'lightbulb',2:'signpost',3:'toolbox',4:'target',5:'review'};
 const stageDescriptions={1:'想清楚自己的出发点',2:'找到适合自己的方向',3:'把想法做成具体的产品',4:'让需要的人看见你',5:'从反馈中找到下一步'};
 let current=1,tab='method';const tabNames={method:'先弄明白',example:'看看别人怎么做',pitfall:'哪些坑可以避开'};
-function articleLink(id){return 'articles/'+encodeURIComponent(id)+'.html?node='+current}
+function articleLink(id){return (routeArticles[id]?.href||'articles/'+encodeURIComponent(id)+'.html')+'?node='+current}
 function excerpt(article){return article.content.split(/\n\s*\n/).find(s=>s.trim()&&!s.startsWith('#')&&!s.startsWith('```'))?.replace(/\*\*/g,'').slice(0,130)||''}
 function cards(ids){return [...new Set(ids)].filter(id=>routeArticles[id]).map((id,i)=>{const a=routeArticles[id];return `<a class="reading-card ${i===0?'featured':''}" target="_blank" rel="noopener noreferrer" href="${articleLink(id)}"><span class="reading-card-label">${a.kind||'问题解答'}${i===0?' · 可以先读这篇':''}</span><h3>${esc(a.title)}</h3><p>${esc(excerpt(a))}</p><span class="continue-link">${i===0?'看看具体怎么做':'读这篇'} →</span></a>`}).join('')}
 function navigate(id,nextTab='method'){location.hash='node='+id+'&tab='+nextTab}

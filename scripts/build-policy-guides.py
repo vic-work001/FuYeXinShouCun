@@ -18,6 +18,15 @@ for i,(name,rows) in enumerate(groups.items()):
   title=item['title'];kind='视频' if '视频' in title else '官方图解';clean=re.sub(r'^【[^】]+】\s*','',title)
   body+='<li><a href="'+e(item['url'],quote=True)+'" target="_blank" rel="noopener noreferrer"><span class="library-kind">'+kind+' · 中国就业网栏目收录</span><strong>'+e(clean)+'</strong><span class="library-read">查看官方原文 ↗</span></a></li>'
  body+='</ul></div></section>'
+authorized=json.loads((root/'authorized-policy.json').read_text()) if (root/'authorized-policy.json').exists() else []
+if authorized:
+ body=body.replace('</aside>','<a href="#authorized-policy">政策与权益专题 · '+str(len(authorized))+'</a></aside>')
+ body+='<section class="library-group" id="authorized-policy"><div class="library-group-heading"><h2>政策与权益专题</h2><small>'+str(len(authorized))+' 篇整理稿</small></div><p>以下为授权资料整理，并非政府官方发布。正文仍待逐篇改写校对，金额、时限和适用条件应核对现行官方依据。</p>'
+ for topic in ['失业与社保','劳动与离职','税务与发票','经营与登记','合同与合规']:
+  entries=[a for a in authorized if a['policyTopic']==topic]
+  if not entries:continue
+  body+='<details class="library-question"><summary>'+e(topic)+'<small>'+str(len(entries))+' 篇</small></summary><div class="library-question-content"><ul>'+''.join('<li><a href="'+e(a['href'],quote=True)+'" target="_blank" rel="noopener noreferrer"><span class="library-kind">授权资料 · 待校对</span><strong>'+e(a['title'])+'</strong><span class="library-read">站内阅读 →</span></a></li>' for a in entries)+'</ul></div></details>'
+ body+='</section>'
 body+='</div></div></main><footer><a href="index.html">副业新手村 · fycun.com</a><span>内容与图片版权归原作者或发布单位所有。</span></footer>'
 (root/'policy-guides.html').write_text(head+'<body class="reading-page library-page">'+header+body+'</body></html>')
 print('Built',len(items),'entries:',{k:len(v) for k,v in groups.items()})
