@@ -37,7 +37,7 @@ def render(md):
   elif re.match(r'^(?:\d+\.|-) ',block):out.append('<ul>'+''.join('<li>'+inline(re.sub(r'^(?:\d+\.|-) ','',l))+'</li>' for l in block.splitlines() if l.strip())+'</ul>')
   else:out.append('<p>'+inline(block)+'</p>')
  return ''.join(out)
-headsource=(dist/'library.html').read_text(encoding='utf8');header=re.search(r'<header>.*?</header>',headsource,re.S)[0];header=re.sub(r'<nav.*?</nav>','<nav aria-label="主导航"><a href="index.html">资源导航</a><a href="learning.html">副业学习</a><a href="cases/authorized/index.html" class="active">副业项目库</a></nav>',header,flags=re.S)
+headsource=(dist/'library.html').read_text(encoding='utf8');header=re.search(r'<header>.*?</header>',headsource,re.S)[0];header=re.sub(r'<nav.*?</nav>','<nav aria-label="主导航"><a href="index.html">资源导航</a><a href="learning.html">副业实践</a><a href="cases/authorized/index.html" class="active">副业项目库</a></nav>',header,flags=re.S)
 basehead='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="../../"><meta name="robots" content="noindex,follow"><link rel="stylesheet" href="style.css?v=42"><link rel="stylesheet" href="authorized-guides.css?v=1">'
 records=[];runtime={};mapped=[]
 for index,row in enumerate(rows,1):
