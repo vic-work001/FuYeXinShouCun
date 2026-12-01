@@ -7,3 +7,9 @@
   Cache-Control: public, max-age=31536000, immutable
 /assets/fonts/village-ui.b0ce4576cf.woff2
   Cache-Control: public, max-age=31536000, immutable
+
+/home-bundle.deb1a24930e2.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/style.2362395208cf.css
+  Cache-Control: public, max-age=31536000, immutable
