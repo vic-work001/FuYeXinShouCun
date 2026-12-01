@@ -3,6 +3,8 @@ from pathlib import Path
 import re,json,html
 root=Path(__file__).resolve().parents[1];dist=root/'dist';source=root/'research/yirengongsi';dest=dist/'cases/authorized';dest.mkdir(parents=True,exist_ok=True)
 rows=list({r['url']:r for r in json.loads((source/'articles.json').read_text(encoding='utf8'))}.values());manual={r['slug']:r for r in json.loads((source/'rewritten-first-batch.json').read_text(encoding='utf8'))}
+newbiePath=root/'docs/项目文章/新手版改写.json'
+newbie=json.loads(newbiePath.read_text(encoding='utf8')) if newbiePath.exists() else {}
 stages=['为什么要做副业','选择副业','完善产品','找到客户','产品复盘优化']
 rules=[(1,1,'辞职|单干前|离职|上班|现金流|失业|主业|家庭'),(2,6,'适合|选什么|怎么选|副业方向|做什么|生意|市场|需求'),(3,9,'模板|产品|交付|套餐|课程|开发|最小|上线|工具|建站|AI'),(3,12,'定价|报价|收费|价格|费率|收款|订阅'),(3,14,'合同|法律|法定|注册|公司|税|社保|医保|侵权|标识|许可|政策|劳动|证据|罚|备案|发票|补贴|贷款'),(4,17,'获客|客户|推广|流量|搜索|SEO|名单|内容|社交|邮件|私域|转介绍'),(4,18,'私信|开口|沟通|联系|冷邮件'),(4,21,'免费|试做|换案例'),(5,24,'复盘|失败|成本|亏|停止|放弃|退款|退费|现金|风险'),(5,26,'自动化|协作|帮手|雇|效率|流程|外包|重复')]
 def clean(s):return re.sub(r'\s+',' ',re.sub(r'[*`#]','',re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',s))).strip()
@@ -68,6 +70,8 @@ for index,row in enumerate(rows,1):
  urls=[]
  for label,url in re.findall(r'\[([^\]]+)\]\((https?://[^\s)]+)\)',content):
   if 'yirengongsi.co' not in url and (label,url) not in urls:urls.append((label,url))
+ if slug in newbie:
+  title=newbie[slug]['title'];body=newbie[slug]['content'];status='新手版 · '+newbie[slug].get('reviewNote','已核对相关官网资料')+'（'+newbie[slug]['checked']+'）';kind='项目入门'
  policy=not case and bool(re.search(r'法律|法规|法条|规定|监督|合规|标识|公约|红线|罚款|清缴|记账|会计|收款码|扶持|资助|词元券|设立登记|注册地址|法定|广告法|保护法|公司法|办法|规矩|税|社保|医保|失业|离职|辞职|劳动|竞业|合同|债务|债权|诉讼|仲裁|侵权|版权|著作权|商标|专利|注册资本|法定代表|营业执照|注销|经营者|个体户|有限责任|出资|股东|经营所得|发票|备案|许可|补贴|担保贷款|公积金|工商|注册地址|OPC|一人公司.*(?:申请|政策|扶持|入驻)',title))
  policyTopic='税务与发票' if re.search('税|发票',title) else '失业与社保' if re.search('失业|社保|医保|养老|退休|公积金',title) else '劳动与离职' if re.search('劳动|辞职|离职|竞业|工资|补偿',title) else '经营与登记' if re.search('注册|登记|注销|执照|个体户|出资|股东|经营者|有限责任|OPC|入驻',title) else '合同与合规'
  entry={'projectType':project_type(title,slug),'collection':'policy' if policy else 'learning','policyTopic':policyTopic if policy else '', 'id':'YA'+str(index).zfill(3),'slug':slug,'title':title,'stage':stage,'node':node,'kind':kind,'status':status,'source':row['url'],'published':date,'href':'cases/authorized/'+slug+'.html','content':body,'sourceRefs':urls};records.append(entry)
@@ -76,7 +80,7 @@ for index,row in enumerate(rows,1):
   htmlpage=htmlpage.replace('href="cases/authorized/index.html">← 副业项目库','href="policy-guides.html#authorized-policy">← 政务图解').replace('返回项目类型 →','查看相关政策专题 →').replace('href="cases/authorized/index.html#type-'+str(projectTypes.index(project_type(title,slug)))+'"','href="policy-guides.html#authorized-policy"').replace(e(project_type(title,slug)+' · '+kind),e('政务图解 · '+policyTopic))
  (dest/(slug+'.html')).write_text(htmlpage,encoding='utf8')
  if slug in manual:
-  runtime[entry['id']]={'title':title,'kind':'授权案例改写稿','content':body.split('\n\n')[0],'href':entry['href'],'exampleText':'','warningText':''};mapped.append([node,entry['id']])
+  runtime[entry['id']]={'title':title,'kind':'项目案例','content':body.split('\n\n')[0],'href':entry['href'],'exampleText':'','warningText':''};mapped.append([node,entry['id']])
 (source/'adapted-records.json').write_text(json.dumps(records,ensure_ascii=False,indent=2),encoding='utf8')
 (root/'docs/授权内容整理/归类与状态.json').write_text(json.dumps([{k:v for k,v in a.items() if k not in ['content','sourceRefs']} for a in records],ensure_ascii=False,indent=2),encoding='utf8')
 (dist/'authorized-reading.js').write_text('const authorizedReading='+json.dumps(runtime,ensure_ascii=False)+';Object.assign(routeArticles,authorizedReading);'+''.join('readingNodes.find(n=>n.id==='+str(n)+').methods.push('+json.dumps(id)+');' for n,id in mapped),encoding='utf8')
