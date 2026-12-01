@@ -100,3 +100,6 @@ print('Built',len(records),'adaptation drafts; manual rewrites',len(manual));pri
 # Preserve the approved project/method/tools/policy presentation after regeneration.
 import subprocess,sys
 subprocess.run([sys.executable,str(root/'scripts/improve-experience.py')],check=True)
+
+subprocess.run([sys.executable,str(root/'scripts/build-project-readers.py')],check=True)
+subprocess.run([sys.executable,str(root/'scripts/improve-experience.py')],check=True)
