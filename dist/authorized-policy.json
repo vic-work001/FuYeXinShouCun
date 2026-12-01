@@ -1,5 +1,21 @@
 [
   {
+    "id": "YA002",
+    "title": "AI生成的图文视频要打标识：2025年9月1日起施行，显式加隐式，日志留存不少于六个月",
+    "href": "cases/authorized/ai-shengcheng-neirong-biaoshi-banfa-xingdong.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/ai-shengcheng-neirong-biaoshi-banfa-xingdong/"
+  },
+  {
+    "id": "YA003",
+    "title": "AI数字人直播带货靠谱吗：用AI生成人物要标识并持续提示，不标识罚一万到十万元",
+    "href": "cases/authorized/ai-shuziren-zhibo-daihuo-kaopu.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/ai-shuziren-zhibo-daihuo-kaopu/"
+  },
+  {
     "id": "YA020",
     "title": "在海淀做OPC一人公司怎么申请：10万元创业资金分两年发，认定要看员工数和Token采购额",
     "href": "cases/authorized/beijing-haidian-opc-renzheng-shenbao.html",
@@ -88,6 +104,14 @@
     "source": "https://yirengongsi.co/shizhan/chongqing-shiertiao-opc-chuangye-butie/"
   },
   {
+    "id": "YA033",
+    "title": "在重庆一个人开公司：设立登记承诺1个工作日、不收费，地址用集群注册要注意什么",
+    "href": "cases/authorized/chongqing-yirengongsi-kaiban-dengji-zhinan.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/chongqing-yirengongsi-kaiban-dengji-zhinan/"
+  },
+  {
     "id": "YA034",
     "title": "辞职单干前要准备什么？社保、主体、现金流",
     "href": "cases/authorized/cizhi-dangan-qian-zhunbei.html",
@@ -128,6 +152,14 @@
     "source": "https://yirengongsi.co/shizhan/cong-fuye-dao-yirengongsi/"
   },
   {
+    "id": "YA041",
+    "title": "做促销活动的法律红线：抽奖最高奖不超五万元、优惠承诺要兑现、折扣基准怎么算",
+    "href": "cases/authorized/cuxiao-huodong-falv-hongxian-choujiang-zhekou.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/cuxiao-huodong-falv-hongxian-choujiang-zhekou/"
+  },
+  {
     "id": "YA042",
     "title": "收到的电子发票和银行电子回单能不能只存电子版：入账归档要同时满足这几条",
     "href": "cases/authorized/dianzi-fapiao-dianzi-huidan-ruzhang-guidang.html",
@@ -142,6 +174,30 @@
     "policyTopic": "合同与合规",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/dianzi-hetong-falv-xiaoli-dianzi-qianming-fa/"
+  },
+  {
+    "id": "YA044",
+    "title": "定价标价有什么法律要求：明码标价、被比较价格、价格欺诈八类行为",
+    "href": "cases/authorized/dingjia-mingma-biaojia-jiage-qizha-guiding.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/dingjia-mingma-biaojia-jiage-qizha-guiding/"
+  },
+  {
+    "id": "YA047",
+    "title": "抖音发外链、二维码和商业广告：社区自律公约里的营销红线逐条看",
+    "href": "cases/authorized/douyin-shequ-zilv-gongyue-yingxiao-daoliu.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/douyin-shequ-zilv-gongyue-yingxiao-daoliu/"
+  },
+  {
+    "id": "YA051",
+    "title": "发营销短信的规矩：2026年5月1日起施行的通信短信息服务管理规定写了什么",
+    "href": "cases/authorized/duanxin-yingxiao-tongxin-duanxinxi-guanli-guiding.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/duanxin-yingxiao-tongxin-duanxinxi-guanli-guiding/"
   },
   {
     "id": "YA052",
@@ -160,12 +216,36 @@
     "source": "https://yirengongsi.co/shizhan/fapiao-guanli-banfa-yigeren-liutiao/"
   },
   {
+    "id": "YA055",
+    "title": "副业收入要不要汇算清缴：三月一日到六月三十日办，这几种情形必须办",
+    "href": "cases/authorized/fuye-shouru-nianxia-huisuan-qingjiao.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/fuye-shouru-nianxia-huisuan-qingjiao/"
+  },
+  {
     "id": "YA056",
     "title": "上班族接私活、做副业，收入怎么交个税：劳务报酬和经营所得别搞混",
     "href": "cases/authorized/fuye-shouru-zenme-jiao-geshui-laowu-jingying.html",
     "policyTopic": "税务与发票",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/fuye-shouru-zenme-jiao-geshui-laowu-jingying/"
+  },
+  {
+    "id": "YA058",
+    "title": "给客户发短信、微信群发广告要先问吗：未经同意发广告的规定",
+    "href": "cases/authorized/geikehu-fa-duanxin-qunfa-guanggao-xianwen-ma.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geikehu-fa-duanxin-qunfa-guanggao-xianwen-ma/"
+  },
+  {
+    "id": "YA059",
+    "title": "做面向公众的AI服务：先看生成式AI暂行办法对数据来源、个人信息和投诉的要求",
+    "href": "cases/authorized/geren-ai-fuwu-mianxiang-gongzhong-banfa-yaoqiu.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geren-ai-fuwu-mianxiang-gongzhong-banfa-yaoqiu/"
   },
   {
     "id": "YA060",
@@ -184,12 +264,36 @@
     "source": "https://yirengongsi.co/shizhan/geren-jiedan-daikai-fapiao-pingtai-baosong-shuixin/"
   },
   {
+    "id": "YA063",
+    "title": "个人收款码还能不能收生意款：报道里的“个人经营收款码”怎么说",
+    "href": "cases/authorized/geren-shoukuanma-jingying-shoukuanma-shuoming.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geren-shoukuanma-jingying-shoukuanma-shuoming/"
+  },
+  {
+    "id": "YA064",
+    "title": "个人开网店要不要办执照：网络交易监督管理办法的10万元口径、公示和格式条款",
+    "href": "cases/authorized/geren-wangdian-zhizhao-gongshi-wangluo-jiaoyi-guanli.html",
+    "policyTopic": "经营与登记",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geren-wangdian-zhizhao-gongshi-wangluo-jiaoyi-guanli/"
+  },
+  {
     "id": "YA065",
     "title": "做微信小程序怎么选主体：个体户最多注册5个，类目对不上会被判违规",
     "href": "cases/authorized/geren-xiaochengxu-zhuti-leimu-xuanze.html",
     "policyTopic": "经营与登记",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/geren-xiaochengxu-zhuti-leimu-xuanze/"
+  },
+  {
+    "id": "YA066",
+    "title": "用客户手机号做营销要先做到什么：个人信息保护法的同意、告知、撤回和罚款",
+    "href": "cases/authorized/geren-xinxi-baohufa-kehu-shouji-yingxiao-tongyi.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/geren-xinxi-baohufa-kehu-shouji-yingxiao-tongyi/"
   },
   {
     "id": "YA067",
@@ -248,6 +352,22 @@
     "source": "https://yirengongsi.co/shizhan/gongzhonghao-gaochou-laowu-baochou-jiaoshui/"
   },
   {
+    "id": "YA077",
+    "title": "公众号接软文要标“广告”吗：知识介绍加购物链接必须显著标明，否则按广告法处罚",
+    "href": "cases/authorized/gongzhonghao-ruanwen-biao-guanggao-hongxian.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/gongzhonghao-ruanwen-biao-guanggao-hongxian/"
+  },
+  {
+    "id": "YA078",
+    "title": "广告里不能写什么：广告法的虚假宣传、极限词、保证收益条款和罚款区间",
+    "href": "cases/authorized/guanggaofa-jixian-xujia-xuanchuan-chufa.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/guanggaofa-jixian-xujia-xuanchuan-chufa/"
+  },
+  {
     "id": "YA079",
     "title": "海珠区一人公司扶持措施：一次性经营扶持最高30万元，订单量和算力分档补贴",
     "href": "cases/authorized/guangzhou-haizhu-opc-zhichi-cuoshi.html",
@@ -288,6 +408,14 @@
     "source": "https://yirengongsi.co/shizhan/hangzhou-ai-opc-sannian-xingdong-jihua/"
   },
   {
+    "id": "YA086",
+    "title": "杭州滨江和上城怎么扶持一人公司：滨江词元券最高100万元，上城超级个体最高20万元",
+    "href": "cases/authorized/hangzhou-binjiang-shangcheng-opc-xinzheng.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/hangzhou-binjiang-shangcheng-opc-xinzheng/"
+  },
+  {
     "id": "YA087",
     "title": "在杭州一个人开公司：住所登记填一张承诺书，OPC社区可以工位注册",
     "href": "cases/authorized/hangzhou-yirengongsi-zhuce-dizhi-chengnuo.html",
@@ -304,6 +432,14 @@
     "source": "https://yirengongsi.co/shizhan/hefei-yigeren-opc-shequ-suanli-butie/"
   },
   {
+    "id": "YA090",
+    "title": "价格违规罚多少：价格违法行为行政处罚规定里的罚款数字，个人也适用",
+    "href": "cases/authorized/jiage-weigui-chufa-fakuan-shuzi-geren.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/jiage-weigui-chufa-fakuan-shuzi-geren/"
+  },
+  {
     "id": "YA091",
     "title": "简易注销要满足什么条件：全体投资人承诺、公示20日，被冻结股权、行政处罚未执行完都不能走",
     "href": "cases/authorized/jianyi-zhuxiao-tiaojian-chengnuoshu-gongshi-ershiri.html",
@@ -318,6 +454,14 @@
     "policyTopic": "合同与合规",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/jiedan-shoukuan-hetong-falv-jichu-minfadian/"
+  },
+  {
+    "id": "YA095",
+    "title": "客户信息泄露了，一个人要负什么责任：通知义务、赔偿和罚款上限",
+    "href": "cases/authorized/kehu-xinxi-xielou-geren-yao-fu-shenme-zeren.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/kehu-xinxi-xielou-geren-yao-fu-shenme-zeren/"
   },
   {
     "id": "YA098",
@@ -358,6 +502,14 @@
     "policyTopic": "合同与合规",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/maihuo-qi-dianming-shangbiao-qinquan-peichang/"
+  },
+  {
+    "id": "YA104",
+    "title": "面向美国客户发邮件：FTC的CAN-SPAM合规指南，每封违规邮件最高罚53,088美元",
+    "href": "cases/authorized/meiguo-kehu-fayoujian-can-spam-hegui-zhinan.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/meiguo-kehu-fayoujian-can-spam-hegui-zhinan/"
   },
   {
     "id": "YA105",
@@ -424,6 +576,14 @@
     "source": "https://yirengongsi.co/shizhan/shanghai-lingang-chaoji-geti-opc-cuoshi/"
   },
   {
+    "id": "YA119",
+    "title": "上海杨浦和徐汇怎么扶持一人公司：杨浦首年房租物业费全免，徐汇最高10万元创业启动资金",
+    "href": "cases/authorized/shanghai-yangpu-xuhui-opc-duibi.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shanghai-yangpu-xuhui-opc-duibi/"
+  },
+  {
     "id": "YA120",
     "title": "在上海一个人开公司，注册地址怎么选：住宅要改用途，一址多照只有三种情形",
     "href": "cases/authorized/shanghai-yirengongsi-zhuce-dizhi-xuanze.html",
@@ -438,6 +598,14 @@
     "policyTopic": "经营与登记",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/shengyi-dan-le-xieye-haishi-zhuxiao-xieye-beian/"
+  },
+  {
+    "id": "YA122",
+    "title": "深圳各区怎么扶持一人公司：罗湖每年最高100万元，龙华、福田、宝安各有什么",
+    "href": "cases/authorized/shenzhen-gequ-opc-zhichi-duibi.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shenzhen-gequ-opc-zhichi-duibi/"
   },
   {
     "id": "YA123",
@@ -464,12 +632,44 @@
     "source": "https://yirengongsi.co/shizhan/shipinhao-daihuo-yigeren-qibu/"
   },
   {
+    "id": "YA129",
+    "title": "收款后怎么对账：银行对账单和余额调节表要留10年，账实相符是会计法的要求",
+    "href": "cases/authorized/shoukuan-houyao-duizhang-yinhang-duizhangdan-liunian.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shoukuan-houyao-duizhang-yinhang-duizhangdan-liunian/"
+  },
+  {
     "id": "YA130",
     "title": "收款开发票的基础规定：电子发票同等效力、取得发票不得改金额、虚开最高罚50万元",
     "href": "cases/authorized/shoukuan-kaifapiao-jichu-guiding-xukai-fakuan.html",
     "policyTopic": "税务与发票",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/shoukuan-kaifapiao-jichu-guiding-xukai-fakuan/"
+  },
+  {
+    "id": "YA131",
+    "title": "一人公司收款、开票、记账怎么弄？2026年新口径",
+    "href": "cases/authorized/shoukuan-kaipiao-jizhang.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shoukuan-kaipiao-jizhang/"
+  },
+  {
+    "id": "YA133",
+    "title": "收款码和支付账户能借给别人用吗：条例明确禁止买卖、出租、出借，银行账户同样不行",
+    "href": "cases/authorized/shoukuanma-zhifu-zhanghu-chuzu-chujie-weixian.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shoukuanma-zhifu-zhanghu-chuzu-chujie-weixian/"
+  },
+  {
+    "id": "YA134",
+    "title": "刷单、刷好评违法吗：电商法和反不正当竞争法怎么管，罚款最高多少",
+    "href": "cases/authorized/shuadan-shuahaoping-weifa-fakuan.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/shuadan-shuahaoping-weifa-fakuan/"
   },
   {
     "id": "YA135",
@@ -488,12 +688,28 @@
     "source": "https://yirengongsi.co/shizhan/shuiwu-jicha-zenme-cha-chengxu-quanli/"
   },
   {
+    "id": "YA137",
+    "title": "做私域、加客户微信要收集信息：个人信息保护法的告知和同意怎么落地",
+    "href": "cases/authorized/siyu-jia-kehu-weixin-shouji-xinxi-gaozhi-tongyi.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/siyu-jia-kehu-weixin-shouji-xinxi-gaozhi-tongyi/"
+  },
+  {
     "id": "YA139",
     "title": "苏州一个人做AI创业能拿到什么：市级行动计划、园区措施、姑苏OPC社区各给了什么",
     "href": "cases/authorized/suzhou-yigeren-ai-chuangye-opc-zhichi.html",
     "policyTopic": "经营与登记",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/suzhou-yigeren-ai-chuangye-opc-zhichi/"
+  },
+  {
+    "id": "YA141",
+    "title": "开淘宝店的红线：违规扣分累计48分查封账户，假冒商品三振出局",
+    "href": "cases/authorized/taobao-yigeren-kaidian-bikeng-hongxian.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/taobao-yigeren-kaidian-bikeng-hongxian/"
   },
   {
     "id": "YA142",
@@ -520,6 +736,14 @@
     "source": "https://yirengongsi.co/shizhan/toushui-loubao-shaobao-houguo-zhuizhengqi-fakuan/"
   },
   {
+    "id": "YA148",
+    "title": "没经同意给客户发广告和营销信息会怎样：广告法、消保法、电商法各怎么规定",
+    "href": "cases/authorized/weijing-tongyi-fa-guanggao-yingxiao-xinxi-guiding.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/weijing-tongyi-fa-guanggao-yingxiao-xinxi-guiding/"
+  },
+  {
     "id": "YA153",
     "title": "微信支付商户接入：不收申请费、费率 0.6%-1%、个体户要备哪三样材料",
     "href": "cases/authorized/weixin-zhifu-shanghu-jierutiaojian.html",
@@ -536,12 +760,28 @@
     "source": "https://yirengongsi.co/shizhan/wuhan-opc-shengtai-shequ-ruzhu/"
   },
   {
+    "id": "YA158",
+    "title": "武汉一人公司十条新政：初创企业最高100万元资助，算力服务费补助最高20万元",
+    "href": "cases/authorized/wuhan-shitiao-xinzheng-opc-zizhu.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/wuhan-shitiao-xinzheng-opc-zizhu/"
+  },
+  {
     "id": "YA159",
     "title": "在武汉一个人开公司：注册地址只填承诺书，托管地址和隔间登记怎么用",
     "href": "cases/authorized/wuhan-yirengongsi-zhuce-dizhi-chengnuo.html",
     "policyTopic": "经营与登记",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/wuhan-yirengongsi-zhuce-dizhi-chengnuo/"
+  },
+  {
+    "id": "YA160",
+    "title": "厦门一个人创业能申什么：大学生项目资助、青年场地免租、青鹭之星和个人贷款",
+    "href": "cases/authorized/xiamen-yigeren-chuangye-qinglu-changdi-daikuan.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/xiamen-yigeren-chuangye-qinglu-changdi-daikuan/"
   },
   {
     "id": "YA161",
@@ -568,12 +808,36 @@
     "source": "https://yirengongsi.co/shizhan/xiaoe-huokuan-xiaoe-susong-zhifuling/"
   },
   {
+    "id": "YA170",
+    "title": "小红书能不能留微信、发二维码：社区规范写明的导流红线和作弊行为",
+    "href": "cases/authorized/xiaohongshu-shequ-guifan-daoliu-hongxian.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/xiaohongshu-shequ-guifan-daoliu-hongxian/"
+  },
+  {
+    "id": "YA171",
+    "title": "虚假宣传和虚假广告怎么处罚：广告费三到五倍罚款，严重的追究刑责",
+    "href": "cases/authorized/xujia-xuanchuan-xujia-guanggao-chufa-xingze.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/xujia-xuanchuan-xujia-guanggao-chufa-xingze/"
+  },
+  {
     "id": "YA172",
     "title": "要不要入驻OPC社区：免租工位背后的条件是什么，先看这4件事",
     "href": "cases/authorized/yaobuyao-ruzhu-opc-shequ-mianzu-gongwei-tiaojian.html",
     "policyTopic": "经营与登记",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/yaobuyao-ruzhu-opc-shequ-mianzu-gongwei-tiaojian/"
+  },
+  {
+    "id": "YA173",
+    "title": "开有限公司：公司法给一人公司的几条特别规定，和你要担的风险",
+    "href": "cases/authorized/yi-ren-youxian-gongsi-gongsifa-teshu-guiding.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yi-ren-youxian-gongsi-gongsifa-teshu-guiding/"
   },
   {
     "id": "YA174",
@@ -598,6 +862,14 @@
     "policyTopic": "失业与社保",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/yigeren-zuo-shengyi-yibao-zenme-xuan/"
+  },
+  {
+    "id": "YA181",
+    "title": "发营销邮件的中国规矩：互联网电子邮件服务管理办法的“广告”标注、30日退订和罚款",
+    "href": "cases/authorized/yingxiao-youjian-zhongguo-guiding-guanggao-tuiding.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yingxiao-youjian-zhongguo-guiding-guanggao-tuiding/"
   },
   {
     "id": "YA199",
@@ -640,12 +912,28 @@
     "source": "https://yirengongsi.co/shizhan/yirengongsi-mingma-biaojia-zeren-fen/"
   },
   {
+    "id": "YA206",
+    "title": "给一人公司起名字有什么规定：字号至少两个字，这些词不能用",
+    "href": "cases/authorized/yirengongsi-qi-mingzi-zihao-guize.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-qi-mingzi-zihao-guize/"
+  },
+  {
     "id": "YA208",
     "title": "做无货源店：个人年交易额累计不超过10万元可不登记，但要留好原始合同和交易记录",
     "href": "cases/authorized/yirengongsi-wuhuoyuan-yigeren-qibu-liucun.html",
     "policyTopic": "经营与登记",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/yirengongsi-wuhuoyuan-yigeren-qibu-liucun/"
+  },
+  {
+    "id": "YA210",
+    "title": "公司要不要请代理记账：没配会计的单位应当委托，隐瞒情况或造假要自己担责",
+    "href": "cases/authorized/yirengongsi-yigeren-gongsi-daili-jizhang-weituo.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/yirengongsi-yigeren-gongsi-daili-jizhang-weituo/"
   },
   {
     "id": "YA211",
@@ -720,6 +1008,30 @@
     "source": "https://yirengongsi.co/shizhan/zhao-diyi-ge-bangshou-shebao-qingdan/"
   },
   {
+    "id": "YA222",
+    "title": "直播带货的国家规定：直播营销办法对十六周岁、数据造假、私下交易提示怎么写",
+    "href": "cases/authorized/zhibo-daihuo-guojia-guiding-zhibo-yingxiao-banfa.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zhibo-daihuo-guojia-guiding-zhibo-yingxiao-banfa/"
+  },
+  {
+    "id": "YA224",
+    "title": "卖线上课程的宣传红线：不能保证效果、软文要标广告，违反按广告费一到三倍罚款",
+    "href": "cases/authorized/zhishifufei-kecheng-xuanchuan-hongxian-guanggaofa.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zhishifufei-kecheng-xuanchuan-hongxian-guanggaofa/"
+  },
+  {
+    "id": "YA225",
+    "title": "种草笔记和直播带货要不要标“广告”：广告法和互联网广告办法怎么写",
+    "href": "cases/authorized/zhongcao-ceping-biao-guanggao-guiding.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zhongcao-ceping-biao-guanggao-guiding/"
+  },
+  {
     "id": "YA226",
     "title": "家里的住宅能不能当注册地址：民法典、登记条例和个体户规定各怎么说",
     "href": "cases/authorized/zhuzhai-zuo-zhuce-dizhi-jingying-changsuo.html",
@@ -742,5 +1054,13 @@
     "policyTopic": "经营与登记",
     "status": "初步精编 · 待人工校对",
     "source": "https://yirengongsi.co/shizhan/zuo-ai-xiaoxiangmu-zhuce-getihu-haishi-gongsi-na-zhengce/"
+  },
+  {
+    "id": "YA230",
+    "title": "做假账、私设账簿会罚多少：单位最高可罚五百万元，会计人员五年内不能从事会计工作",
+    "href": "cases/authorized/zuo-jiazhang-sishe-zhangbu-chufa-zuigao-wubaiwan.html",
+    "policyTopic": "合同与合规",
+    "status": "初步精编 · 待人工校对",
+    "source": "https://yirengongsi.co/shizhan/zuo-jiazhang-sishe-zhangbu-chufa-zuigao-wubaiwan/"
   }
 ]
