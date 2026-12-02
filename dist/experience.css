@@ -4,12 +4,14 @@
 .home-entry-actions{display:flex;flex-direction:column;align-items:center;gap:12px;flex-shrink:0}.home-entry-secondary{display:flex;gap:20px}.home-entry-secondary a{font-size:13px;line-height:1.8;color:#526c39;text-decoration:underline;text-underline-offset:4px}@media(max-width:760px){.home-entry-actions{align-items:flex-start;gap:10px}.home-entry-secondary a{font-size:13px;padding:4px 0}}
 .authorized-stages a[hidden]{display:none!important}
 
-/* Primary navigation, shared by landing pages and article readers. */
-header nav[aria-label="主导航"]{display:flex;gap:8px;align-items:center}
-header nav[aria-label="主导航"] a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 14px;position:relative;font-size:15px;color:#4a5942;clip-path:none;background:transparent!important;text-decoration:none}
-header nav[aria-label="主导航"] a::before{display:none}
-header nav[aria-label="主导航"] a[aria-current]{color:#263d24;font-weight:700}
-header nav[aria-label="主导航"] a[aria-current]::after{content:"";position:absolute;bottom:2px;left:14px;right:14px;height:3px;background:#687e4d}
-header nav[aria-label="主导航"] a:hover{background:#e9eedc!important}
-header nav[aria-label="主导航"] a:focus-visible{outline:2px solid #926522;outline-offset:-2px}
-@media(max-width:720px){header:has(nav[aria-label="主导航"]){flex-wrap:wrap;gap:4px}header .header-note{display:none}header nav[aria-label="主导航"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:0;margin:0;padding:0}header nav[aria-label="主导航"] a{font-size:14px;padding:4px 0;white-space:nowrap}}
+
+/* Primary navigation buttons. */
+header nav[aria-label="主导航"]{display:flex;gap:12px;align-items:center}
+header nav[aria-label="主导航"] a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 18px;position:relative;font-size:18px;font-weight:650;color:#3b5132;clip-path:none;background:#f0f2e3!important;border:1px solid #aab991!important;border-radius:4px!important;box-shadow:0 2px 0 #d0d8bd!important;text-decoration:none;transition:background .15s,color .15s}
+header nav[aria-label="主导航"] a::before,header nav[aria-label="主导航"] a::after{display:none}
+header nav[aria-label="主导航"] a[aria-current]{color:#fffdf3;background:#526b3c!important;border-color:#526b3c!important;box-shadow:0 2px 0 #354b28!important}
+header nav[aria-label="主导航"] a:hover{background:#dfe8cc!important;color:#2f4528}
+header nav[aria-label="主导航"] a[aria-current]:hover{background:#405a2e!important;color:#fffdf3}
+header nav[aria-label="主导航"] a:focus-visible{outline:3px solid #a57924;outline-offset:3px}
+@media(max-width:1100px){header .header-note{display:none}}
+@media(max-width:760px){header:has(nav[aria-label="主导航"]){flex-wrap:wrap;gap:10px}header nav[aria-label="主导航"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:7px;margin:0;padding:0}header nav[aria-label="主导航"] a{font-size:16px;min-width:0;padding:7px 2px;white-space:nowrap}}
