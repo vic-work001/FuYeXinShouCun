@@ -53,6 +53,13 @@ for a in project_records:
  data=rewrites[slug];p=dist/a['href'];s=p.read_text();body,toc=render(data['content'],a['href']);first_heading=body.find('<h2');lead,body=(body[:first_heading],body[first_heading:]) if first_heading>=0 else ('',body);info=details[slug];minutes=max(2,round(len(data['content'])/400))
  related=re.search(r'<section id="project-related".*?</section>',s,re.S);related=related[0] if related else ''
  main='<main class="authorized-main project-reader"><a class="project-back" href="cases/authorized/index.html">← 返回副业项目库</a><div class="project-reader-layout"><article class="project-reading-article"><div class="project-reading-heading"><span>'+esc(a['projectType'])+' · 项目拆解</span><h1>'+esc(data['title'])+'</h1><p class="project-reading-meta">约 '+str(minutes)+' 分钟阅读</p></div><details class="project-mobile-toc"><summary>跳到你关心的问题</summary><nav aria-label="手机文章目录">'+toc+'</nav></details><div class="project-lead">'+lead+'</div><section class="project-fit" aria-label="开始前先判断"><h2>先判断是否适合你</h2><dl>'+''.join('<div><dt>'+label+'</dt><dd>'+esc(info[key])+'</dd></div>' for label,key in [('需要能力','skill'),('启动投入','cost'),('怎样获客','channel'),('主要风险','risk')])+'</dl></section><div id="project-reader-content">'+body+'</div>'+related+'</article><aside class="project-reading-sidebar"><h2>这篇文章</h2><nav aria-label="文章目录">'+toc+'</nav><a class="project-return" href="cases/authorized/index.html">看其他项目 →</a></aside></div></main>'
+ if slug == 'anli-craftmypdf':
+  example = '<figure class="project-fit"><figcaption><strong>一行数据能生成什么？</strong></figcaption><p>示例输入　青禾工作室 ｜ 版式调整 ｜ 300 元</p><p>输出样例　一份写明客户、服务项目和金额的项目结算单。</p></figure>'
+  main = main.replace('<section class="project-fit"', example + '<section class="project-fit"', 1)
+  related_questions = '<section id="project-related" class="project-related"><h2>接下来可能用得上</h2><a href="articles/061.html">第一次有人问价，我该怎么报价？ →</a><a href="articles/068.html">怎样提前谈好修改次数和交付范围？ →</a></section>'
+  main = re.sub(r'<section id="project-related".*?</section>', related_questions, main, count=1, flags=re.S)
+  if 'pagead/js/adsbygoogle.js' not in s:
+   s = s.replace('</head>', '<script async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6046057030696136"></script></head>', 1)
  s=re.sub(r'<main\b.*?</main>',lambda _:main,s,count=1,flags=re.S)
  s=re.sub(r'<title>.*?</title>','<title>'+esc(data['title'])+'｜副业新手村</title>',s,count=1)
  description=re.sub(r'\s+',' ',data['content'].split('\n\n')[0])[:145]
