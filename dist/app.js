@@ -39,7 +39,7 @@ function render(){
   if(g.id==='jobs'){const note=document.createElement('p');note.className='channel-note';note.textContent='按使用场景整理，不作流量排名。部分入口需登录；未验证注册、接单与提现流程。';card.append(note)}
   for(const section of visible){
    const key=g.id+'-'+section.id,wrap=document.createElement('section');wrap.className='resource-section';wrap.id='section-'+key;
-   if(expandedGroups.has(key)||q)wrap.classList.add('expanded');
+   if(expandedGroups.has(key))wrap.classList.add('expanded');
    if(section.name){const h=document.createElement('h4');h.textContent=section.name+' · '+section.items.length;wrap.append(h)}
    const links=document.createElement('div');links.className='links';
    for(const [name,note,url,tag] of section.items){const a=document.createElement('a');a.className='resource';a.href=url;
@@ -48,7 +48,7 @@ function render(){
     else if(url==='#practice'||url==='#risk')a.addEventListener('click',e=>{e.preventDefault();openDialog(url==='#practice'?'practice':'risk')});else{a.removeAttribute('href');a.setAttribute('aria-disabled','true')}
     const strong=document.createElement('strong');strong.textContent=name;if(typeof siteLogos!=='undefined'&&siteLogos[name]){const logo=document.createElement('img');logo.className='site-logo';logo.src=siteLogos[name];logo.alt='';logo.width=22;logo.height=22;logo.loading='lazy';logo.onerror=()=>logo.remove();strong.prepend(logo)}if(tag){const t=document.createElement('span');t.className='tag';t.textContent=tag;strong.append(t)}const small=document.createElement('small');small.textContent=note;a.append(strong,small);links.append(a)
    }wrap.append(links);
-   if(section.items.length>4){const toggle=document.createElement('button');toggle.type='button';toggle.className='mobile-expand';const expanded=expandedGroups.has(key)||!!q;toggle.textContent=expanded?'收起资源':'展开全部 · 共 '+section.items.length+' 个';toggle.hidden=!!q;toggle.setAttribute('aria-expanded',String(expanded));toggle.setAttribute('aria-controls',wrap.id);toggle.onclick=()=>{if(expandedGroups.has(key))expandedGroups.delete(key);else expandedGroups.add(key);render();if(expanded)document.getElementById('section-'+key)?.scrollIntoView({block:'nearest'})};wrap.append(toggle)}card.append(wrap)
+   if(section.items.length>4){const toggle=document.createElement('button');toggle.type='button';toggle.className='mobile-expand';const expanded=expandedGroups.has(key);toggle.textContent=expanded?'收起资源':'展开全部 · 共 '+section.items.length+' 个';toggle.setAttribute('aria-expanded',String(expanded));toggle.setAttribute('aria-controls',wrap.id);toggle.onclick=()=>{if(expandedGroups.has(key))expandedGroups.delete(key);else expandedGroups.add(key);render();if(expanded)document.getElementById('section-'+key)?.scrollIntoView({block:'nearest'})};wrap.append(toggle)}card.append(wrap)
   }$('#cards').append(card)
  }
  document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===selected)))
