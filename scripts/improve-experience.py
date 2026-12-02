@@ -96,7 +96,7 @@ for p in dist.rglob('*.html'):
  s=p.read_text();base_url=re.search(r'<base[^>]+href="([^"]+)"',s);directory=str(p.parent.relative_to(dist));effective=posixpath.normpath(posixpath.join(directory,base_url[1])) if base_url else directory;prefix=posixpath.relpath('.',effective or '.');prefix='' if prefix=='.' else prefix+'/'
  path=p.relative_to(dist).as_posix();active='practice' if path in ['learning.html','library.html','article.html'] or path.startswith('articles/') else 'projects' if path.startswith('cases/') else 'home' if path=='index.html' else 'about' if path=='about.html' else ''
  links=[('home','index.html#resources','资源导航'),('practice','learning.html','副业实践'),('projects','cases/authorized/index.html','副业项目')]
- nav='<nav aria-label="主导航">'+''.join('<a href="'+prefix+href+'"'+(' class="active" aria-current="page"' if key==active else '')+'>'+label+'</a>' for key,href,label in links)+'<span class="nav-pending" aria-label="相互鼓励功能筹备中">相互鼓励<small>筹备中</small></span><a href="'+prefix+'about.html"'+(' class="active" aria-current="page"' if active=='about' else '')+'>关于本站</a></nav>'
+ nav='<nav aria-label="主导航">'+''.join('<a href="'+prefix+href+'"'+(' class="active" aria-current="page"' if key==active else '')+'>'+label+'</a>' for key,href,label in links)+'<a href="'+prefix+'about.html"'+(' class="active" aria-current="page"' if active=='about' else '')+'>关于村子</a></nav>'
  def replace_header(m):return re.sub(r'<nav\b.*?</nav>',lambda _:nav,m[0],count=1,flags=re.S)
  s=re.sub(r'<header\b.*?</header>',replace_header,s,count=1,flags=re.S)
  # Retire footer placeholders too, preserving real legal/ads disclosures where available.
