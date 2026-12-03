@@ -1,12 +1,12 @@
 {
   "pages_checked": 903,
-  "versioned_references": 3923,
+  "versioned_references": 4827,
   "legacy_bytes_before": 1437727,
   "legacy_bytes_after": 3623,
   "learning_data_requests_before": 3,
   "learning_data_requests_after": 1,
   "hashed_assets": [
-    "app.9509b7c422ea.js",
+    "app.8c73a1e43d8c.js",
     "article-protection.f3c4f5c3b5cc.js",
     "article-redirect.c0e481df190f.js",
     "article.4914b8f85f9a.css",
@@ -15,11 +15,12 @@
     "authorized-reading.5f0b6dae4542.js",
     "cases/projects-200.3a5c52a82c51.js",
     "channel-data.2094b26539ad.js",
+    "comic-preview.dbaf85e6e41a.css",
     "direction-core.661565193653.js",
     "direction-data.ea2e39ebc53b.js",
     "direction.ded307c75b72.js",
     "direction.fef823f5e93c.css",
-    "experience.3f9920e2cd26.css",
+    "experience.27a49532bbde.css",
     "experience.ab3684674146.js",
     "hot-data.e68c6314abff.js",
     "learning-data.2fbc5ee26af5.js",
@@ -33,7 +34,7 @@
     "reading-summary-bundle.e367e3a426a5.js",
     "reading-summary.5ea45cc3f6d4.js",
     "reading.468e747c0851.css",
-    "reading.ebd690ea8858.js",
+    "reading.69ebe7ba9281.js",
     "resource-data.6bae799c13e3.js",
     "resource.491dfee95143.css",
     "resource.7d6534856556.js",
@@ -41,7 +42,7 @@
     "route-data.94251e590ae6.js",
     "route-state.bc3924b4939d.js",
     "site-logos.d4b8b68efcce.js",
-    "style.2362395208cf.css",
+    "style.a02a88ae583f.css",
     "unemployment.7d0a1fc3e8e4.css"
   ]
 }

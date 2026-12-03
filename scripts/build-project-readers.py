@@ -66,6 +66,7 @@ for a in project_records:
  for attr,value in [('name="description"',description),('property="og:title"',data['title']+'｜副业新手村'),('property="og:description"',description)]:
   s=re.sub(r'(<meta '+attr+r' content=")[^"]*(">)',lambda m:m[1]+esc(value)+m[2],s)
  if 'project-reader.css' not in s:s=s.replace('</head>','<link rel="stylesheet" href="project-reader.css"></head>',1)
+ if 'comic-preview' not in s:s=s.replace('</head>','<link rel="stylesheet" href="comic-preview.css"></head>',1)
  p.write_text(s)
 print('Refreshed project article content and layout:',len(project_records))
 
