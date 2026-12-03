@@ -31,6 +31,10 @@ for p in [*dist.glob('*'),dist/'cases/projects-200.js']:
 pages=0;refs=0
 for p in dist.rglob('*.html'):
  s=p.read_text(encoding='utf8');base=re.search(r'<base[^>]+href="([^"]+)"',s);rel=str(p.parent.relative_to(dist));base_dir=posixpath.normpath(posixpath.join(rel,base[1])) if base else rel
+ # Keep reading and saved-resource tools on regenerated pages too.
+ if 'return-tools' not in s:
+  tool_css=posixpath.relpath('return-tools.css',base_dir or '.');tool_js=posixpath.relpath('return-tools.js',base_dir or '.')
+  s=s.replace('</head>','<link rel="stylesheet" href="'+tool_css+'"></head>',1).replace('</body>','<script defer src="'+tool_js+'"></script></body>',1)
  def replace(m):
   global refs
   tag,url=m[1],m[2]
