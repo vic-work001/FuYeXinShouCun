@@ -1,0 +1,42 @@
+/* Directory pages share the homepage's rounded black outlines and pastel accents. */
+.library-page,.project-directory-page{color:#111;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.library-page .library-back,.project-directory-page .authorized-main>a:first-child{color:#303030;font-weight:600}
+.library-page .library-intro h1,.library-page .library-group-heading h1,.library-page .library-group-heading h2,.project-directory-page .authorized-main h1,.project-directory-page .authorized-main section h2{color:#111;font-weight:800;letter-spacing:0}
+.library-page .library-intro p,.library-page .reading-kicker,.project-directory-page .authorized-main>p{color:#555}
+.library-page .library-total{background:#fff29e;border:2px solid #111;border-radius:6px;color:#111;font-weight:600}
+.library-page .library-intro,.library-page .library-group-heading{border-color:#111}
+.library-page .library-stage-list a,.project-directory-page .authorized-stages a,.project-directory-page .project-utility-links a{background:#fff;border:2px solid #111;border-radius:8px;color:#111;clip-path:none;font-weight:600;transition:background .15s,box-shadow .15s,transform .15s}
+.library-page .library-stage-list a:hover,.project-directory-page .authorized-stages a:hover,.project-directory-page .project-utility-links a:hover{background:#fff29e;box-shadow:3px 3px 0 #111;transform:translate(-1px,-1px)}
+.library-page .library-stage-list a span,.library-page .question-index{color:#555}
+.library-page .library-group-heading>span{background:#3bd27d;color:#111;border:2px solid #111;border-radius:5px}
+.library-page .library-group-heading small,.library-page .library-kind,.library-page .library-read,.library-page .library-question summary small{color:#555}
+.library-page .library-question{border:2px solid #111;border-radius:10px;background:#fff;overflow:hidden}
+.library-page .library-question summary{color:#111;font-weight:650}
+.library-page .library-question summary:hover,.library-page .library-question[open] summary{background:#fff8c8;border-color:#111}
+.library-page .question-toggle{color:#111}
+.library-page .library-question-content li a{border:2px solid #111;border-radius:9px;background:#fff;color:#111;transition:background .15s,box-shadow .15s,transform .15s}
+.library-page .library-question-content li a:hover{background:#e3f3fc;box-shadow:3px 3px 0 #111;transform:translate(-1px,-1px)}
+.policy-page .library-main>.library-group{margin-bottom:30px}
+.policy-page .library-main>.library-group .library-group-heading{margin-bottom:12px}
+.policy-page .library-main>.library-group .library-group-heading h1{font-size:25px;margin:0}
+.policy-page .library-main>.library-group .library-question-content{padding:0}
+.policy-page .library-main>.library-group .library-question-content ul{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0}
+.policy-page .library-main>.library-group .library-question-content li a{padding:12px;gap:5px;min-height:74px}
+.policy-page .library-main>.library-group li:nth-child(3n + 1) a{background:#fff8c8}
+.policy-page .library-main>.library-group li:nth-child(3n + 2) a{background:#e4f3fc}
+.policy-page .library-main>.library-group li:nth-child(3n) a{background:#f0e4fc}
+.policy-page .library-main>.library-group .library-question-content strong{font-size:13px;line-height:1.4}
+.policy-page .library-main>.library-group .library-kind{font-size:11px;line-height:1.5}
+.project-directory-page .case-library-feature{background:#e4f3fc!important;border:2px solid #111!important;border-radius:14px;box-shadow:5px 5px 0 #111!important;color:#111!important}
+.project-directory-page .case-library-feature:hover{background:#d1edf9!important}
+.project-directory-page .case-library-number,.project-directory-page .case-library-copy,.project-directory-page .case-library-copy>span{color:#111}
+.project-directory-page .case-library-button{background:#fff08e;color:#111;border:2px solid #111;border-radius:8px;clip-path:none;box-shadow:3px 3px 0 #111}
+.project-directory-page .authorized-card{background:#fff;border:2px solid #111;border-radius:12px;color:#111;transition:background .15s,box-shadow .15s}
+.project-directory-page .authorized-card:hover{background:#fff8c8;box-shadow:4px 4px 0 #111}
+.project-directory-page .authorized-card small,.project-directory-page .authorized-card span,.project-directory-page .authorized-card dt,.project-directory-page .authorized-card dd,.project-directory-page .authorized-main section h2 small{color:#555}
+.project-directory-page .project-review-note{background:#fff8c8;border-radius:6px;padding:8px 12px}
+.library-page a:focus-visible,.library-page summary:focus-visible,.project-directory-page a:focus-visible,.project-directory-page button:focus-visible{outline:3px solid #2764c5;outline-offset:3px}
+@media(max-width:1050px){.policy-page .library-main>.library-group .library-question-content ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.policy-page .library-main>.library-group .library-question-content ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.policy-page .library-main>.library-group .library-question-content li a{min-height:0;padding:10px}.library-page .library-stage-list a:last-child{grid-column:auto}}
+@media(max-width:360px){.policy-page .library-main>.library-group .library-question-content ul{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.library-page a,.project-directory-page a{transition:none!important}}
