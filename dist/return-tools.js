@@ -2,7 +2,7 @@
 (()=>{
  const root=new URL('index.html',document.currentScript.src),key='village-saved-v1';
  const resolve=href=>new URL(href,root).href;
- function read(){try{const data=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(data))return [];return data.filter(x=>x&&typeof x.title==='string'&&['article','resource'].includes(x.kind)&&typeof x.href==='string'&&/^(?:articles\/[^/?#]+\.html|cases\/[^?#]+\.html|resource\.html\?)/.test(x.href)&&!/[\\]/.test(x.href)).slice(0,500)}catch{return []}}
+ function read(){try{const data=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(data))return [];return data.filter(x=>x&&typeof x.title==='string'&&['article','resource'].includes(x.kind)&&typeof x.href==='string'&&/^(?:articles\/[a-zA-Z0-9_-]+(?:\.html)?$|cases\/(?:authorized|details)\/[a-zA-Z0-9_-]+(?:\.html)?$|resource(?:\.html)?\?)/.test(x.href)&&!/[\\]/.test(x.href)).slice(0,500)}catch{return []}}
  let saved=read();
  function persist(items){try{localStorage.setItem(key,JSON.stringify(items));saved=items;return true}catch{alert('浏览器暂时无法保存收藏，请检查是否允许本地存储。');return false}}
  const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n};
@@ -20,15 +20,15 @@
   draw();document.body.append(dialog);dialog.addEventListener('close',()=>{dialog.remove();collection.focus({preventScroll:true})},{once:true});dialog.showModal();
  }
  collection.onclick=show;
- const path=decodeURIComponent(location.pathname),article=path.includes('/articles/')||((path.includes('/cases/authorized/')||path.includes('/cases/details/'))&&path.endsWith('.html')&&!path.endsWith('/index.html'));
+ const path=decodeURIComponent(location.pathname),article=path.includes('/articles/')||((path.includes('/cases/authorized/')||path.includes('/cases/details/'))&&!/\/(?:index(?:\.html)?)?$/.test(path));
  if(article){const title=document.querySelector('main h1'),meta=document.querySelector('#article-meta,.project-reading-meta');if(title){const href=path.slice(path.indexOf('/articles/')>=0?path.indexOf('/articles/')+1:path.indexOf('/cases/')+1);bind({kind:'article',title:title.textContent.trim(),href},meta||title)}}
- if(path.endsWith('/resource.html')){
+ if(/\/resource(?:\.html)?$/.test(path)){
   const name=document.querySelector('#name'),visit=document.querySelector('#visit');
   const add=()=>{if(!name||!visit||visit.hidden||saveButton)return;const q=new URLSearchParams(location.search),label=q.get('name'),url=q.get('url');if(!label||!url)return;bind({kind:'resource',title:name.textContent.trim(),href:'resource.html?'+new URLSearchParams({name:label,url})},visit)};
   if(name&&visit){const observer=new MutationObserver(()=>{add();if(saveButton)observer.disconnect()});observer.observe(name,{childList:true,subtree:true});observer.observe(visit,{attributes:true,attributeFilter:['hidden']});add()}
  }
  let place=null,tab='method';try{place=Number(localStorage.getItem('village-reading-place'));const t=localStorage.getItem('village-reading-tab');if(['method','example','pitfall'].includes(t))tab=t}catch{}
- if(place&&Number.isInteger(place)&&place>=1&&place<=27&&!path.endsWith('/learning.html')){const next=el('a','继续上次阅读 · 第'+place+'个问题','return-button');next.href=resolve('learning.html#node='+place+'&tab='+tab);bar.prepend(next)}
+ if(place&&Number.isInteger(place)&&place>=1&&place<=27&&!/\/learning(?:\.html)?$/.test(path)){const next=el('a','继续上次阅读 · 第'+place+'个问题','return-button');next.href=resolve('learning.html#node='+place+'&tab='+tab);bar.prepend(next)}
  window.addEventListener('storage',e=>{if(e.key===key){saved=read();refresh()}});
  refresh();
 })();
