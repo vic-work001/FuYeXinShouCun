@@ -8,7 +8,7 @@
 /assets/fonts/village-ui.b0ce4576cf.woff2
   Cache-Control: public, max-age=31536000, immutable
 
-/home-bundle.c87968dc0f38.js
+/home-bundle.bb9bcfd7284b.js
   Cache-Control: public, max-age=31536000, immutable
 
 /style.2362395208cf.css
@@ -166,4 +166,10 @@
   Cache-Control: public, max-age=31536000, immutable
 
 /return-tools.03b5f0d30e6c.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/learning-data.d30132e93f22.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/resource.b2af60bf767f.js
   Cache-Control: public, max-age=31536000, immutable

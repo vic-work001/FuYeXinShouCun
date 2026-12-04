@@ -152,6 +152,16 @@ const learningSections=[
         "Open Culture",
         "汇集公开课程、有声书及文化教育资源，具体访问权限和许可由原提供方决定。",
         "https://www.openculture.com/"
+      ],
+      [
+        "爱课程",
+        "高校课程与教学资源共享平台，具体课程访问权限以页面为准。",
+        "https://www.icourses.cn/"
+      ],
+      [
+        "超星尔雅",
+        "高校通识课程学习平台，选课及学习权限以学校和课程安排为准。",
+        "https://erya.mooc.chaoxing.com/"
       ]
     ]
   },
@@ -243,7 +253,7 @@ const learningSections=[
       [
         "科大讯飞AI大学堂",
         "AI应用、编程与大模型课程，免费及付费内容并存。",
-        "https://www.aidaxue.com/"
+        "https://www.aidaxue.com/course/courseList"
       ],
       [
         "Microsoft Learn",
