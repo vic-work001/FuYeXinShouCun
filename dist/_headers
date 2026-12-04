@@ -173,3 +173,33 @@
 
 /resource.b2af60bf767f.js
   Cache-Control: public, max-age=31536000, immutable
+
+/guide-content-change.3878824fc67a.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-content-experience.97bac7d6eb40.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-content-graduate.ae322cd5e1a5.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-content-home.aeaa3579af9e.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-content-mindset.9f6dd40cd848.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-content-skills.9c8bc810aa2b.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-preview.aca73934824c.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-reader.adeba1649bb6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-resource-anchor.74e4b25dcb7b.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/return-tools.07a621c6c749.js
+  Cache-Control: public, max-age=31536000, immutable

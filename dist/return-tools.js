@@ -16,7 +16,7 @@
  function show(){
   const dialog=el('dialog',null,'saved-dialog'),heading=el('h2','我的收藏'),intro=el('p','保存在当前浏览器。清除网站数据或更换设备后，收藏不会同步。','saved-note'),close=el('button','关闭','return-button'),list=el('div');
   heading.id='saved-heading';dialog.setAttribute('aria-labelledby',heading.id);close.type='button';close.onclick=()=>dialog.close();dialog.append(heading,intro,close,list);
-  function draw(){list.replaceChildren();if(!saved.length){list.append(el('p','还没有收藏。打开资源介绍或文章，点击收藏，下次就能从这里找回。','saved-empty'));return}for(const item of saved){const row=el('div',null,'saved-row'),link=el('a',item.title),kind=el('small',item.kind==='resource'?'资源':'文章'),remove=el('button','移除','saved-remove');link.href=resolve(item.href);remove.type='button';remove.setAttribute('aria-label','移除收藏：'+item.title);remove.onclick=()=>{if(persist(saved.filter(x=>x.href!==item.href))){draw();refresh();(list.querySelector('button')||close).focus()}};row.append(kind,link,remove);list.append(row)}}
+  function draw(){list.replaceChildren();if(!saved.length){list.append(el('p','还没有收藏。打开资源介绍或文章，点击收藏，下次就能从这里找回。','saved-empty'));return}for(const item of saved){const row=el('div',null,'saved-row'),link=el('a',item.title),kind=el('small',item.kind==='resource'?'资源':'文章'),remove=el('button','移除','saved-remove');link.href=/^articles\/guide-[a-z]+-\d{2}(?:\.html)?$/.test(item.href)?resolve('getting-started.html?article='+item.href.replace(/^articles\/guide-/, '').replace(/\.html$/, '')+'#reader'):resolve(item.href);remove.type='button';remove.setAttribute('aria-label','移除收藏：'+item.title);remove.onclick=()=>{if(persist(saved.filter(x=>x.href!==item.href))){draw();refresh();(list.querySelector('button')||close).focus()}};row.append(kind,link,remove);list.append(row)}}
   draw();document.body.append(dialog);dialog.addEventListener('close',()=>{dialog.remove();collection.focus({preventScroll:true})},{once:true});dialog.showModal();
  }
  collection.onclick=show;
@@ -29,6 +29,7 @@
  }
  let place=null,tab='method';try{place=Number(localStorage.getItem('village-reading-place'));const t=localStorage.getItem('village-reading-tab');if(['method','example','pitfall'].includes(t))tab=t}catch{}
  if(place&&Number.isInteger(place)&&place>=1&&place<=27&&!/\/learning(?:\.html)?$/.test(path)){const next=el('a','继续上次阅读 · 第'+place+'个问题','return-button');next.href=resolve('learning.html#node='+place+'&tab='+tab);bar.prepend(next)}
+ window.addEventListener('village:article-selected',e=>{const item=e.detail,meta=document.getElementById('article-meta');if(!meta||!item||item.kind!=='article'||typeof item.title!=='string'||!/^articles\/guide-[a-z]+-\d{2}\.html$/.test(item.href))return;saveButton?.remove();bind({kind:'article',title:item.title,href:item.href},meta)});
  window.addEventListener('storage',e=>{if(e.key===key){saved=read();refresh()}});
  refresh();
 })();

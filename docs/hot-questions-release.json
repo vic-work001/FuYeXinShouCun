@@ -1,0 +1,36 @@
+{
+  "title": "热点问题指南",
+  "topics": [
+    "想转行",
+    "学什么技能",
+    "求职受阻",
+    "居家远程",
+    "刚毕业",
+    "心态调节"
+  ],
+  "articles": 120,
+  "homeEntryUpdated": true,
+  "pageSize": 5,
+  "inlineReader": true,
+  "source": "content/hot-questions.json",
+  "privateSourcePathsExcluded": true,
+  "canonicalPages": 121,
+  "newAssets": {
+    "guide-content-change.js": "guide-content-change.3878824fc67a.js",
+    "guide-content-skills.js": "guide-content-skills.9c8bc810aa2b.js",
+    "guide-content-experience.js": "guide-content-experience.97bac7d6eb40.js",
+    "guide-content-home.js": "guide-content-home.aeaa3579af9e.js",
+    "guide-content-graduate.js": "guide-content-graduate.ae322cd5e1a5.js",
+    "guide-content-mindset.js": "guide-content-mindset.9f6dd40cd848.js",
+    "style.css": "style.a02a88ae583f.css",
+    "article.css": "article.4914b8f85f9a.css",
+    "experience.css": "experience.27a49532bbde.css",
+    "comic-preview.css": "comic-preview.dbaf85e6e41a.css",
+    "guide-preview.css": "guide-preview.aca73934824c.css",
+    "return-tools.css": "return-tools.37952aa0ed6b.css",
+    "article-protection.js": "article-protection.f3c4f5c3b5cc.js",
+    "return-tools.js": "return-tools.07a621c6c749.js",
+    "guide-reader.js": "guide-reader.adeba1649bb6.js",
+    "guide-resource-anchor.js": "guide-resource-anchor.74e4b25dcb7b.js"
+  }
+}

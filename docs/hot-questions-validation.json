@@ -1,0 +1,22 @@
+{
+  "title": "热点问题指南",
+  "topics": [
+    "想转行",
+    "学什么技能",
+    "求职受阻",
+    "居家远程",
+    "刚毕业",
+    "心态调节"
+  ],
+  "graduateRightOfHomeAtWidths": [
+    320,
+    390
+  ],
+  "homepageEntry": "passed",
+  "hashedLazyChunk": "passed",
+  "save": "passed",
+  "canonicalAndRobots": "passed",
+  "resourceAnchor": "passed",
+  "scriptErrors": [],
+  "missingGuideAssets": []
+}
