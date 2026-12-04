@@ -203,3 +203,12 @@
 
 /return-tools.07a621c6c749.js
   Cache-Control: public, max-age=31536000, immutable
+
+/site-analytics.ac8cee35c701.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-reader.21ab89f12586.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/site-analytics.84d5dcd13357.js
+  Cache-Control: public, max-age=31536000, immutable
