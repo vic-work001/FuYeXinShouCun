@@ -11,5 +11,7 @@
   "mobileNoOverflow": true,
   "errors": [],
   "articleBottomPlacement": true,
-  "resourceBottomPlacement": true
+  "resourceBottomPlacement": true,
+  "columnPagesExcluded": true,
+  "legacyAndStoryTemplates": true
 }
