@@ -234,3 +234,6 @@
 
 /return-tools.476207a2bd31.js
   Cache-Control: public, max-age=31536000, immutable
+
+/home-footer-count.8d06c075dbb0.js
+  Cache-Control: public, max-age=31536000, immutable
