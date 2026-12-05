@@ -1,0 +1,957 @@
+[
+  {
+    "url": "cases/stories/2928.html",
+    "title": "她把教孩子读故事的经验，做成了一门微课程",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2965.html",
+    "title": "他喜欢喝咖啡，也发现办公室里的咖啡可以换一种买法",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2973.html",
+    "title": "她什么视频都接，后来只为健身创作者做剪辑",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2931.html",
+    "title": "游客租完露营装备，还总来问他怎么用",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2979.html",
+    "title": "他通过建筑检查员考试后，把备考经验做成了课程",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2927.html",
+    "title": "一个副业点子值不值得试？先看三个条件",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2962.html",
+    "title": "做副业前，怎样从同行那里找到有用的线索？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2948.html",
+    "title": "副业能赚多少钱？先做三个简单预测",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-clicks-so.html",
+    "title": "小型SEO工具怎么起步：先帮客户看懂下一步改什么",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/yiren-jietu-meihua-gongju-yueru-3800.html",
+    "title": "截图美化工具怎么做：从一个重复操作找到小产品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-craftmypdf.html",
+    "title": "把重复做报表的麻烦，变成一门文档自动化生意",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-audiopen.html",
+    "title": "语音整理工具怎么做：把说出来的想法变成可用文字",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-countryside-amish-furniture.html",
+    "title": "不自己造家具，能做定制销售吗？难点在交付",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-bell-and-bone.html",
+    "title": "做宠物用品品牌前，先确认你能承担产品责任",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/yigeren-tiktokshop-kaidian-wubu.html",
+    "title": "新手做 TikTok Shop：先确认能开哪种店，再准备商品和履约",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/yigeren-yamaxun-qibu-chengben-jihua.html",
+    "title": "新手做亚马逊：先看资质、商品和履约，再算开店成本",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/xianyu-yigeren-maihuo-qibu.html",
+    "title": "新手在闲鱼卖东西：先卖好一件，再决定要不要进货",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/douyin-xiaodian-yigeren-qibu-dianxing.html",
+    "title": "新手开抖音小店：先确定能卖什么，再准备店铺和履约",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/yigeren-dulizhan-shopify-gongju.html",
+    "title": "用 Shopify 做独立站：先把商品卖明白，再考虑网站装修",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-ikrave-vending.html",
+    "title": "自动售货机不是放下就赚钱：先算一个点位能不能做",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/yiren-notion-moban-yueru-17wu-meiyuan.html",
+    "title": "Notion 模板怎么做成产品：卖的是工作流程，不是页面装饰",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/yiren-shuzhuo-zhaopian-youjian-tongxun-yueru-2000.html",
+    "title": "主题内容如何起步：把一个小兴趣做成持续更新的栏目",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/yiren-excel-lianxi-tiku-yueru-2wan.html",
+    "title": "互动练习产品怎么做：让学习者真正动手完成一道题",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-teacher-jade.html",
+    "title": "把写作能力做成课程：先让一节课真正教会一件事",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-chief-in-the-north.html",
+    "title": "把看球变成付费内容：读者买的是分析，不是赛果复述",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-kelsey-vetter-co.html",
+    "title": "代运营怎样起步：先卖清楚的一项服务，不承诺包涨粉",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-the-wee-writer.html",
+    "title": "写作接单别只卖字数：把客户要发布的东西交完整",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-labelgurus.html",
+    "title": "包装设计怎样接单：先选一个你理解的行业",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/yiren-daixie-huiyilu-yueru-1500.html",
+    "title": "帮人整理经历成书：先做好一次访谈，不急着接整本书",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-punchline-copy.html",
+    "title": "文案接单怎样开始：先让顾客看懂，再考虑写得有趣",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-pretty-neat.html",
+    "title": "上门收纳怎样接第一单：从一个小区域开始，不替客户决定丢什么",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/anli-fresh-look-mobile-detailing.html",
+    "title": "上门洗车怎样起步：先跑通服务现场，再决定买什么设备",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/yiren-saas-pinpai-guanwang-yueru-1wan3.html",
+    "title": "品牌与官网服务怎样起步：把交付范围说清楚",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/authorized/xiaohongshu-dianpu-yigeren-qibu.html",
+    "title": "新手开小红书店铺：把使用场景讲清楚，再验证有没有人买",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-10er.html",
+    "title": "为自己的播客做一个赞助工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-40-aprons.html",
+    "title": "把多年美食博客发展成内容业务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-adproval.html",
+    "title": "帮博客与品牌对接广告，为什么没能持续",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-akko.html",
+    "title": "为多种设备提供组合保障",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-ansaro.html",
+    "title": "企业招聘软件融资后仍未找到产品契合",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-aplano.html",
+    "title": "从药店排班表出发，做员工排班工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-aura.html",
+    "title": "为亚马逊卖家做自动调价工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-awesomic.html",
+    "title": "先用邮件交付，再开发设计撮合平台",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-basetemplates.html",
+    "title": "销售创业融资演示文稿模板",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-beardbrand.html",
+    "title": "先积累兴趣社群，再销售胡须护理产品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-beehiveid.html",
+    "title": "依赖外部数据的身份识别项目为何关闭",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-benja.html",
+    "title": "购物广告网络的失败复盘",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-bildr.html",
+    "title": "把内部开发工具逐步做成独立产品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-bizzbee.html",
+    "title": "从市场调研接单到企业客户开发服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-blogging-for-devs.html",
+    "title": "用免费邮件课程验证内容需求",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-bounce.html",
+    "title": "从亲自送行李，转向门店寄存网络",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-branch.html",
+    "title": "围绕成长中企业的办公家具需求做服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-browserless.html",
+    "title": "从自己的开发难题，找到工具生意",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-bugfender.html",
+    "title": "把团队排查故障的小工具做成产品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-bunnyshell.html",
+    "title": "把云平台迁移的经验做成运维工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-buttercloth.html",
+    "title": "用多年服装经验开发更舒适的衬衫",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-cam-ly.html",
+    "title": "能用的摄像头，为何没能变成好用的产品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-campertunity.html",
+    "title": "连接土地拥有者与露营者的预订平台",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-canary.html",
+    "title": "帮助演出场地与音乐人对接",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-career-sidekick.html",
+    "title": "把招聘经验整理成求职建议网站",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-chowdy.html",
+    "title": "20 位朋友试吃开始的订餐项目，为何后来关闭",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-circle.html",
+    "title": "先邀请熟悉的创作者试用社群工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-claimcompass.html",
+    "title": "帮助旅客处理航班延误索赔",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-cold-email-studio.html",
+    "title": "为企业提供邮件客户开发服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-colorado-mobile-drug-testing.html",
+    "title": "把执法经验转化为企业上门检测服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-combat-flip-flops.html",
+    "title": "从工厂见闻出发，销售鞋履与生活用品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-content-snare.html",
+    "title": "把客户迟迟不交资料的问题做成软件",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-copyai.html",
+    "title": "从多个小实验走向 AI 写作工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-corebook.html",
+    "title": "让品牌规范从静态文件变成协作工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-crabi.html",
+    "title": "在墨西哥探索线上汽车保险",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-crossnet.html",
+    "title": "把四人排球游戏做成运动用品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-css-for-js-developers.html",
+    "title": "用预售验证面向开发者的 CSS 课程",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-cuddli.html",
+    "title": "有用户的兴趣交友应用为何关闭",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-curiouscheck.html",
+    "title": "为小企业整理软件选择入口",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-deluxemaid.html",
+    "title": "通过线上预约连接本地清洁服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-denbertech.html",
+    "title": "商家感兴趣，为什么还是不愿付费",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-design-in-dc.html",
+    "title": "从电影教学转向数字设计服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-dick-at-your-door.html",
+    "title": "朋友间的玩笑，变成创意巧克力礼品店",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-dream-client-academy.html",
+    "title": "从帮熟人投广告开始的营销咨询",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-edlatimore.html",
+    "title": "把个人经历写成成长主题内容",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-embarque.html",
+    "title": "把内容写作打包成企业服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-emit.html",
+    "title": "先用现成手表做时间管理原型",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-encharge.html",
+    "title": "用文章和预售验证营销自动化需求",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-endeavorun.html",
+    "title": "围绕跑步爱好组织训练营",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-eola.html",
+    "title": "帮户外活动机构处理预订和排期",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-feedcheck.html",
+    "title": "帮助品牌整理分散在各处的商品评价",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-festivilia.html",
+    "title": "帮电影人筛选影展并处理投稿",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-fibery.html",
+    "title": "把团队知识与工作流程整合到一个工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-financer.html",
+    "title": "围绕金融产品比较制作内容网站",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-finmasters.html",
+    "title": "高投入金融内容网站的成本与增长",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-flexiple-2021.html",
+    "title": "为企业匹配经过筛选的开发者与设计师",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-flexiple.html",
+    "title": "自动化人才平台没人用，团队转向人工匹配",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-flexy.html",
+    "title": "围绕企业需求提供界面设计服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-freshconnect.html",
+    "title": "从一位客户开始送菜，生鲜平台为何没能持续",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-friday.html",
+    "title": "从远程工作经验出发设计团队沟通工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-frontend-mentor.html",
+    "title": "用真实风格项目帮助前端开发者练习",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-gadget-flow.html",
+    "title": "整理新品和众筹项目的发现平台",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-gawkbox.html",
+    "title": "让观众通过体验游戏支持主播的平台为何关闭",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-genm.html",
+    "title": "让营销学习者获得实践机会，也帮小企业找人",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-gorails.html",
+    "title": "从公开开发笔记到编程教学产品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-graphite-docs.html",
+    "title": "隐私文档工具为什么没有持续经营",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-growsurf.html",
+    "title": "初版不好用后重新聚焦客户推荐软件",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-growth-cave.html",
+    "title": "从自由职业平台开始的广告咨询",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-growthmentor.html",
+    "title": "连接创业者与增长领域导师",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-habitify.html",
+    "title": "用应用帮助用户记录日常习惯",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-hawkers.html",
+    "title": "太阳镜品牌如何使用内容创作者推广",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-headlime.html",
+    "title": "面向营销场景的 AI 写作工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-headway.html",
+    "title": "为创业团队提供产品设计与开发服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-hello-tyro.html",
+    "title": "帮初创公司招聘实习生，融资后仍未找到稳定需求",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-helpwise.html",
+    "title": "把团队内部的共享邮箱工具做成付费产品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-henry.html",
+    "title": "先培训后付费的编程课程，怎样验证有人报名",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-hubstaff.html",
+    "title": "从管理远程团队的难题出发，做工时记录工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-hyperstarter.html",
+    "title": "从免费诊断入手，为众筹项目提供推广服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-imaginovation.html",
+    "title": "从免费分类广告找客户，做企业网站和应用开发",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-impossible.html",
+    "title": "记录自己的运动挑战，逐步发展成健身内容与产品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-inked-sports.html",
+    "title": "为大学运动员和品牌搭桥，寻找赞助合作",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-inovvorx.html",
+    "title": "靠接单养产品，开发太多项目后资金耗尽",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-iwantthatflight.html",
+    "title": "从下班后写的机票比价脚本，发展成旅行网站",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-joker-greeting.html",
+    "title": "一张停不下来的音乐贺卡，怎样变成礼品生意",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-justreachout.html",
+    "title": "先卖出服务，再开发寻找媒体联系人的工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-kamua.html",
+    "title": "把横屏视频改成竖屏，做成在线剪辑工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-kimp.html",
+    "title": "从按项目接设计单，转向每月订阅服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-leadsbridge.html",
+    "title": "解决广告线索同步的麻烦，做营销工具连接服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-leilo.html",
+    "title": "从斐济旅行中的饮品体验，开始做罐装饮料",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-lemlist.html",
+    "title": "营销服务商遇到邮件工具难题，转而开发软件",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-lernin-games.html",
+    "title": "儿童教育游戏获得融资，为何最终没能走下去",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-lets-reach-success.html",
+    "title": "从个人成长博客开始，慢慢找到内容收入",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-lifewave.html",
+    "title": "通过经销商销售健康类产品的商业模式",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-linkody.html",
+    "title": "先用三周解决自己的问题，再把工具卖给别人",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-liveagent.html",
+    "title": "内部客服工具被客户看中，发展成独立产品",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-localtown.html",
+    "title": "花一年搭建交易平台，却没有先验证需求",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-locationrebel.html",
+    "title": "从记录生活改变，到分享自由职业经验",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-lockpick-entertainment.html",
+    "title": "游戏吸引了玩家，却没能留住他们",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-lunch-money.html",
+    "title": "一边接开发工作，一边制作个人记账工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-mailbrew.html",
+    "title": "把分散的信息整理成邮件，做成订阅工具",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-mangools.html",
+    "title": "从一个关键词工具，逐步扩展成搜索工具套件",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-manyrequests.html",
+    "title": "设计公司管理客户太繁琐，于是做了客户门户",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-marketmuse.html",
+    "title": "把内容策划中的重复研究，做成分析平台",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-matboard-and-more.html",
+    "title": "让顾客在线选择尺寸，定制画框和卡纸",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-mealsurfers.html",
+    "title": "连接家庭厨师与顾客，餐饮平台多次转型后的复盘",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-mentorcruise.html",
+    "title": "帮技术从业者找到导师，从手工联系开始",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/details/interview-metricspot.html",
+    "title": "为西语市场开发搜索工具，靠兼职维持初期收入",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2924.html",
+    "title": "曲奇自动售货机卖得不错，他们为什么半年后换了做法？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2925.html",
+    "title": "教练太多，怎样让客户知道你能帮什么忙？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2926.html",
+    "title": "要不要给客户提供退款保证？先算清这笔账",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2929.html",
+    "title": "网站数据那么多，先看哪几个？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2930.html",
+    "title": "他不再靠遛狗和维修换钱，把游戏骰子做成了副业",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2932.html",
+    "title": "第一家店盈利了，现在就该开第二家吗？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2933.html",
+    "title": "朋友都说点子不错，就值得投入开发吗？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2934.html",
+    "title": "不知道做什么副业？试着记录别人遇到的麻烦",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2935.html",
+    "title": "他修好二手靴子和唱片机，再卖给需要的人",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2936.html",
+    "title": "生意需要钱时，先看清融资会带来什么",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2937.html",
+    "title": "她在车库里录酸面包课程，教会更多人烘焙",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2938.html",
+    "title": "她为小商家设计虚构网红，也碰到了信任问题",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2939.html",
+    "title": "副业接了不少单，为什么账户里没剩下钱？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2940.html",
+    "title": "店铺抽成四成，手工首饰还要不要继续寄卖？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2941.html",
+    "title": "做副业之前，把机会和障碍写在同一张纸上",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2942.html",
+    "title": "她为朋友布置了一场野餐，后来把它做成了服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2943.html",
+    "title": "刚开始做内容，话题要不要选得窄一点？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2944.html",
+    "title": "他列出一百多个商品，最后选中了充气城堡",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2945.html",
+    "title": "她从车库卖科学实验包，后来收到了学校订单",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2946.html",
+    "title": "副业忙不过来，什么时候该找人帮忙？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2947.html",
+    "title": "课程价格不低，要不要提供分期付款？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2949.html",
+    "title": "她把职业转型经验，整理成教师转行指南",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2950.html",
+    "title": "社交媒体要每天发吗？先看看它帮你带来了什么",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2951.html",
+    "title": "离开领队岗位后，她把多年活动经验整理成资料",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2952.html",
+    "title": "参观酒厂的顾客总问怎么酿酒，他又开了一门课",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2953.html",
+    "title": "供应商成本越来越高，除了要求降价还能谈什么？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2954.html",
+    "title": "想帮独立漫画创作者卖作品，一定要做订阅盒吗？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2955.html",
+    "title": "副业点子有好几个，先做哪一个？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2956.html",
+    "title": "她在朋友婚礼上摆了个小摊，后来做起活动纹身服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2957.html",
+    "title": "副业进入淡季，这段时间可以做什么？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2958.html",
+    "title": "他看见游客在海边骑车，想到用另一种车带人逛一圈",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2959.html",
+    "title": "他把熟悉的里斯本，整理成远程工作者的旅行计划",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2960.html",
+    "title": "想让服务价格亲民，又怕低估自己的时间怎么办？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2961.html",
+    "title": "产品还没做出来，可以先预售吗？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2963.html",
+    "title": "他带朋友逛伦敦、顺便教拍照，后来做成了周末导览",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2964.html",
+    "title": "提供专业服务时，怎样让陌生客户愿意信任你？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2966.html",
+    "title": "客户拿走报告后又回来找他，他把一次性检查做成了长期服务",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2967.html",
+    "title": "产品和节日没什么关系，还要不要跟着做促销？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2968.html",
+    "title": "小店退款集中出现时，怎样不让现金流一下子紧起来？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2969.html",
+    "title": "做副业前，先试着弄明白一个具体客户",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2970.html",
+    "title": "总有人请她帮忙挑礼物，她把这件事做成了惊喜礼盒",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2971.html",
+    "title": "一项服务能赚钱，却越做越累，要不要停下来？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2972.html",
+    "title": "她发现学校食堂没有糖果，用农场工作挣的钱买了一批棒棒糖",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2974.html",
+    "title": "线上课程做好了，放到哪里卖？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2975.html",
+    "title": "读者问题越来越多，怎样回应才不会把自己耗尽？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2976.html",
+    "title": "有了副业点子，怎么让客户知道自己能买到什么？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2977.html",
+    "title": "自由职业者没时间发内容，她先免费写了几条样稿",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2978.html",
+    "title": "直播有了一批固定观众，人数不再增长怎么办？",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2980.html",
+    "title": "剧组临时要两件道具，她及时找到了，也找到了一份副业",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  },
+  {
+    "url": "cases/stories/2981.html",
+    "title": "课程视频剪得太慢，先从拍摄和流程里省时间",
+    "reason": "保留原稿noindex；需核对原材料和数字后决定是否开放收录"
+  }
+]

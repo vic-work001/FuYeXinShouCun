@@ -51,4 +51,13 @@ for ident, category in categories.items():
     groups[category].append(f'<a class="authorized-card project-info-card" data-kind="{"method" if category == 5 else "project"}" data-ready="true" href="cases/stories/{ident}.html"><small>{kind} · 音频改写</small><strong>{escape(title)}</strong><span class="project-read">阅读全文</span></a>')
 
 (output / 'index.html').write_text('<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../authorized/index.html"><title>副业项目库</title></head><body><p><a href="../authorized/index.html">前往副业项目库</a></p></body></html>', encoding='utf-8')
+# A deliberate audio rebuild refreshes the preserved bodies from the selected Markdown drafts.
+import json
+snapshot=root/'content/library-original-pages.json'
+if snapshot.exists():
+    originals=json.loads(snapshot.read_text())
+    for ident in categories:
+        file=output/f'{ident}.html'
+        originals[f'cases/stories/{ident}.html']=file.read_text()
+    snapshot.write_text(json.dumps(originals,ensure_ascii=False))
 print(f'已生成 {len(categories)} 篇文章；请继续运行 build-unified-library.py 生成统一目录与文章样式')

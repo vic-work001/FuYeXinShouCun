@@ -1,0 +1,8 @@
+.story-reader .article-layout,.story-reader .article-breadcrumb{display:block;max-width:900px;margin:0 auto}
+.story-reader .article-breadcrumb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reader-context{padding:14px 18px;margin:20px 0;background:#fffbea;border-left:3px solid #111;color:#454545;font-size:14px;line-height:1.9}
+.reader-context h2{font-size:17px;margin:0 0 6px;color:#111}.reader-context p{margin:0}
+.story-reader .project-fit{padding:18px;margin:24px 0;border:1px solid #ddd;border-radius:8px}
+.story-reader .project-fit dl>div{margin:12px 0}.story-reader dt{font-weight:700}.story-reader dd{margin:4px 0;line-height:1.8}
+.story-reader #article-body{user-select:none;-webkit-user-select:none}
+.reader-count-help{font-size:12px;color:#696963}
