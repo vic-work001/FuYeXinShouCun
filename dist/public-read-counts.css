@@ -5,3 +5,9 @@
 #article-meta>.village-read-count,.project-reading-meta>.village-read-count{margin:0}
 .detail-copy>.village-read-count{margin:12px 0 18px}
 @media(max-width:600px){.village-read-count{font-size:13px;margin:10px 0 20px}}
+
+.village-count-footer{margin:28px 0 20px;padding-top:16px;border-top:1px solid #e2e2db;text-align:left;}
+.village-count-footer>.village-read-count{margin:0;}
+.village-count-footer:has(>.village-read-count[hidden]){display:none;}
+.detail-body+.village-count-footer{margin:0 0 24px;padding:16px 0 0;}
+@media(max-width:600px){.village-count-footer{margin:24px 0 16px;padding-top:14px;}}
