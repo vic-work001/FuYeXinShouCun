@@ -212,3 +212,16 @@
 
 /site-analytics.84d5dcd13357.js
   Cache-Control: public, max-age=31536000, immutable
+
+/public-read-counts.2cb0b1000c41.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/public-read-counts.0c1d9b60f5a7.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/guide-reader.f47441828cc6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/article.4e5be1182f7a.js
+  Cache-Control: public, max-age=31536000, immutable
+

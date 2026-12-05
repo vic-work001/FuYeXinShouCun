@@ -1,0 +1,13 @@
+{
+  "canonicalArticle": true,
+  "inlineDeduplicated": true,
+  "sharedInlineStandaloneKey": true,
+  "noReadingDuration": true,
+  "resourceIdentity": true,
+  "invalidResourceSkipped": true,
+  "noQueries": true,
+  "failureHidden": true,
+  "optOut": true,
+  "mobileNoOverflow": true,
+  "errors": []
+}
