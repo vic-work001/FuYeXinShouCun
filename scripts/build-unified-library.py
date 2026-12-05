@@ -102,3 +102,5 @@ for item in items:
     if item['publication']=='published' and '<loc>'+loc+'</loc>' not in xml:
         xml=xml.replace('</urlset>','<url><loc>'+loc+'</loc></url>\n</urlset>')
 site.write_text(xml)
+# Reapply topic links, canonical metadata and sitemap after readers are regenerated.
+subprocess.run(['python3',str(root/'scripts/optimize-search.py')],check=True)

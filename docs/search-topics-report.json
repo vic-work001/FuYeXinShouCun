@@ -1,0 +1,36 @@
+{
+  "indexable_pages": 583,
+  "sitemap_urls": 583,
+  "noindex_preserved": 500,
+  "keywords": [
+    {
+      "keyword": "副业",
+      "url": "https://fycun.com/learning.html"
+    },
+    {
+      "keyword": "失业",
+      "url": "https://fycun.com/unemployment.html"
+    },
+    {
+      "keyword": "转行",
+      "url": "https://fycun.com/articles/guide-change-01.html"
+    },
+    {
+      "keyword": "远程",
+      "url": "https://fycun.com/articles/guide-home-08.html"
+    },
+    {
+      "keyword": "兼职",
+      "url": "https://fycun.com/articles/guide-experience-14.html"
+    },
+    {
+      "keyword": "找工作",
+      "url": "https://fycun.com/articles/guide-experience-01.html"
+    }
+  ],
+  "display_changes": false,
+  "not_done": [
+    "搜索平台账号验证与提交",
+    "实时抓取及收录排名核验"
+  ]
+}
