@@ -1,0 +1,11 @@
+/* Match the homepage's white cards, yellow selection, and dark text. */
+body.reading-page .reading-sidebar{overflow:hidden}
+body.reading-page .reading-sidebar h2{background:#fff9cd;color:#111;border-bottom:2px solid #111;font-weight:750}
+body.reading-page #node-directory{padding:8px}
+body.reading-page #node-directory a{position:relative;align-items:baseline;gap:12px;min-height:48px;padding:12px;border:1px solid transparent;border-radius:7px;background:#fff;color:#222;box-shadow:none;font-weight:500;line-height:1.7;margin:3px 0;text-decoration:none}
+body.reading-page #node-directory a:hover{background:#f5f5ed;border-color:#deded8;color:#111;box-shadow:none}
+body.reading-page #node-directory a[aria-current]{background:#fff18c;border-color:#111;color:#111;font-weight:750;box-shadow:2px 2px 0 #111}
+body.reading-page #node-directory a[aria-current]:hover{background:#fff18c;color:#111}
+body.reading-page #node-directory a span{color:inherit;font-weight:inherit}
+body.reading-page #node-directory a:focus-visible{outline:3px solid #2859b8;outline-offset:1px}
+body.reading-page #mobile-directory{background:#fff9cd;color:#111;border-color:#deded8;font:inherit;min-height:44px}
