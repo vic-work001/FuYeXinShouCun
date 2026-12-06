@@ -73,31 +73,6 @@ body.career-board{background:#f8f7f1!important;color:#151515!important}.career-b
 .career-board .category-buttons button:active{transform:translate(2px,2px);box-shadow:0 0 #151515}
 .category-buttons button[data-empty=true]:not([aria-pressed=true]) .category-name{color:#98938a}
 .category-buttons button[data-empty=true]:not([aria-pressed=true]) .category-count{background:transparent;color:#aaa}
-.career-results .board-controls{display:block;margin:0 0 16px;padding:15px 16px 12px;border:1px solid #d5cfbd;border-radius:11px;background:#f3f0e5}
-.condition-filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.condition-heading{font-size:13px;font-weight:700;color:#444;margin-right:4px;white-space:nowrap}
-.career-board .condition-chip{padding:8px 12px;min-height:38px;border:1px solid #a7a18f;border-radius:8px;font-size:13px;line-height:1.4;background:#fffdf7;box-shadow:0 1px 0 #c6c0ae;transition:transform .16s,box-shadow .16s,background .16s,border-color .16s}
-.career-board .condition-chip:hover{background:#fff7c8;border-color:#151515;transform:translateY(-2px);box-shadow:2px 3px #151515}
-.career-board .condition-chip[aria-pressed=true]{background:#fff0a5;border-color:#151515;font-weight:750;box-shadow:2px 3px #151515}
-.career-board .condition-chip:active{transform:translate(1px,1px);box-shadow:0 0 #151515}
-.filter-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:9px;min-height:0}.filter-actions:has(>[hidden]):not(:has(>:not([hidden]))){display:none}
-.condition-hint{font-size:11px;color:#817969;line-height:1.8;margin:10px 0 0}
-.condition-explanation{padding:11px 13px;border:1px solid #d7d2c3;border-radius:8px;background:#f4f1e8}.condition-explanation summary{cursor:pointer;font-size:13px;line-height:1.8;color:#555}.condition-explanation p{font-size:12px;line-height:1.9;margin-top:11px}
 @media(max-width:1100px){.career-board .category-buttons button{grid-template-columns:21px minmax(0,1fr) 24px;gap:5px;padding:8px 6px}.category-name{font-size:12px}}
-@media(max-width:760px){.career-results .board-controls{padding:13px 12px}.condition-heading{width:100%;margin:0 0 2px}.condition-filters{gap:8px}.career-board .condition-chip{font-size:12px;padding:8px 10px;min-height:38px}.condition-hint{font-size:10px}.filter-actions{gap:12px}}
-@media(prefers-reduced-motion:reduce){.marker-ready .category-selection,.career-board .category-buttons button,.category-number,.category-count,.career-board .condition-chip{transition:none!important}.career-board .category-buttons button:hover,.career-board .category-buttons button:active,.career-board .condition-chip:hover,.career-board .condition-chip:active{transform:none}.category-buttons button:hover .category-number,.category-buttons button[aria-pressed=true] .category-count{transform:none}}
-.category-buttons button .category-count{color:#625d53}
-.category-buttons button[data-empty=true]:not([aria-pressed=true]) .category-name{color:#6b655b}
-.category-buttons button[data-empty=true]:not([aria-pressed=true]) .category-count{color:#746d60}
-.category-number{color:#72695c}.condition-hint{color:#6b6355}
-.condition-filters{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
-.condition-options{display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex-basis:100%;margin-top:3px}
-.career-board .combine-toggle{margin-left:auto;border:0;border-bottom:1px solid #8c8370;border-radius:0;background:transparent;font-size:12px;padding:5px 0;min-height:30px;color:#5c5446}
-.career-board .combine-toggle[aria-pressed=true]{font-weight:750;color:#111;border-color:#111}
-.career-board .condition-chip{display:inline-flex;gap:7px;align-items:center;justify-content:center}
-.condition-chip small{font-size:10px;color:#6e6759;font-weight:400;font-variant-numeric:tabular-nums}
-.career-board .condition-chip:disabled{opacity:1;background:#eeeae1;color:#8a8478;border-color:#d1cabc;box-shadow:none;cursor:not-allowed;transform:none}
-.condition-chip:disabled small{color:#8a8478}
-@media(max-width:760px){.condition-heading{width:auto;flex:1;margin:0}.condition-options{gap:7px}.career-board .condition-chip{padding:8px 9px;gap:5px}.condition-chip small{font-size:10px}.career-board .combine-toggle{font-size:11px}}
-/* Only selected quick filters use the yellow fill. */
-.career-board .condition-chip:hover:not([aria-pressed=true]):not(:disabled){background:#fffdf7;box-shadow:1px 2px #151515;transform:translateY(-1px)}
+@media(prefers-reduced-motion:reduce){.marker-ready .category-selection,.career-board .category-buttons button,.category-number,.category-count{transition:none!important}.career-board .category-buttons button:hover,.career-board .category-buttons button:active,.category-buttons button:hover .category-number,.category-buttons button[aria-pressed=true] .category-count{transform:none}}
+.category-buttons button .category-count{color:#625d53}.category-number{color:#72695c}

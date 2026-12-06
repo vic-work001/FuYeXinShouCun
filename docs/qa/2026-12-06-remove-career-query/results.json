@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "query module removed",
+    "top keyword search retained",
+    "390 roles and 15 categories",
+    "old conditions/combine/mode/scope stripped",
+    "search refresh and empty reset",
+    "category marker and hover",
+    "detail and learning return",
+    "learning category anchor",
+    "deep link/history/Escape focus",
+    "320/390/768 without overflow",
+    "no JS errors"
+  ]
+}
