@@ -64,6 +64,17 @@ def complete_catalog(root,review):
  for item in review['frontier']:item['entry']=frontier_notes[item['title']]
  review['sourceCounts']=dict(userEntries=272,legacyRoles=122,macroAdditions=19)
  review['topics']=[];review['status']='已用于热门方向目录'
+ tags=json.loads((root/'content/career-condition-tags.json').read_text())
+ ids={r['id'] for r in review['roles']}
+ review['conditions']=[]
+ for condition in tags['conditions']:
+  explicit=set(condition['roles'].split());assert explicit<=ids,(condition['id'],explicit-ids)
+  review['conditions'].append({k:condition[k] for k in ('id','name','description')})
+  for role in review['roles']:
+   role.setdefault('conditions',[]);role.setdefault('conditionNotes',{})
+   if role['id'] in explicit or condition.get('fromServiceModes') and 'service' in role['modes']:
+    role['conditions'].append(condition['id']);role['conditionNotes'][condition['id']]=condition['reason']
+ review['conditionMethod']=tags['method']
  assert len(review['roles'])==390
  assert all(all(r.get(f) for f in ['skills','experience','barrier','trial']) and isinstance(r['learning'],list) for r in review['roles'])
  return review

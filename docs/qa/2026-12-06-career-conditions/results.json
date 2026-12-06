@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    "7 conditions",
+    "explicit AND intersection",
+    "counts reflect selected filters",
+    "conditions survive industry switch and reload",
+    "explanation and history",
+    "empty/reset",
+    "unknown and repeated params",
+    "legacy mode migration",
+    "keyboard",
+    "320/390/768",
+    "reduced motion",
+    "no JS errors"
+  ]
+}

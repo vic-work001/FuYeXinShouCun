@@ -41,4 +41,19 @@ class CareerBoardData(unittest.TestCase):
   self.assertIn('不作为新手独立接单入口',ids['n253']['barrier'])
   self.assertEqual(ids['n259']['title'],'艺术表达活动引导')
   self.assertEqual({r['group'] for r in self.roles if r['id'] in ('n017','m19')},{'security'})
-if __name__=='__main__' :unittest.main()
+ def test_conditions_are_explicit_and_explainable(self):
+  expected={'remote','flexible','entry','budget','freelance','local','specialist'}
+  self.assertEqual({x['id'] for x in self.data['conditions']},expected)
+  ids={r['id']:r for r in self.roles}
+  for r in self.roles:
+   self.assertEqual(len(r['conditions']),len(set(r['conditions'])))
+   self.assertTrue(set(r['conditions'])<=expected)
+   self.assertEqual(set(r['conditionNotes']),set(r['conditions']))
+   self.assertTrue(all(r['conditionNotes'].values()))
+  self.assertIn('entry',ids['n180']['conditions'])
+  self.assertIn('remote',ids['n176']['conditions'])
+  self.assertNotIn('remote',ids['n005']['conditions'])
+  self.assertNotIn('remote',ids['r07-1']['conditions'])
+  self.assertNotIn('entry',ids['n246']['conditions'])
+  self.assertNotIn('budget',ids['n027']['conditions'])
+if __name__=='__main__'  :unittest.main()
