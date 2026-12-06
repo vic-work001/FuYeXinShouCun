@@ -20,3 +20,11 @@
 ## 阅读版副业学习（2026-11-29）
 
 learning.html 已切换为五阶段地图、27个问题与文章阅读，不再加载填写和项目管理脚本。旧本地项目数据未删除。保留原100篇问答，新增Obsidian目录中的260篇方法文章及94篇Failory个人副业案例整理，共454篇。来源与假设情景区分；原稿事实并非本次全面核验。每篇新增资料均挂接至少一个问题，支持全文检索与独立文章页。运行 node --test tests/*.test.cjs 验证数据与逻辑。
+
+## 热门岗位栏目
+
+`dist/careers.html` 为热门岗位正式页面，沿用左侧行业分类与岗位详情，关联现有技能学习资源。`career-board.html` 保留为旧预览地址。
+
+更新步骤：`python3 scripts/build-career-board-data.py` → `python3 scripts/build-career-board.py` → `python3 scripts/add-careers-navigation.py`。其他文章生成器运行后，也应执行最后一步，使各页顶部导航保持一致。
+
+`热门岗位` 是栏目名；目录不是实时招聘信息或热度排名。学习入口仍需区分专项教程、综合课程检索和培训信息。
