@@ -42,3 +42,13 @@ body.career-board{background:#f8f7f1!important;color:#151515!important}.career-b
 @media(prefers-reduced-motion:reduce){.category-buttons button{transition:none!important}}
 @media(max-width:760px){.career-board header nav[aria-label="主导航"]{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px}.career-board header nav[aria-label="主导航"] a{text-align:center;padding:5px 0;min-width:0}}
 @media(max-width:380px){.career-board header nav[aria-label="主导航"] a{font-size:11px}}
+/* Fifteen categories remain reachable within the viewport. */
+.career-sidebar{max-height:calc(100dvh - 32px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#b8b4a7 transparent}
+.career-sidebar h2{position:sticky;top:0;z-index:1}
+.frontier-observation{margin:30px 0 0;padding:21px 24px;background:#efede5;border:1px solid #d1cdbf;border-radius:12px}
+.frontier-observation>h2{font-size:21px;margin:0 0 8px}.frontier-observation>p{font-size:13px;color:#666;line-height:1.9;margin:0 0 17px}
+.frontier-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}.frontier-grid article{min-width:0}.frontier-grid h3{font-size:15px;margin:0 0 7px}.frontier-grid p{font-size:12px;line-height:1.9;color:#666;margin:0}
+@media(max-width:900px){.frontier-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.frontier-observation{padding:18px}.frontier-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}}
+@media(min-width:761px){.career-sidebar{max-height:calc(100dvh - 205px);min-height:220px}}
+@media(min-width:761px) and (max-width:1100px){.career-sidebar{max-height:calc(100dvh - 240px)}}

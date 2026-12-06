@@ -2,7 +2,7 @@
 (() => {
   const params=new URLSearchParams(location.search);
   const id=params.get('careerRole');
-  if(!id||!/^(?:n\d{3}(?:-[123])?|r\d{2}-\d)$/.test(id))return;
+  if(!id||!/^(?:n\d{3}(?:-[123])?|r\d{2}-\d|m\d{2})$/.test(id))return;
   const main=document.querySelector('main.detail');if(!main)return;
   const title=(params.get('careerTitle')||'岗位').slice(0,80);
   const back=document.createElement('a');back.className='back career-learning-return';

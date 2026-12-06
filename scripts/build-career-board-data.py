@@ -125,6 +125,11 @@ assert set(range(1,191))=={int(s[5:]) for r in roles for s in r['sources'] if s.
 assert len([s for r in roles for s in r['sources'] if s.startswith('legacy:')])==122
 assert len({r['id'] for r in roles})==len(roles)
 result=dict(groups=groups,roles=roles,sourceCounts=dict(userEntries=190,legacyRoles=122),topics=[dict(id='solo',name='独居与单人生活'),dict(id='async',name='偏异步与文字协作')])
+(root/'content/career-board-base.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
+import runpy
+runpy.run_path(str(root/'scripts/prepare-career-review.py'),run_name='__main__')
+from career_details import complete_catalog
+result=complete_catalog(root,json.loads((root/'content/career-review/review-2026-12-06.json').read_text()))
 (root/'content/career-board.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 (root/'dist/career-board-data.js').write_text('window.careerBoardData='+json.dumps(result,ensure_ascii=False).replace('<','\\u003c')+';')
-print('岗位与服务方向:',len(roles),'学习资源关联:',sum(len(r['learning']) for r in roles),'原190项和122旧角色来源完整')
+print('正式目录：',len(result['roles']),'项，',len(result['groups']),'分类，前沿观察',len(result['frontier']),'项')

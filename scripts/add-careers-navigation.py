@@ -6,7 +6,7 @@ nav_pattern=re.compile(r'(<nav\b[^>]*aria-label="主导航"[^>]*>)(.*?)(</nav>)'
 def update(s,active=False):
  def replace(m):
   body=re.sub(r'<a\b[^>]*href="/?careers\.html"[^>]*>.*?</a>','',m[2],flags=re.S)
-  link='<a href="/careers.html"'+(' class="active" aria-current="page"' if active else '')+'>热门岗位</a>'
+  link='<a href="/careers.html"'+(' class="active" aria-current="page"' if active else '')+'>热门方向</a>'
   project=re.search(r'<a\b[^>]*>\s*副业项目(?:库)?\s*</a>',body)
   if project:body=body[:project.end()]+link+body[project.end():]
   else:body+=link

@@ -20,13 +20,13 @@
   function render(){hideTooltip();const board=$('job-board');const filtered=data.roles.filter(matches);board.replaceChildren(...filtered.map(buildRow));
     $('empty-results').hidden=filtered.length>0;board.hidden=!filtered.length;
     $('clear-filters').hidden=!(state.query||state.mode||state.allSearch);
-    const current=state.group?groups.get(state.group).name:'全部岗位';
+    const current=state.group?groups.get(state.group).name:'全部方向';
     $('selected-category').textContent=state.allSearch&&state.query?'全部分类搜索':current;
     $('result-status').textContent=filtered.length+' 项 · 悬停看简介，点击看详情与学习资源';
     $('total-count').textContent=data.roles.length+' 个岗位与服务方向';
     document.querySelectorAll('[data-group]').forEach(b=>b.setAttribute('aria-pressed',String(state.group===b.dataset.group)));
     $('mobile-category').value=state.group;$('mode-filter').value=state.mode;$('search-all').checked=state.allSearch;$('search-scope-label').hidden=!state.group;
-    $('job-search').placeholder=state.group&&!state.allSearch?'在“'+current+'”中搜索岗位或技能':'搜索全部岗位、技能，如：剪辑、RAG、家电清洗';syncUrl();
+    $('job-search').placeholder=state.group&&!state.allSearch?'在“'+current+'”中搜索岗位或技能':'搜索全部方向、技能，如：剪辑、RAG、家电清洗';syncUrl();
   }
   function reset(){state.query='';state.mode='';state.allSearch=false;$('job-search').value='';render();$('job-search').focus();}
   function selectGroup(id){state.group=groups.has(id)?id:'';state.query='';state.mode='';state.allSearch=false;$('job-search').value='';if(!new URLSearchParams(location.hash.slice(1)).has('role'))history.replaceState(null,'',location.pathname+location.search);render();const top=Math.max(0,document.querySelector('.board-toolbar').getBoundingClientRect().top+scrollY-15);if(scrollY>top)scrollTo({top,behavior:reduce?'instant':'smooth'});}

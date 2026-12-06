@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "rows": 390,
+  "groups": 15,
+  "checks": [
+    "sidebar and 5-column desktop",
+    "category counts and selected state",
+    "no topic controls",
+    "current/global search",
+    "mode/reset",
+    "legacy URLs",
+    "hover",
+    "details and deep link/history",
+    "resource link and return",
+    "skill learning anchor",
+    "Escape focus",
+    "320/390/768 layouts",
+    "no JS errors"
+  ]
+}

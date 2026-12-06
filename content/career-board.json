@@ -1,59 +1,104 @@
 {
+  "status": "已用于热门方向目录",
+  "date": "2026-12-06",
+  "counts": {
+    "userInputs": 272,
+    "previousCatalogue": 291,
+    "afterUserListMerge": 371,
+    "macroAdditionalRoles": 19,
+    "totalCandidateEntries": 390,
+    "frontierDirections": 5
+  },
   "groups": [
     {
       "id": "digital",
-      "name": "AI、数据与数字化",
+      "name": "AI、智能体与数字化",
+      "count": 34,
       "color": "purple"
     },
     {
-      "id": "content",
-      "name": "内容、直播与知识服务",
-      "color": "yellow"
-    },
-    {
-      "id": "trade",
-      "name": "电商、外贸与物流",
+      "id": "security",
+      "name": "网络、数据与隐私安全",
+      "count": 11,
       "color": "blue"
     },
     {
       "id": "industry",
       "name": "智能制造、低空与设备技术",
+      "count": 23,
       "color": "mint"
     },
     {
       "id": "energy",
       "name": "能源、电力与绿色低碳",
+      "count": 29,
       "color": "peach"
     },
     {
       "id": "care",
       "name": "银发、养老与照护",
+      "count": 20,
       "color": "mint"
     },
     {
       "id": "health",
-      "name": "健康、运动与康复",
+      "name": "医疗、康复与健康服务",
+      "count": 38,
       "color": "blue"
+    },
+    {
+      "id": "psych",
+      "name": "心理、情绪与关系支持",
+      "count": 18,
+      "color": "purple"
+    },
+    {
+      "id": "trade",
+      "name": "电商、外贸与物流",
+      "count": 25,
+      "color": "blue"
+    },
+    {
+      "id": "content",
+      "name": "内容、写作与直播",
+      "count": 55,
+      "color": "yellow"
+    },
+    {
+      "id": "game",
+      "name": "游戏、电竞与互动娱乐",
+      "count": 29,
+      "color": "purple"
     },
     {
       "id": "local",
       "name": "本地、家政与居家服务",
+      "count": 42,
       "color": "yellow"
     },
     {
       "id": "pets",
       "name": "宠物服务与用品",
+      "count": 11,
       "color": "purple"
     },
     {
       "id": "agri",
       "name": "农业、食品与农旅",
+      "count": 23,
       "color": "peach"
     },
     {
       "id": "professional",
       "name": "企业专业与生活服务",
+      "count": 20,
       "color": "purple"
+    },
+    {
+      "id": "culture",
+      "name": "传统文化、民俗与文创",
+      "count": 12,
+      "color": "yellow"
     }
   ],
   "roles": [
@@ -800,7 +845,7 @@
       "aliases": [
         "网络安全工程师"
       ],
-      "group": "digital",
+      "group": "security",
       "type": "job",
       "modes": [
         "job"
@@ -812,8 +857,8 @@
         "日志分析",
         "安全响应"
       ],
-      "barrier": "技术或合规基础较强，通识培训不能代替专业能力。需要可解释的作品与测试能力；涉及企业数据、权限与系统安全时须遵守项目规范。",
-      "trial": "对照三份真实岗位说明，分清技术操作与合规支持各自需要的基础。",
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
       "topics": [],
       "sources": [
         "user:17"
@@ -845,7 +890,7 @@
       "aliases": [
         "密码技术应用员"
       ],
-      "group": "digital",
+      "group": "security",
       "type": "job",
       "modes": [
         "job"
@@ -857,8 +902,8 @@
         "系统配置",
         "测试记录"
       ],
-      "barrier": "技术或合规基础较强，通识培训不能代替专业能力。需要可解释的作品与测试能力；涉及企业数据、权限与系统安全时须遵守项目规范。",
-      "trial": "对照三份真实岗位说明，分清技术操作与合规支持各自需要的基础。",
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
       "topics": [],
       "sources": [
         "user:18"
@@ -890,7 +935,7 @@
       "aliases": [
         "等保测评师"
       ],
-      "group": "digital",
+      "group": "security",
       "type": "job",
       "modes": [
         "job"
@@ -902,8 +947,8 @@
         "证据记录",
         "问题分析"
       ],
-      "barrier": "技术或合规基础较强，通识培训不能代替专业能力。需要可解释的作品与测试能力；涉及企业数据、权限与系统安全时须遵守项目规范。",
-      "trial": "对照三份真实岗位说明，分清技术操作与合规支持各自需要的基础。",
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
       "topics": [],
       "sources": [
         "user:19"
@@ -2345,7 +2390,7 @@
       "aliases": [
         "老年心理疏导师"
       ],
-      "group": "health",
+      "group": "psych",
       "type": "job",
       "modes": [
         "job"
@@ -2357,8 +2402,8 @@
         "服务边界",
         "记录与专业协作"
       ],
-      "barrier": "先明确是诊疗、康复治疗、训练还是生活支持；按具体职责核对教育、资格与机构条件，不把普通培训证明当作从业许可。",
-      "trial": "先区分诊疗、训练与生活支持，对照目标机构要求核对专业背景。",
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
       "topics": [],
       "sources": [
         "user:51"
@@ -2366,23 +2411,23 @@
       "learning": [
         {
           "name": "中国大学MOOC",
-          "purpose": "检索相关专业知识；不代替临床训练",
-          "kind": "专业课程检索",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
           "description": "高校课程，免费与付费并存，证书可能收费。",
           "url": "https://www.icourse163.org/",
           "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
         },
         {
-          "name": "国家高等教育智慧教育平台",
-          "purpose": "查找高校课程与专业知识",
-          "kind": "专业课程检索",
-          "description": "高校课程汇聚入口，具体学习权限以开课平台为准。",
-          "url": "https://higher.smartedu.cn/home",
-          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fhigher.smartedu.cn%2Fhome"
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
         }
       ],
       "section": "高校公开课",
-      "learningGap": "以上是专业基础检索入口，目录尚未匹配本岗位的专项实操课程。"
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
     },
     {
       "id": "n052",
@@ -4790,7 +4835,8 @@
       "trial": "用自己的录像剪出两种开头，比较信息是否清楚，不使用来源不明的片段。",
       "topics": [],
       "sources": [
-        "user:104"
+        "user:104",
+        "user:203"
       ],
       "learning": [
         {
@@ -5004,7 +5050,8 @@
       "title": "授权直播切片剪辑",
       "aliases": [
         "直播切片专员",
-        "授权切片剪辑"
+        "授权切片剪辑",
+        "直播切片剪辑"
       ],
       "group": "content",
       "type": "job",
@@ -5024,7 +5071,8 @@
       "topics": [],
       "sources": [
         "user:109",
-        "legacy:r10-1"
+        "legacy:r10-1",
+        "user:205"
       ],
       "learning": [
         {
@@ -5652,7 +5700,7 @@
       "aliases": [
         "心理咨询师（持证）"
       ],
-      "group": "health",
+      "group": "psych",
       "type": "job",
       "modes": [
         "job"
@@ -5664,8 +5712,8 @@
         "服务边界",
         "记录与专业协作"
       ],
-      "barrier": "需系统专业训练、实践、督导与伦理能力，并核实机构要求。培训结业或水平评价不等同于国家职业资格；不把心理咨询与医疗诊疗混为一谈。",
-      "trial": "先区分诊疗、训练与生活支持，对照目标机构要求核对专业背景。",
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
       "topics": [],
       "sources": [
         "user:122"
@@ -5673,23 +5721,23 @@
       "learning": [
         {
           "name": "中国大学MOOC",
-          "purpose": "检索相关专业知识；不代替临床训练",
-          "kind": "专业课程检索",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
           "description": "高校课程，免费与付费并存，证书可能收费。",
           "url": "https://www.icourse163.org/",
           "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
         },
         {
-          "name": "国家高等教育智慧教育平台",
-          "purpose": "查找高校课程与专业知识",
-          "kind": "专业课程检索",
-          "description": "高校课程汇聚入口，具体学习权限以开课平台为准。",
-          "url": "https://higher.smartedu.cn/home",
-          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fhigher.smartedu.cn%2Fhome"
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
         }
       ],
       "section": "高校公开课",
-      "learningGap": "以上是专业基础检索入口，目录尚未匹配本岗位的专项实操课程。"
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
     },
     {
       "id": "n123",
@@ -6940,7 +6988,7 @@
       "aliases": [
         "压力疏导、情绪健康顾问"
       ],
-      "group": "health",
+      "group": "psych",
       "type": "service",
       "modes": [
         "service"
@@ -6952,8 +7000,8 @@
         "服务边界",
         "记录与专业协作"
       ],
-      "barrier": "先明确是诊疗、康复治疗、训练还是生活支持；按具体职责核对教育、资格与机构条件，不把普通培训证明当作从业许可。",
-      "trial": "先区分诊疗、训练与生活支持，对照目标机构要求核对专业背景。",
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
       "topics": [],
       "sources": [
         "user:150"
@@ -6961,23 +7009,23 @@
       "learning": [
         {
           "name": "中国大学MOOC",
-          "purpose": "检索相关专业知识；不代替临床训练",
-          "kind": "专业课程检索",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
           "description": "高校课程，免费与付费并存，证书可能收费。",
           "url": "https://www.icourse163.org/",
           "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
         },
         {
-          "name": "国家高等教育智慧教育平台",
-          "purpose": "查找高校课程与专业知识",
-          "kind": "专业课程检索",
-          "description": "高校课程汇聚入口，具体学习权限以开课平台为准。",
-          "url": "https://higher.smartedu.cn/home",
-          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fhigher.smartedu.cn%2Fhome"
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
         }
       ],
       "section": "高校公开课",
-      "learningGap": "以上是专业基础检索入口，目录尚未匹配本岗位的专项实操课程。"
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
     },
     {
       "id": "n151",
@@ -9252,7 +9300,7 @@
       "aliases": [
         "网络安全与数据合规"
       ],
-      "group": "digital",
+      "group": "security",
       "type": "job",
       "modes": [
         "job"
@@ -9265,8 +9313,8 @@
         "需求拆解",
         "测试与文档"
       ],
-      "barrier": "技术或合规基础较强，通识培训不能代替专业能力",
-      "trial": "对照三份真实岗位说明，分清技术操作与合规支持各自需要的基础。",
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
       "topics": [],
       "sources": [
         "legacy:r05-1"
@@ -9298,7 +9346,7 @@
       "aliases": [
         "网络安全与数据合规"
       ],
-      "group": "digital",
+      "group": "security",
       "type": "job",
       "modes": [
         "job"
@@ -9311,8 +9359,8 @@
         "需求拆解",
         "测试与文档"
       ],
-      "barrier": "技术或合规基础较强，通识培训不能代替专业能力",
-      "trial": "对照三份真实岗位说明，分清技术操作与合规支持各自需要的基础。",
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
       "topics": [],
       "sources": [
         "legacy:r05-2"
@@ -9859,7 +9907,7 @@
       "aliases": [
         "游戏直播与电竞内容"
       ],
-      "group": "content",
+      "group": "game",
       "type": "job",
       "modes": [
         "job",
@@ -9874,8 +9922,8 @@
         "版权判断",
         "需求沟通"
       ],
-      "barrier": "差异化、规则和持续产出；独立主播收入波动大",
-      "trial": "用有权使用的素材做一个解说片段，记录准备和后期实际用时。",
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
       "topics": [],
       "sources": [
         "legacy:r13-1"
@@ -9907,7 +9955,7 @@
       "aliases": [
         "游戏直播与电竞内容"
       ],
-      "group": "content",
+      "group": "game",
       "type": "job",
       "modes": [
         "job",
@@ -9922,8 +9970,8 @@
         "版权判断",
         "需求沟通"
       ],
-      "barrier": "差异化、规则和持续产出；独立主播收入波动大",
-      "trial": "用有权使用的素材做一个解说片段，记录准备和后期实际用时。",
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
       "topics": [],
       "sources": [
         "legacy:r13-2"
@@ -9955,7 +10003,7 @@
       "aliases": [
         "电竞场馆与电竞酒店服务"
       ],
-      "group": "content",
+      "group": "game",
       "type": "job",
       "modes": [
         "job",
@@ -9969,8 +10017,8 @@
         "版权判断",
         "需求沟通"
       ],
-      "barrier": "经营另有物业、设备、消防与现金流门槛",
-      "trial": "先了解一线岗位的一天，再分别核算应聘要求与自己开店需要的资源。",
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
       "topics": [],
       "sources": [
         "legacy:r14-1"
@@ -10002,7 +10050,7 @@
       "aliases": [
         "电竞场馆与电竞酒店服务"
       ],
-      "group": "content",
+      "group": "game",
       "type": "job",
       "modes": [
         "job",
@@ -10016,8 +10064,8 @@
         "版权判断",
         "需求沟通"
       ],
-      "barrier": "经营另有物业、设备、消防与现金流门槛",
-      "trial": "先了解一线岗位的一天，再分别核算应聘要求与自己开店需要的资源。",
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
       "topics": [],
       "sources": [
         "legacy:r14-2"
@@ -11533,7 +11581,7 @@
       "aliases": [
         "心理健康与社会工作支持"
       ],
-      "group": "health",
+      "group": "professional",
       "type": "job",
       "modes": [
         "job",
@@ -11579,7 +11627,7 @@
       "aliases": [
         "心理健康与社会工作支持"
       ],
-      "group": "health",
+      "group": "professional",
       "type": "job",
       "modes": [
         "job",
@@ -13341,20 +13389,4523 @@
       ],
       "section": "综合平台",
       "learningGap": "以下入口用于检索相关基础知识，专项课程与实操要求仍需核对。"
-    }
-  ],
-  "sourceCounts": {
-    "userEntries": 190,
-    "legacyRoles": 122
-  },
-  "topics": [
-    {
-      "id": "solo",
-      "name": "独居与单人生活"
     },
     {
-      "id": "async",
-      "name": "偏异步与文字协作"
+      "id": "n191",
+      "title": "自媒体账号操盘手",
+      "aliases": [
+        "自媒体账号操盘手"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "组织账号定位、内容生产、发布与运营复盘。",
+      "sources": [
+        "user:191"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n192",
+      "title": "垂直领域博主",
+      "aliases": [
+        "垂直领域博主"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service",
+        "business"
+      ],
+      "what": "围绕熟悉领域持续制作可核实的内容。",
+      "sources": [
+        "user:192"
+      ],
+      "experience": "写作、阅读、资料整理、编辑或熟悉的行业知识",
+      "skills": [
+        "资料查证",
+        "叙事与结构",
+        "编辑修订"
+      ],
+      "barrier": "需要作品、持续交付与修改能力；小说、推文和有声改编分别核对文本与改编授权。",
+      "trial": "用自有主题写一份短稿，附资料依据和一轮修改记录；改编练习只用自有或已获授权文本。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n193",
+      "title": "公众号撰稿人",
+      "aliases": [
+        "公众号撰稿人"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "根据读者需求查证资料、写作与编辑公众号文章。",
+      "sources": [
+        "user:193"
+      ],
+      "experience": "写作、阅读、资料整理、编辑或熟悉的行业知识",
+      "skills": [
+        "资料查证",
+        "叙事与结构",
+        "编辑修订"
+      ],
+      "barrier": "需要作品、持续交付与修改能力；小说、推文和有声改编分别核对文本与改编授权。",
+      "trial": "用自有主题写一份短稿，附资料依据和一轮修改记录；改编练习只用自有或已获授权文本。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n194",
+      "title": "小红书文案写手",
+      "aliases": [
+        "小红书文案写手"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "围绕平台内容场景完成图文与标题写作。",
+      "sources": [
+        "user:194"
+      ],
+      "experience": "写作、阅读、资料整理、编辑或熟悉的行业知识",
+      "skills": [
+        "资料查证",
+        "叙事与结构",
+        "编辑修订"
+      ],
+      "barrier": "需要作品、持续交付与修改能力；小说、推文和有声改编分别核对文本与改编授权。",
+      "trial": "用自有主题写一份短稿，附资料依据和一轮修改记录；改编练习只用自有或已获授权文本。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n195",
+      "title": "抖音脚本编剧",
+      "aliases": [
+        "抖音脚本编剧"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "把选题转成口播、分镜与拍摄脚本。",
+      "sources": [
+        "user:195"
+      ],
+      "experience": "写作、阅读、资料整理、编辑或熟悉的行业知识",
+      "skills": [
+        "资料查证",
+        "叙事与结构",
+        "编辑修订"
+      ],
+      "barrier": "需要作品、持续交付与修改能力；小说、推文和有声改编分别核对文本与改编授权。",
+      "trial": "用自有主题写一份短稿，附资料依据和一轮修改记录；改编练习只用自有或已获授权文本。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n196",
+      "title": "网文小说作者",
+      "aliases": [
+        "网文小说作者"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service",
+        "business"
+      ],
+      "what": "构思并持续创作故事，按约定完成修订和交稿。",
+      "sources": [
+        "user:196"
+      ],
+      "experience": "写作、阅读、资料整理、编辑或熟悉的行业知识",
+      "skills": [
+        "资料查证",
+        "叙事与结构",
+        "编辑修订"
+      ],
+      "barrier": "需要作品、持续交付与修改能力；小说、推文和有声改编分别核对文本与改编授权。",
+      "trial": "用自有主题写一份短稿，附资料依据和一轮修改记录；改编练习只用自有或已获授权文本。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n197",
+      "title": "小说签约编辑",
+      "aliases": [
+        "小说签约编辑"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "评估稿件、沟通作者与跟进内容生产。",
+      "sources": [
+        "user:197"
+      ],
+      "experience": "写作、阅读、资料整理、编辑或熟悉的行业知识",
+      "skills": [
+        "资料查证",
+        "叙事与结构",
+        "编辑修订"
+      ],
+      "barrier": "需要作品、持续交付与修改能力；小说、推文和有声改编分别核对文本与改编授权。",
+      "trial": "用自有主题写一份短稿，附资料依据和一轮修改记录；改编练习只用自有或已获授权文本。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n198",
+      "title": "小说推文文案师",
+      "aliases": [
+        "小说推文文案师"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "在取得相应授权后制作小说推广文案。",
+      "sources": [
+        "user:198"
+      ],
+      "experience": "写作、阅读、资料整理、编辑或熟悉的行业知识",
+      "skills": [
+        "资料查证",
+        "叙事与结构",
+        "编辑修订"
+      ],
+      "barrier": "需要作品、持续交付与修改能力；小说、推文和有声改编分别核对文本与改编授权。",
+      "trial": "用自有主题写一份短稿，附资料依据和一轮修改记录；改编练习只用自有或已获授权文本。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n199",
+      "title": "小说有声书文稿改编",
+      "aliases": [
+        "小说有声书文稿改编"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "按音频表达需求改编已获授权的文本。",
+      "sources": [
+        "user:199"
+      ],
+      "experience": "录音、语言表达、配音、剪辑或声音后期经验",
+      "skills": [
+        "文本理解",
+        "录音与音频编辑",
+        "版本与授权检查"
+      ],
+      "barrier": "需要样音、录音环境和交付规范；AI语音、角色声音、文本和配乐的使用权限分别确认。",
+      "trial": "用自己写的短文制作30秒样音或校对示例，保留原稿、修改点和输出规格。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n200",
+      "title": "有声书配音员",
+      "aliases": [
+        "有声书配音员"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "按角色、叙述和录音要求录制有声内容。",
+      "sources": [
+        "user:200"
+      ],
+      "experience": "录音、语言表达、配音、剪辑或声音后期经验",
+      "skills": [
+        "文本理解",
+        "录音与音频编辑",
+        "版本与授权检查"
+      ],
+      "barrier": "需要样音、录音环境和交付规范；AI语音、角色声音、文本和配乐的使用权限分别确认。",
+      "trial": "用自己写的短文制作30秒样音或校对示例，保留原稿、修改点和输出规格。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n201",
+      "title": "短视频旁白配音",
+      "aliases": [
+        "短视频旁白配音"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "围绕短视频文本完成旁白录制与交付。",
+      "sources": [
+        "user:201"
+      ],
+      "experience": "录音、语言表达、配音、剪辑或声音后期经验",
+      "skills": [
+        "文本理解",
+        "录音与音频编辑",
+        "版本与授权检查"
+      ],
+      "barrier": "需要样音、录音环境和交付规范；AI语音、角色声音、文本和配乐的使用权限分别确认。",
+      "trial": "用自己写的短文制作30秒样音或校对示例，保留原稿、修改点和输出规格。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n202",
+      "title": "AI配音后期校对",
+      "aliases": [
+        "AI配音后期校对"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "检查AI语音的读音、停顿、情绪与文本一致性。",
+      "sources": [
+        "user:202"
+      ],
+      "experience": "录音、语言表达、配音、剪辑或声音后期经验",
+      "skills": [
+        "文本理解",
+        "录音与音频编辑",
+        "版本与授权检查"
+      ],
+      "barrier": "需要样音、录音环境和交付规范；AI语音、角色声音、文本和配乐的使用权限分别确认。",
+      "trial": "用自己写的短文制作30秒样音或校对示例，保留原稿、修改点和输出规格。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n204",
+      "title": "长视频剪辑、纪录片剪辑",
+      "aliases": [
+        "长视频剪辑、纪录片剪辑"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "组织长篇叙事、素材结构和声音画面节奏。",
+      "sources": [
+        "user:204"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n206",
+      "title": "合规混剪二创",
+      "aliases": [
+        "合规混剪二创"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "在素材许可和用途边界内完成重新剪辑与表达。",
+      "sources": [
+        "user:206"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n207",
+      "title": "带货文案策划",
+      "aliases": [
+        "带货文案策划"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "围绕真实商品信息制作推广文案和内容方案。",
+      "sources": [
+        "user:207"
+      ],
+      "experience": "写作、阅读、资料整理、编辑或熟悉的行业知识",
+      "skills": [
+        "资料查证",
+        "叙事与结构",
+        "编辑修订"
+      ],
+      "barrier": "需要作品、持续交付与修改能力；小说、推文和有声改编分别核对文本与改编授权。",
+      "trial": "用自有主题写一份短稿，附资料依据和一轮修改记录；改编练习只用自有或已获授权文本。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n208",
+      "title": "带货选品专员",
+      "aliases": [
+        "带货选品专员"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "比较商品、渠道、成本和履约条件。",
+      "sources": [
+        "user:208"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n209",
+      "title": "带货投流专员",
+      "aliases": [
+        "带货投流专员"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "管理推广素材、预算、受众和效果分析。",
+      "sources": [
+        "user:209"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n210",
+      "title": "直播主播",
+      "aliases": [
+        "直播主播"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job",
+        "service"
+      ],
+      "what": "按直播内容与商品要求完成出镜表达和互动。",
+      "sources": [
+        "user:210"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n211",
+      "title": "助播",
+      "aliases": [
+        "助播"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "协助主播完成演示、互动与现场流程。",
+      "sources": [
+        "user:211"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n212",
+      "title": "直播场控",
+      "aliases": [
+        "直播场控"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "协同直播节奏、现场人员和异常处理。",
+      "sources": [
+        "user:212"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n213",
+      "title": "直播中控",
+      "aliases": [
+        "直播中控"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "维护直播工具、商品链接与操作流程。",
+      "sources": [
+        "user:213"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n214",
+      "title": "直播复盘分析师",
+      "aliases": [
+        "直播复盘分析师"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "整理直播数据与内容记录，提出可验证的改进。",
+      "sources": [
+        "user:214"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n215",
+      "title": "直播商品链接上架专员",
+      "aliases": [
+        "直播商品链接上架专员"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "核对商品信息、库存、活动条件和上架状态。",
+      "sources": [
+        "user:215"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n216",
+      "title": "带货短视频素材拍摄",
+      "aliases": [
+        "带货短视频素材拍摄"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "根据商品信息和脚本拍摄推广素材。",
+      "sources": [
+        "user:216"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n217",
+      "title": "直播话术策划师",
+      "aliases": [
+        "直播话术策划师"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "编排真实准确的商品说明、互动与服务话术。",
+      "sources": [
+        "user:217"
+      ],
+      "experience": "写作、阅读、资料整理、编辑或熟悉的行业知识",
+      "skills": [
+        "资料查证",
+        "叙事与结构",
+        "编辑修订"
+      ],
+      "barrier": "需要作品、持续交付与修改能力；小说、推文和有声改编分别核对文本与改编授权。",
+      "trial": "用自有主题写一份短稿，附资料依据和一轮修改记录；改编练习只用自有或已获授权文本。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索写作、文学与表达基础课程",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n218",
+      "title": "MCN达人商务对接",
+      "aliases": [
+        "MCN达人商务对接"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "核对合作需求、报价、授权、合同与交付。",
+      "sources": [
+        "user:218"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n219",
+      "title": "短视频封面设计师",
+      "aliases": [
+        "短视频封面设计师"
+      ],
+      "group": "content",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "根据内容与平台尺寸制作封面视觉。",
+      "sources": [
+        "user:219"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n220",
+      "title": "带货私域转化运营",
+      "aliases": [
+        "带货私域转化运营"
+      ],
+      "group": "content",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "维护用户沟通、商品服务、转化流程和售后。",
+      "sources": [
+        "user:220"
+      ],
+      "experience": "运营、销售、客服、活动执行或表格分析经验",
+      "skills": [
+        "流程与现场协同",
+        "商品与内容核对",
+        "数据复盘"
+      ],
+      "barrier": "核对实际分工、平台规则、广告与商品信息、授权和绩效口径；不把流量预测当成交承诺。",
+      "trial": "选一个公开可观察的直播或运营场景，写一份流程和复盘提纲，不使用他人的非公开经营数据。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        },
+        {
+          "name": "国家开放大学终身教育平台",
+          "purpose": "检索运营、商业沟通与办公分析基础",
+          "kind": "课程检索",
+          "description": "办公、摄影、英语及实用技能，权限以课程页为准。",
+          "url": "https://le.ouchn.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E5%BC%80%E6%94%BE%E5%A4%A7%E5%AD%A6%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fle.ouchn.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n221",
+      "title": "游戏测试工程师（QA）",
+      "aliases": [
+        "游戏测试工程师（QA）"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "依据测试用例检查游戏功能、兼容和异常。",
+      "sources": [
+        "user:221"
+      ],
+      "experience": "编程、软件测试、数学、计算机或系统实施经验",
+      "skills": [
+        "测试用例",
+        "问题复现",
+        "版本与兼容检查"
+      ],
+      "barrier": "需要可运行的作品与实际调试能力，框架、性能和项目协作要求依岗位核对。",
+      "trial": "使用自己制作或获准测试的演示项目，提交可复现的问题记录与测试用例。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "freeCodeCamp",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "免费编程课程与项目练习，含中文内容。",
+          "url": "https://www.freecodecamp.org/chinese/",
+          "href": "resource.html?name=freeCodeCamp&url=https%3A%2F%2Fwww.freecodecamp.org%2Fchinese%2F"
+        },
+        {
+          "name": "MDN Web Docs",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "学习HTML、CSS和JavaScript的开放文档。",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development",
+          "href": "resource.html?name=MDN+Web+Docs&url=https%3A%2F%2Fdeveloper.mozilla.org%2Fzh-CN%2Fdocs%2FLearn_web_development"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n222",
+      "title": "游戏策划（系统/数值/关卡）",
+      "aliases": [
+        "游戏策划（系统/数值/关卡）"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "围绕具体分工设计玩法、规则、数值或关卡。",
+      "sources": [
+        "user:222"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n223",
+      "title": "游戏原画设计师",
+      "aliases": [
+        "游戏原画设计师"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "根据项目风格完成角色或场景的视觉设计。",
+      "sources": [
+        "user:223"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n224",
+      "title": "游戏3D建模师",
+      "aliases": [
+        "游戏3D建模师"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "按美术与运行要求制作模型、材质与交付文件。",
+      "sources": [
+        "user:224"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n225",
+      "title": "游戏动画师",
+      "aliases": [
+        "游戏动画师"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "制作角色或场景动作并配合引擎验证。",
+      "sources": [
+        "user:225"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n226",
+      "title": "游戏特效师",
+      "aliases": [
+        "游戏特效师"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "制作符合画面与性能要求的视觉效果。",
+      "sources": [
+        "user:226"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n227",
+      "title": "游戏客户端开发工程师",
+      "aliases": [
+        "游戏客户端开发工程师"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "开发游戏交互、表现和客户端功能。",
+      "sources": [
+        "user:227"
+      ],
+      "experience": "编程、软件测试、数学、计算机或系统实施经验",
+      "skills": [
+        "编程与版本管理",
+        "系统测试",
+        "技术文档"
+      ],
+      "barrier": "需要可运行的作品与实际调试能力，框架、性能和项目协作要求依岗位核对。",
+      "trial": "用公开工具做一个最小可运行示例，附运行步骤、测试与已知限制。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "freeCodeCamp",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "免费编程课程与项目练习，含中文内容。",
+          "url": "https://www.freecodecamp.org/chinese/",
+          "href": "resource.html?name=freeCodeCamp&url=https%3A%2F%2Fwww.freecodecamp.org%2Fchinese%2F"
+        },
+        {
+          "name": "MDN Web Docs",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "学习HTML、CSS和JavaScript的开放文档。",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development",
+          "href": "resource.html?name=MDN+Web+Docs&url=https%3A%2F%2Fdeveloper.mozilla.org%2Fzh-CN%2Fdocs%2FLearn_web_development"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n228",
+      "title": "游戏服务器开发工程师",
+      "aliases": [
+        "游戏服务器开发工程师"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "开发服务端逻辑、数据与运行服务。",
+      "sources": [
+        "user:228"
+      ],
+      "experience": "编程、软件测试、数学、计算机或系统实施经验",
+      "skills": [
+        "编程与版本管理",
+        "系统测试",
+        "技术文档"
+      ],
+      "barrier": "需要可运行的作品与实际调试能力，框架、性能和项目协作要求依岗位核对。",
+      "trial": "用公开工具做一个最小可运行示例，附运行步骤、测试与已知限制。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "freeCodeCamp",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "免费编程课程与项目练习，含中文内容。",
+          "url": "https://www.freecodecamp.org/chinese/",
+          "href": "resource.html?name=freeCodeCamp&url=https%3A%2F%2Fwww.freecodecamp.org%2Fchinese%2F"
+        },
+        {
+          "name": "MDN Web Docs",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "学习HTML、CSS和JavaScript的开放文档。",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development",
+          "href": "resource.html?name=MDN+Web+Docs&url=https%3A%2F%2Fdeveloper.mozilla.org%2Fzh-CN%2Fdocs%2FLearn_web_development"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n229",
+      "title": "游戏叙事编剧",
+      "aliases": [
+        "游戏叙事编剧"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "协同玩法设计故事、角色、对白和叙事文本。",
+      "sources": [
+        "user:229"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n230",
+      "title": "游戏配音、游戏台词录制",
+      "aliases": [
+        "游戏配音、游戏台词录制"
+      ],
+      "group": "game",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "根据角色与台词要求录音并完成版本交付。",
+      "sources": [
+        "user:230"
+      ],
+      "experience": "录音、语言表达、配音、剪辑或声音后期经验",
+      "skills": [
+        "文本理解",
+        "录音与音频编辑",
+        "版本与授权检查"
+      ],
+      "barrier": "需要样音、录音环境和交付规范；AI语音、角色声音、文本和配乐的使用权限分别确认。",
+      "trial": "用自己写的短文制作30秒样音或校对示例，保留原稿、修改点和输出规格。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索音视频工具与声音制作基础；具体配音专项课仍需核对",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n231",
+      "title": "游戏攻略创作者",
+      "aliases": [
+        "游戏攻略创作者"
+      ],
+      "group": "game",
+      "type": "service",
+      "modes": [
+        "service",
+        "business"
+      ],
+      "what": "测试玩法、核实信息并制作攻略内容。",
+      "sources": [
+        "user:231"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n232",
+      "title": "游戏主播、游戏实况博主",
+      "aliases": [
+        "游戏主播、游戏实况博主"
+      ],
+      "group": "game",
+      "type": "service",
+      "modes": [
+        "service",
+        "business"
+      ],
+      "what": "制作游戏实况内容并维护直播或视频账号。",
+      "sources": [
+        "user:232"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n233",
+      "title": "游戏剪辑、高光切片剪辑",
+      "aliases": [
+        "游戏剪辑、高光切片剪辑"
+      ],
+      "group": "game",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "在授权边界内整理实况素材并制作剪辑。",
+      "sources": [
+        "user:233"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n234",
+      "title": "游戏陪玩、游戏教练（教学）",
+      "aliases": [
+        "游戏陪玩、游戏教练（教学）"
+      ],
+      "group": "game",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "按清晰服务约定提供游戏协作或技能教学。",
+      "sources": [
+        "user:234"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n235",
+      "title": "游戏社群管理员",
+      "aliases": [
+        "游戏社群管理员"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "维护社区内容、活动规则与玩家反馈。",
+      "sources": [
+        "user:235"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n236",
+      "title": "游戏推广/发行专员",
+      "aliases": [
+        "游戏推广/发行专员"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "协同市场、渠道、内容与发行运营。",
+      "sources": [
+        "user:236"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n237",
+      "title": "游戏本地化翻译",
+      "aliases": [
+        "游戏本地化翻译"
+      ],
+      "group": "game",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "根据语境与术语翻译界面、剧情和运营文本。",
+      "sources": [
+        "user:237"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n238",
+      "title": "游戏数据分析师",
+      "aliases": [
+        "游戏数据分析师"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "分析游戏行为、留存与运营数据。",
+      "sources": [
+        "user:238"
+      ],
+      "experience": "编程、软件测试、数学、计算机或系统实施经验",
+      "skills": [
+        "编程与版本管理",
+        "系统测试",
+        "技术文档"
+      ],
+      "barrier": "需要可运行的作品与实际调试能力，框架、性能和项目协作要求依岗位核对。",
+      "trial": "用公开工具做一个最小可运行示例，附运行步骤、测试与已知限制。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "freeCodeCamp",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "免费编程课程与项目练习，含中文内容。",
+          "url": "https://www.freecodecamp.org/chinese/",
+          "href": "resource.html?name=freeCodeCamp&url=https%3A%2F%2Fwww.freecodecamp.org%2Fchinese%2F"
+        },
+        {
+          "name": "MDN Web Docs",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "学习HTML、CSS和JavaScript的开放文档。",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development",
+          "href": "resource.html?name=MDN+Web+Docs&url=https%3A%2F%2Fdeveloper.mozilla.org%2Fzh-CN%2Fdocs%2FLearn_web_development"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n239",
+      "title": "游戏UI设计师",
+      "aliases": [
+        "游戏UI设计师"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "设计游戏界面、信息层级和交互视觉。",
+      "sources": [
+        "user:239"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n240",
+      "title": "电竞解说",
+      "aliases": [
+        "电竞解说"
+      ],
+      "group": "game",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "理解赛事与比赛进程，提供现场或录播解说。",
+      "sources": [
+        "user:240"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n241",
+      "title": "电竞赛事运营",
+      "aliases": [
+        "电竞赛事运营"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "协同赛程、场地、参赛、转播和现场执行。",
+      "sources": [
+        "user:241"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n242",
+      "title": "游戏模组设计师（合规）",
+      "aliases": [
+        "游戏模组设计师（合规）"
+      ],
+      "group": "game",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "在授权与工具规则允许范围内制作模组内容。",
+      "sources": [
+        "user:242"
+      ],
+      "experience": "编程、软件测试、数学、计算机或系统实施经验",
+      "skills": [
+        "编程与版本管理",
+        "系统测试",
+        "技术文档"
+      ],
+      "barrier": "需要可运行的作品与实际调试能力，框架、性能和项目协作要求依岗位核对。",
+      "trial": "用公开工具做一个最小可运行示例，附运行步骤、测试与已知限制。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "freeCodeCamp",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "免费编程课程与项目练习，含中文内容。",
+          "url": "https://www.freecodecamp.org/chinese/",
+          "href": "resource.html?name=freeCodeCamp&url=https%3A%2F%2Fwww.freecodecamp.org%2Fchinese%2F"
+        },
+        {
+          "name": "MDN Web Docs",
+          "purpose": "编程与Web开发基础，专项引擎和设备技能需另行学习",
+          "kind": "课程检索",
+          "description": "学习HTML、CSS和JavaScript的开放文档。",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development",
+          "href": "resource.html?name=MDN+Web+Docs&url=https%3A%2F%2Fdeveloper.mozilla.org%2Fzh-CN%2Fdocs%2FLearn_web_development"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n243",
+      "title": "游戏道具/周边设计",
+      "aliases": [
+        "游戏道具/周边设计"
+      ],
+      "group": "game",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "在授权范围内设计游戏相关商品或美术物料。",
+      "sources": [
+        "user:243"
+      ],
+      "experience": "视觉设计、摄影、视频剪辑、绘画或素材管理经验",
+      "skills": [
+        "构图与视觉表达",
+        "制作工具",
+        "格式与素材授权"
+      ],
+      "barrier": "需要对应作品和修改交付能力；不因混剪或AI制作就免除素材、肖像与版权核对。",
+      "trial": "用自有素材制作一个封面、短片或视觉练习，说明使用场景、版本与素材来源。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "Skillshare",
+          "purpose": "检索设计、剪辑与影像制作基础",
+          "kind": "课程检索",
+          "description": "设计、摄影、插画与创意实践课程，以订阅学习为主；试用条件以当期页面为准。",
+          "url": "https://www.skillshare.com/",
+          "href": "resource.html?name=Skillshare&url=https%3A%2F%2Fwww.skillshare.com%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n244",
+      "title": "游戏直播复盘、数据复盘师",
+      "aliases": [
+        "游戏直播复盘、数据复盘师"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "分析游戏直播内容与数据并形成改进记录。",
+      "sources": [
+        "user:244"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n245",
+      "title": "游戏客服、玩家运营",
+      "aliases": [
+        "游戏客服、玩家运营"
+      ],
+      "group": "game",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "处理玩家咨询、工单、活动与社区服务。",
+      "sources": [
+        "user:245"
+      ],
+      "experience": "游戏项目、内容制作、玩家服务、活动或技术经验",
+      "skills": [
+        "游戏分工与工具",
+        "项目交付",
+        "版本与授权"
+      ],
+      "barrier": "依据策划、美术、研发、运营等具体分工核对作品与协作能力；模组、素材和周边遵守授权，不提供私服、破解或代练入口。",
+      "trial": "围绕自创或允许使用的游戏素材，完成一份可展示的小样、测试报告或活动方案。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "我要自学网",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "办公、设计、剪辑及编程教程，部分内容收费。",
+          "url": "https://www.51zxw.net/",
+          "href": "resource.html?name=%E6%88%91%E8%A6%81%E8%87%AA%E5%AD%A6%E7%BD%91&url=https%3A%2F%2Fwww.51zxw.net%2F"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索制作工具与专业基础；游戏引擎和专项实训尚需补充",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "n246",
+      "title": "医疗机构心理专业岗位",
+      "aliases": [
+        "临床心理师（持证）"
+      ],
+      "group": "psych",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "按所在地区与医疗机构实际分工从事心理相关专业工作。",
+      "sources": [
+        "user:246"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "此方向须在相应专业机构、训练与职责体系内核对条件，不作为新手独立接单入口。危机支持和成瘾服务需有专业协作与转介机制，不能用普通陪伴或培训证明替代。",
+      "trial": "先了解专业教育、机构岗位分工和训练路径，只整理公开岗位信息，不独立承接个案。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n247",
+      "title": "学校心理辅导老师",
+      "aliases": [
+        "学校心理辅导老师"
+      ],
+      "group": "psych",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "组织学校心理健康教育、学生支持与专业转介。",
+      "sources": [
+        "user:247"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n248",
+      "title": "家庭婚姻咨询师",
+      "aliases": [
+        "家庭婚姻咨询师"
+      ],
+      "group": "psych",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "在专业能力和服务边界内支持家庭关系沟通。",
+      "sources": [
+        "user:248"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n249",
+      "title": "团体心理带领师",
+      "aliases": [
+        "团体心理带领师"
+      ],
+      "group": "psych",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "按训练、方案与伦理要求组织团体活动。",
+      "sources": [
+        "user:249"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n250",
+      "title": "心理科普博主",
+      "aliases": [
+        "心理科普博主"
+      ],
+      "group": "psych",
+      "type": "service",
+      "modes": [
+        "service",
+        "business"
+      ],
+      "what": "依据可靠资料解释心理知识并区分科普与诊疗。",
+      "sources": [
+        "user:250"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n251",
+      "title": "心理测评解读师",
+      "aliases": [
+        "心理测评解读师"
+      ],
+      "group": "psych",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "在工具授权、适用范围与专业能力内解释测评信息。",
+      "sources": [
+        "user:251"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n252",
+      "title": "心理课程助教",
+      "aliases": [
+        "心理课程助教"
+      ],
+      "group": "psych",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "协助课程资料、作业与学习服务，不承担超范围咨询。",
+      "sources": [
+        "user:252"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n253",
+      "title": "危机心理支持专员",
+      "aliases": [
+        "危机心理支持专员"
+      ],
+      "group": "psych",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "在专业机构与培训体系内参与识别、联络与转介。",
+      "sources": [
+        "user:253"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "此方向须在相应专业机构、训练与职责体系内核对条件，不作为新手独立接单入口。危机支持和成瘾服务需有专业协作与转介机制，不能用普通陪伴或培训证明替代。",
+      "trial": "先了解专业教育、机构岗位分工和训练路径，只整理公开岗位信息，不独立承接个案。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n254",
+      "title": "成瘾心理辅导专员",
+      "aliases": [
+        "成瘾心理辅导专员"
+      ],
+      "group": "psych",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "在专业机构分工与训练范围内提供辅导协作。",
+      "sources": [
+        "user:254"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "此方向须在相应专业机构、训练与职责体系内核对条件，不作为新手独立接单入口。危机支持和成瘾服务需有专业协作与转介机制，不能用普通陪伴或培训证明替代。",
+      "trial": "先了解专业教育、机构岗位分工和训练路径，只整理公开岗位信息，不独立承接个案。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n255",
+      "title": "亲子关系教练",
+      "aliases": [
+        "亲子关系教练"
+      ],
+      "group": "psych",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "围绕家庭沟通与行为练习提供非诊疗支持。",
+      "sources": [
+        "user:255"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n256",
+      "title": "职场情绪教练",
+      "aliases": [
+        "职场情绪教练"
+      ],
+      "group": "psych",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "围绕工作沟通、情绪记录与行动练习提供非诊疗支持。",
+      "sources": [
+        "user:256"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n257",
+      "title": "心理书稿、心理文案撰稿",
+      "aliases": [
+        "心理书稿、心理文案撰稿"
+      ],
+      "group": "psych",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "核实资料并完成心理相关书稿或文案。",
+      "sources": [
+        "user:257"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n258",
+      "title": "心理社群运营",
+      "aliases": [
+        "心理社群运营"
+      ],
+      "group": "psych",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "维护社群内容、活动、隐私规则与服务协同。",
+      "sources": [
+        "user:258"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n259",
+      "title": "艺术表达活动引导",
+      "aliases": [
+        "艺术疗愈引导师（绘画/音乐）"
+      ],
+      "group": "psych",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "在明确服务范围内组织艺术表达活动，不作疗效保证。",
+      "sources": [
+        "user:259"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。 本条按艺术表达活动整理，不以活动引导资格暗示心理治疗能力。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n260",
+      "title": "心理督导助理",
+      "aliases": [
+        "心理督导助理"
+      ],
+      "group": "psych",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "按机构分工整理督导资料和记录，遵守隐私要求。",
+      "sources": [
+        "user:260"
+      ],
+      "experience": "心理相关学习、教育、社会工作、课程或服务协作经验",
+      "skills": [
+        "伦理与隐私",
+        "沟通记录",
+        "专业边界与转介"
+      ],
+      "barrier": "心理咨询、心理治疗、精神障碍诊疗和日常支持必须分开；按具体地区、机构与职责核对专业训练、实践及条件，培训证明不等于通用执业许可。",
+      "trial": "先核对正规机构的岗位与训练要求，用虚构案例练习资料或流程整理，不接诊或拿真实求助者做练习。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "OpenLearn",
+          "purpose": "心理学相关知识检索，不代替专业训练、督导或临床资格",
+          "kind": "课程检索",
+          "description": "英国开放大学的免费短课程与开放学习资源，与正式学位项目分开。",
+          "url": "https://www.open.edu/openlearn/",
+          "href": "resource.html?name=OpenLearn&url=https%3A%2F%2Fwww.open.edu%2Fopenlearn%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n261",
+      "title": "易学与传统思想文化讲解",
+      "aliases": [
+        "易学传统文化讲师"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "围绕经典、历史与思想史开展文化讲解。",
+      "sources": [
+        "user:261"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n262",
+      "title": "民俗文化科普博主",
+      "aliases": [
+        "民俗文化科普博主"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service",
+        "business"
+      ],
+      "what": "查证资料并介绍地方习俗、节日与文化背景。",
+      "sources": [
+        "user:262"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n263",
+      "title": "古典占星文化史科普",
+      "aliases": [
+        "古典占星文化科普（非预测）"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "介绍占星文化的历史、符号与艺术表现，不预测个人命运。",
+      "sources": [
+        "user:263"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n264",
+      "title": "塔罗图像与符号文化解读",
+      "aliases": [
+        "塔罗符号文化解读（文化向）"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "围绕图像、符号与文化背景开展解读。",
+      "sources": [
+        "user:264"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n265",
+      "title": "传统风水与建筑文化史研究",
+      "aliases": [
+        "传统风水文化历史研究者"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "整理传统空间观念、建筑文化与历史文献。",
+      "sources": [
+        "user:265"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n266",
+      "title": "手相面相民俗史料介绍",
+      "aliases": [
+        "传统手相面相民俗文化分享"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "以民俗史料为对象介绍相关观念，不作人格或命运判断。",
+      "sources": [
+        "user:266"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n267",
+      "title": "历法与择吉民俗资料整理",
+      "aliases": [
+        "传统择吉民俗文化整理"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "整理历法与仪式习俗的文化资料，不提供祸福保证。",
+      "sources": [
+        "user:267"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n268",
+      "title": "传统文化文创设计",
+      "aliases": [
+        "传统文化文创设计"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "把文化资料与符号转成有授权依据的文创方案。",
+      "sources": [
+        "user:268"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n269",
+      "title": "八字术数文化史料整理",
+      "aliases": [
+        "国学八字文化史料整理"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "整理相关术数文献与历史语境，不提供个人预测。",
+      "sources": [
+        "user:269"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n270",
+      "title": "传统文化读书会带领人",
+      "aliases": [
+        "传统文化读书会带领人"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "组织经典阅读、资料讨论与学习活动。",
+      "sources": [
+        "user:270"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n271",
+      "title": "民俗节日策划师",
+      "aliases": [
+        "民俗节日策划师"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "策划节日文化活动并协同场地、内容与执行。",
+      "sources": [
+        "user:271"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "n272",
+      "title": "传统文化文案撰稿",
+      "aliases": [
+        "传统文化文案撰稿"
+      ],
+      "group": "culture",
+      "type": "service",
+      "modes": [
+        "service"
+      ],
+      "what": "查证传统文化资料并制作介绍、展览或活动文案。",
+      "sources": [
+        "user:272"
+      ],
+      "experience": "历史、文学、阅读、资料整理、设计或活动策划经验",
+      "skills": [
+        "史料与出处核对",
+        "文化表达",
+        "内容或活动制作"
+      ],
+      "barrier": "按文化史、民俗、文创和活动工作说明服务；不承诺预测祸福、改运消灾或诊疗效果，也不把传统观念作为人格判断依据。",
+      "trial": "选一项节日、图像或文献，整理有出处的介绍与活动小样，区分史料记载和个人解释。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "国图公开课",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "国家图书馆公开课程与读书推荐，面向公众学习。",
+          "url": "https://open.nlc.cn/onlineedu/client/index.htm",
+          "href": "resource.html?name=%E5%9B%BD%E5%9B%BE%E5%85%AC%E5%BC%80%E8%AF%BE&url=https%3A%2F%2Fopen.nlc.cn%2Fonlineedu%2Fclient%2Findex.htm"
+        },
+        {
+          "name": "中国大学MOOC",
+          "purpose": "检索历史、文学与传统文化课程；并非预测或改运培训",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        }
+      ],
+      "learningGap": "现有目录尚无已核验的对应专业训练路径；基础课程不构成从业资格。"
+    },
+    {
+      "id": "m01",
+      "title": "数据标注负责人",
+      "aliases": [],
+      "group": "digital",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "组织标注规范、人员协作、抽检与数据质量反馈。",
+      "sources": [
+        "macro:1"
+      ],
+      "experience": "数据标注、质检、流程管理或人员协作经验",
+      "skills": [
+        "标注规范设计",
+        "质量抽检",
+        "团队与数据交接"
+      ],
+      "barrier": "需要标注项目经验、质量控制和人员协作能力，不把管理岗位当成初次标注的同义名称。",
+      "trial": "用自建样本制定标注规则和抽检表，记录歧义、复核与人员交接流程。",
+      "topics": [],
+      "section": "AI学习",
+      "learning": [
+        {
+          "name": "Datawhale",
+          "purpose": "数据处理与质量基础；管理与标注规范需结合项目学习",
+          "kind": "课程检索",
+          "description": "中文开源教程，从Python、数据分析学到大模型应用。",
+          "url": "https://github.com/datawhalechina",
+          "href": "resource.html?name=Datawhale&url=https%3A%2F%2Fgithub.com%2Fdatawhalechina"
+        },
+        {
+          "name": "Kaggle Learn",
+          "purpose": "数据处理与质量基础；管理与标注规范需结合项目学习",
+          "kind": "课程检索",
+          "description": "免费Python、数据分析与机器学习短课程。",
+          "url": "https://www.kaggle.com/learn",
+          "href": "resource.html?name=Kaggle+Learn&url=https%3A%2F%2Fwww.kaggle.com%2Flearn"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m02",
+      "title": "AI合规与风险评估专员",
+      "aliases": [],
+      "group": "security",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "梳理模型应用中的数据、内容、权限与风险评估资料。",
+      "sources": [
+        "macro:2"
+      ],
+      "experience": "网络、系统运维、软件测试、数据治理或合规资料经验",
+      "skills": [
+        "AI应用与数据流程",
+        "风险资料整理",
+        "规范与评估协作"
+      ],
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "为虚构AI应用列出数据、内容、权限与责任清单，标明需由专业人员核对的问题。",
+      "topics": [],
+      "section": "AI学习",
+      "learning": [
+        {
+          "name": "Cisco Networking Academy",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "网络安全与Python等课程，免费自学及其他班型并存。",
+          "url": "https://www.netacad.com/",
+          "href": "resource.html?name=Cisco+Networking+Academy&url=https%3A%2F%2Fwww.netacad.com%2F"
+        },
+        {
+          "name": "Microsoft Learn",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "免费自学AI、Copilot与云开发，考试等另计。",
+          "url": "https://learn.microsoft.com/zh-cn/training/",
+          "href": "resource.html?name=Microsoft+Learn&url=https%3A%2F%2Flearn.microsoft.com%2Fzh-cn%2Ftraining%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m03",
+      "title": "银发产品顾问",
+      "aliases": [],
+      "group": "care",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "了解老人使用需求，说明产品条件并协同售后。",
+      "sources": [
+        "macro:3"
+      ],
+      "experience": "老人沟通、客户服务、照护协作、商品或社区活动经验",
+      "skills": [
+        "需求与信息核对",
+        "服务沟通",
+        "交接与反馈"
+      ],
+      "barrier": "说明产品和服务的适用范围、费用与售后，不以健康承诺替代医疗意见，涉及照护操作需另核训练。",
+      "trial": "用虚构家庭案例整理一份需求与服务交接清单，不向真实老人作未经核实的产品或健康保证。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家职业教育智慧教育平台",
+          "purpose": "相关专业基础与就业培训信息，不是已匹配的专项实训",
+          "kind": "课程检索",
+          "description": "国家平台，免费职业技能课程与实训资源。",
+          "url": "https://vocational.smartedu.cn/",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fvocational.smartedu.cn%2F"
+        },
+        {
+          "name": "中国就业网",
+          "purpose": "相关专业基础与就业培训信息，不是已匹配的专项实训",
+          "kind": "课程检索",
+          "description": "人社部就业培训门户，提供就业创业资讯、技能培训及相关服务入口。",
+          "url": "https://chinajob.mohrss.gov.cn/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%B0%B1%E4%B8%9A%E7%BD%91&url=https%3A%2F%2Fchinajob.mohrss.gov.cn%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m04",
+      "title": "老年社群运营",
+      "aliases": [],
+      "group": "care",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "维护老人社群活动、内容、参与规则与服务协同。",
+      "sources": [
+        "macro:4"
+      ],
+      "experience": "老人沟通、客户服务、照护协作、商品或社区活动经验",
+      "skills": [
+        "需求与信息核对",
+        "服务沟通",
+        "交接与反馈"
+      ],
+      "barrier": "说明产品和服务的适用范围、费用与售后，不以健康承诺替代医疗意见，涉及照护操作需另核训练。",
+      "trial": "用虚构家庭案例整理一份需求与服务交接清单，不向真实老人作未经核实的产品或健康保证。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家职业教育智慧教育平台",
+          "purpose": "相关专业基础与就业培训信息，不是已匹配的专项实训",
+          "kind": "课程检索",
+          "description": "国家平台，免费职业技能课程与实训资源。",
+          "url": "https://vocational.smartedu.cn/",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fvocational.smartedu.cn%2F"
+        },
+        {
+          "name": "中国就业网",
+          "purpose": "相关专业基础与就业培训信息，不是已匹配的专项实训",
+          "kind": "课程检索",
+          "description": "人社部就业培训门户，提供就业创业资讯、技能培训及相关服务入口。",
+          "url": "https://chinajob.mohrss.gov.cn/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%B0%B1%E4%B8%9A%E7%BD%91&url=https%3A%2F%2Fchinajob.mohrss.gov.cn%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m05",
+      "title": "医学检验技术相关岗位",
+      "aliases": [],
+      "group": "health",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "按医疗机构分工与专业条件参与样本、检验流程与质量记录。",
+      "sources": [
+        "macro:5"
+      ],
+      "experience": "医学或相关专业教育、设备、检验或健康服务经验",
+      "skills": [
+        "专业基础",
+        "样本与数据质量",
+        "规范与机构协作"
+      ],
+      "barrier": "先核对机构实际岗位、教育与相应资格要求，医疗检验和临床工作不按普通生活服务处理。",
+      "trial": "比较正规机构的招聘职责与教育条件，只用公开教学案例了解流程，不使用真实患者资料或开展诊疗。",
+      "topics": [],
+      "section": "高校公开课",
+      "learning": [
+        {
+          "name": "中国大学MOOC",
+          "purpose": "相关专业基础检索，不替代医学教育、临床训练或岗位资格",
+          "kind": "课程检索",
+          "description": "高校课程，免费与付费并存，证书可能收费。",
+          "url": "https://www.icourse163.org/",
+          "href": "resource.html?name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC&url=https%3A%2F%2Fwww.icourse163.org%2F"
+        },
+        {
+          "name": "国家高等教育智慧教育平台",
+          "purpose": "相关专业基础检索，不替代医学教育、临床训练或岗位资格",
+          "kind": "课程检索",
+          "description": "高校课程汇聚入口，具体学习权限以开课平台为准。",
+          "url": "https://higher.smartedu.cn/home",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fhigher.smartedu.cn%2Fhome"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m06",
+      "title": "无人机巡检运维",
+      "aliases": [],
+      "group": "industry",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "在任务、飞行与作业要求内执行巡检并维护相关设备记录。",
+      "sources": [
+        "macro:6"
+      ],
+      "experience": "工程、设备、机械、电气、生产、测试或现场服务经验",
+      "skills": [
+        "设备与工程基础",
+        "规范与安全",
+        "测试和记录"
+      ],
+      "barrier": "设备、飞行、电气和车辆任务按具体作业核对训练、资格与授权，理论课程不能替代现场实操。",
+      "trial": "先用公开案例或模拟环境整理流程、测试记录和知识缺口，不操作未经训练或授权的真实设备。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家职业教育智慧教育平台",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "国家平台，免费职业技能课程与实训资源。",
+          "url": "https://vocational.smartedu.cn/",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fvocational.smartedu.cn%2F"
+        },
+        {
+          "name": "智慧职教",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "职业教育课程与教学资源，部分内容需账号。",
+          "url": "https://www.icve.com.cn/index",
+          "href": "resource.html?name=%E6%99%BA%E6%85%A7%E8%81%8C%E6%95%99&url=https%3A%2F%2Fwww.icve.com.cn%2Findex"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m07",
+      "title": "智能网联汽车测试",
+      "aliases": [],
+      "group": "industry",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "依据测试方案检查车辆联网、交互和相关功能表现。",
+      "sources": [
+        "macro:7"
+      ],
+      "experience": "工程、设备、机械、电气、生产、测试或现场服务经验",
+      "skills": [
+        "设备与工程基础",
+        "规范与安全",
+        "测试和记录"
+      ],
+      "barrier": "设备、飞行、电气和车辆任务按具体作业核对训练、资格与授权，理论课程不能替代现场实操。",
+      "trial": "先用公开案例或模拟环境整理流程、测试记录和知识缺口，不操作未经训练或授权的真实设备。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家职业教育智慧教育平台",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "国家平台，免费职业技能课程与实训资源。",
+          "url": "https://vocational.smartedu.cn/",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fvocational.smartedu.cn%2F"
+        },
+        {
+          "name": "智慧职教",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "职业教育课程与教学资源，部分内容需账号。",
+          "url": "https://www.icve.com.cn/index",
+          "href": "resource.html?name=%E6%99%BA%E6%85%A7%E8%81%8C%E6%95%99&url=https%3A%2F%2Fwww.icve.com.cn%2Findex"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m08",
+      "title": "自动驾驶运维",
+      "aliases": [],
+      "group": "industry",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "按企业运行规范支持车辆、系统、现场与异常交接。",
+      "sources": [
+        "macro:8"
+      ],
+      "experience": "工程、设备、机械、电气、生产、测试或现场服务经验",
+      "skills": [
+        "设备与工程基础",
+        "规范与安全",
+        "测试和记录"
+      ],
+      "barrier": "设备、飞行、电气和车辆任务按具体作业核对训练、资格与授权，理论课程不能替代现场实操。",
+      "trial": "先用公开案例或模拟环境整理流程、测试记录和知识缺口，不操作未经训练或授权的真实设备。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家职业教育智慧教育平台",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "国家平台，免费职业技能课程与实训资源。",
+          "url": "https://vocational.smartedu.cn/",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fvocational.smartedu.cn%2F"
+        },
+        {
+          "name": "智慧职教",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "职业教育课程与教学资源，部分内容需账号。",
+          "url": "https://www.icve.com.cn/index",
+          "href": "resource.html?name=%E6%99%BA%E6%85%A7%E8%81%8C%E6%95%99&url=https%3A%2F%2Fwww.icve.com.cn%2Findex"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m09",
+      "title": "车载软件测试",
+      "aliases": [],
+      "group": "industry",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "验证车载软件功能、版本与故障复现记录。",
+      "sources": [
+        "macro:9"
+      ],
+      "experience": "工程、设备、机械、电气、生产、测试或现场服务经验",
+      "skills": [
+        "设备与工程基础",
+        "规范与安全",
+        "测试和记录"
+      ],
+      "barrier": "设备、飞行、电气和车辆任务按具体作业核对训练、资格与授权，理论课程不能替代现场实操。",
+      "trial": "先用公开案例或模拟环境整理流程、测试记录和知识缺口，不操作未经训练或授权的真实设备。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家职业教育智慧教育平台",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "国家平台，免费职业技能课程与实训资源。",
+          "url": "https://vocational.smartedu.cn/",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fvocational.smartedu.cn%2F"
+        },
+        {
+          "name": "智慧职教",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "职业教育课程与教学资源，部分内容需账号。",
+          "url": "https://www.icve.com.cn/index",
+          "href": "resource.html?name=%E6%99%BA%E6%85%A7%E8%81%8C%E6%95%99&url=https%3A%2F%2Fwww.icve.com.cn%2Findex"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m10",
+      "title": "3D视觉工程师",
+      "aliases": [],
+      "group": "industry",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "处理三维视觉采集、算法或应用集成与测试。",
+      "sources": [
+        "macro:10"
+      ],
+      "experience": "工程、设备、机械、电气、生产、测试或现场服务经验",
+      "skills": [
+        "设备与工程基础",
+        "规范与安全",
+        "测试和记录"
+      ],
+      "barrier": "设备、飞行、电气和车辆任务按具体作业核对训练、资格与授权，理论课程不能替代现场实操。",
+      "trial": "先用公开案例或模拟环境整理流程、测试记录和知识缺口，不操作未经训练或授权的真实设备。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家职业教育智慧教育平台",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "国家平台，免费职业技能课程与实训资源。",
+          "url": "https://vocational.smartedu.cn/",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fvocational.smartedu.cn%2F"
+        },
+        {
+          "name": "智慧职教",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "职业教育课程与教学资源，部分内容需账号。",
+          "url": "https://www.icve.com.cn/index",
+          "href": "resource.html?name=%E6%99%BA%E6%85%A7%E8%81%8C%E6%95%99&url=https%3A%2F%2Fwww.icve.com.cn%2Findex"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m11",
+      "title": "装备调试技术员",
+      "aliases": [],
+      "group": "industry",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "按设备与现场要求完成安装配合、参数调试与验收记录。",
+      "sources": [
+        "macro:11"
+      ],
+      "experience": "工程、设备、机械、电气、生产、测试或现场服务经验",
+      "skills": [
+        "设备与工程基础",
+        "规范与安全",
+        "测试和记录"
+      ],
+      "barrier": "设备、飞行、电气和车辆任务按具体作业核对训练、资格与授权，理论课程不能替代现场实操。",
+      "trial": "先用公开案例或模拟环境整理流程、测试记录和知识缺口，不操作未经训练或授权的真实设备。",
+      "topics": [],
+      "section": "综合平台",
+      "learning": [
+        {
+          "name": "国家职业教育智慧教育平台",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "国家平台，免费职业技能课程与实训资源。",
+          "url": "https://vocational.smartedu.cn/",
+          "href": "resource.html?name=%E5%9B%BD%E5%AE%B6%E8%81%8C%E4%B8%9A%E6%95%99%E8%82%B2%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0&url=https%3A%2F%2Fvocational.smartedu.cn%2F"
+        },
+        {
+          "name": "智慧职教",
+          "purpose": "检索工程与职业基础课程，专项实训需另行核对",
+          "kind": "课程检索",
+          "description": "职业教育课程与教学资源，部分内容需账号。",
+          "url": "https://www.icve.com.cn/index",
+          "href": "resource.html?name=%E6%99%BA%E6%85%A7%E8%81%8C%E6%95%99&url=https%3A%2F%2Fwww.icve.com.cn%2Findex"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m12",
+      "title": "本地化翻译",
+      "aliases": [],
+      "group": "trade",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "根据市场、语言与产品语境翻译和适配内容。",
+      "sources": [
+        "macro:12"
+      ],
+      "experience": "外语、翻译、外贸、内容、客服或运营协作经验",
+      "skills": [
+        "目标语言与语境",
+        "需求与交付",
+        "渠道与授权"
+      ],
+      "barrier": "核对目标市场、平台、语言水平、合作授权和回款交付条件，不把海外流量等同稳定订单。",
+      "trial": "用公开产品资料制作一份双语小样或合作清单，附术语与待确认问题。",
+      "topics": [],
+      "section": "英语学习",
+      "learning": [
+        {
+          "name": "British Council LearnEnglish",
+          "purpose": "语言和商业协作基础，目标市场专项规则另核",
+          "kind": "课程检索",
+          "description": "分级听说读写资源，付费课程另列。",
+          "url": "https://learnenglish.britishcouncil.org/",
+          "href": "resource.html?name=British+Council+LearnEnglish&url=https%3A%2F%2Flearnenglish.britishcouncil.org%2F"
+        },
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "语言和商业协作基础，目标市场专项规则另核",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m13",
+      "title": "海外达人商务",
+      "aliases": [],
+      "group": "trade",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "协同海外创作者合作、授权、报价与交付。",
+      "sources": [
+        "macro:13"
+      ],
+      "experience": "外语、翻译、外贸、内容、客服或运营协作经验",
+      "skills": [
+        "目标语言与语境",
+        "需求与交付",
+        "渠道与授权"
+      ],
+      "barrier": "核对目标市场、平台、语言水平、合作授权和回款交付条件，不把海外流量等同稳定订单。",
+      "trial": "用公开产品资料制作一份双语小样或合作清单，附术语与待确认问题。",
+      "topics": [],
+      "section": "英语学习",
+      "learning": [
+        {
+          "name": "British Council LearnEnglish",
+          "purpose": "语言和商业协作基础，目标市场专项规则另核",
+          "kind": "课程检索",
+          "description": "分级听说读写资源，付费课程另列。",
+          "url": "https://learnenglish.britishcouncil.org/",
+          "href": "resource.html?name=British+Council+LearnEnglish&url=https%3A%2F%2Flearnenglish.britishcouncil.org%2F"
+        },
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "语言和商业协作基础，目标市场专项规则另核",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m14",
+      "title": "跨境私域运营",
+      "aliases": [],
+      "group": "trade",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "围绕目标市场维护用户沟通、内容、转化与售后流程。",
+      "sources": [
+        "macro:14"
+      ],
+      "experience": "外语、翻译、外贸、内容、客服或运营协作经验",
+      "skills": [
+        "目标语言与语境",
+        "需求与交付",
+        "渠道与授权"
+      ],
+      "barrier": "核对目标市场、平台、语言水平、合作授权和回款交付条件，不把海外流量等同稳定订单。",
+      "trial": "用公开产品资料制作一份双语小样或合作清单，附术语与待确认问题。",
+      "topics": [],
+      "section": "英语学习",
+      "learning": [
+        {
+          "name": "British Council LearnEnglish",
+          "purpose": "语言和商业协作基础，目标市场专项规则另核",
+          "kind": "课程检索",
+          "description": "分级听说读写资源，付费课程另列。",
+          "url": "https://learnenglish.britishcouncil.org/",
+          "href": "resource.html?name=British+Council+LearnEnglish&url=https%3A%2F%2Flearnenglish.britishcouncil.org%2F"
+        },
+        {
+          "name": "LinkedIn Learning",
+          "purpose": "语言和商业协作基础，目标市场专项规则另核",
+          "kind": "课程检索",
+          "description": "学习商业、技术与创意职业技能，完整课程通常需订阅或通过机构账号访问。",
+          "url": "https://www.linkedin.com/learning/",
+          "href": "resource.html?name=LinkedIn+Learning&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m15",
+      "title": "渗透测试工程师",
+      "aliases": [],
+      "group": "security",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "在明确授权、范围与规则内测试安全问题并报告。",
+      "sources": [
+        "macro:15"
+      ],
+      "experience": "网络、系统运维、软件测试、数据治理或合规资料经验",
+      "skills": [
+        "系统与数据流程",
+        "授权和风险识别",
+        "证据与报告"
+      ],
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
+      "topics": [],
+      "section": "AI学习",
+      "learning": [
+        {
+          "name": "Cisco Networking Academy",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "网络安全与Python等课程，免费自学及其他班型并存。",
+          "url": "https://www.netacad.com/",
+          "href": "resource.html?name=Cisco+Networking+Academy&url=https%3A%2F%2Fwww.netacad.com%2F"
+        },
+        {
+          "name": "Microsoft Learn",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "免费自学AI、Copilot与云开发，考试等另计。",
+          "url": "https://learn.microsoft.com/zh-cn/training/",
+          "href": "resource.html?name=Microsoft+Learn&url=https%3A%2F%2Flearn.microsoft.com%2Fzh-cn%2Ftraining%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m16",
+      "title": "数据合规专员",
+      "aliases": [],
+      "group": "security",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "梳理数据处理活动、制度材料与合规协作流程。",
+      "sources": [
+        "macro:16"
+      ],
+      "experience": "网络、系统运维、软件测试、数据治理或合规资料经验",
+      "skills": [
+        "系统与数据流程",
+        "授权和风险识别",
+        "证据与报告"
+      ],
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
+      "topics": [],
+      "section": "AI学习",
+      "learning": [
+        {
+          "name": "Cisco Networking Academy",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "网络安全与Python等课程，免费自学及其他班型并存。",
+          "url": "https://www.netacad.com/",
+          "href": "resource.html?name=Cisco+Networking+Academy&url=https%3A%2F%2Fwww.netacad.com%2F"
+        },
+        {
+          "name": "Microsoft Learn",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "免费自学AI、Copilot与云开发，考试等另计。",
+          "url": "https://learn.microsoft.com/zh-cn/training/",
+          "href": "resource.html?name=Microsoft+Learn&url=https%3A%2F%2Flearn.microsoft.com%2Fzh-cn%2Ftraining%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m17",
+      "title": "隐私评估专员",
+      "aliases": [],
+      "group": "security",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "整理个人信息处理场景、影响评估资料与改进记录。",
+      "sources": [
+        "macro:17"
+      ],
+      "experience": "网络、系统运维、软件测试、数据治理或合规资料经验",
+      "skills": [
+        "系统与数据流程",
+        "授权和风险识别",
+        "证据与报告"
+      ],
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
+      "topics": [],
+      "section": "AI学习",
+      "learning": [
+        {
+          "name": "Cisco Networking Academy",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "网络安全与Python等课程，免费自学及其他班型并存。",
+          "url": "https://www.netacad.com/",
+          "href": "resource.html?name=Cisco+Networking+Academy&url=https%3A%2F%2Fwww.netacad.com%2F"
+        },
+        {
+          "name": "Microsoft Learn",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "免费自学AI、Copilot与云开发，考试等另计。",
+          "url": "https://learn.microsoft.com/zh-cn/training/",
+          "href": "resource.html?name=Microsoft+Learn&url=https%3A%2F%2Flearn.microsoft.com%2Fzh-cn%2Ftraining%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m18",
+      "title": "安全审计专员",
+      "aliases": [],
+      "group": "security",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "依据项目范围检查安全控制、证据与问题整改。",
+      "sources": [
+        "macro:18"
+      ],
+      "experience": "网络、系统运维、软件测试、数据治理或合规资料经验",
+      "skills": [
+        "系统与数据流程",
+        "授权和风险识别",
+        "证据与报告"
+      ],
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
+      "topics": [],
+      "section": "AI学习",
+      "learning": [
+        {
+          "name": "Cisco Networking Academy",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "网络安全与Python等课程，免费自学及其他班型并存。",
+          "url": "https://www.netacad.com/",
+          "href": "resource.html?name=Cisco+Networking+Academy&url=https%3A%2F%2Fwww.netacad.com%2F"
+        },
+        {
+          "name": "Microsoft Learn",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "免费自学AI、Copilot与云开发，考试等另计。",
+          "url": "https://learn.microsoft.com/zh-cn/training/",
+          "href": "resource.html?name=Microsoft+Learn&url=https%3A%2F%2Flearn.microsoft.com%2Fzh-cn%2Ftraining%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
+    },
+    {
+      "id": "m19",
+      "title": "安全应急响应工程师",
+      "aliases": [],
+      "group": "security",
+      "type": "job",
+      "modes": [
+        "job"
+      ],
+      "what": "按企业机制分析安全事件、协同处置与复盘。",
+      "sources": [
+        "macro:19"
+      ],
+      "experience": "网络、系统运维、软件测试、数据治理或合规资料经验",
+      "skills": [
+        "系统与数据流程",
+        "授权和风险识别",
+        "证据与报告"
+      ],
+      "barrier": "技术测试需有明确授权和范围；法规、隐私和审计岗位要求依职责核对，不在真实第三方系统上自行试验。",
+      "trial": "使用本地靶场、模拟数据或纸面案例，整理检查清单和报告；不采集真实敏感个人信息。",
+      "topics": [],
+      "section": "AI学习",
+      "learning": [
+        {
+          "name": "Cisco Networking Academy",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "网络安全与Python等课程，免费自学及其他班型并存。",
+          "url": "https://www.netacad.com/",
+          "href": "resource.html?name=Cisco+Networking+Academy&url=https%3A%2F%2Fwww.netacad.com%2F"
+        },
+        {
+          "name": "Microsoft Learn",
+          "purpose": "网络、安全与系统基础；具体合规实务另核要求",
+          "kind": "课程检索",
+          "description": "免费自学AI、Copilot与云开发，考试等另计。",
+          "url": "https://learn.microsoft.com/zh-cn/training/",
+          "href": "resource.html?name=Microsoft+Learn&url=https%3A%2F%2Flearn.microsoft.com%2Fzh-cn%2Ftraining%2F"
+        }
+      ],
+      "learningGap": "现有入口用于相关基础学习与课程检索，尚未匹配本方向的专项课程或实操路径。"
     }
-  ]
+  ],
+  "frontier": [
+    {
+      "title": "量子科技",
+      "nature": "前沿观察方向，不计入岗位数量",
+      "entry": "可从物理、数学、电子测控与软件背景了解，逐项核对研发、实验支持或测试职责及实验条件。"
+    },
+    {
+      "title": "脑机接口",
+      "nature": "前沿观察方向，不计入岗位数量",
+      "entry": "交叉涉及神经科学、信号处理、电子与医疗设备；研究、设备和临床相关职责需分别核对专业条件。"
+    },
+    {
+      "title": "生物制造",
+      "nature": "前沿观察方向，不计入岗位数量",
+      "entry": "关注生物工艺、实验、质量与工程化生产的分工；按研发、工艺、质量或生产岗位核对教育和实操要求。"
+    },
+    {
+      "title": "商业航天",
+      "nature": "前沿观察方向，不计入岗位数量",
+      "entry": "可从航空航天、结构、电气、软件、制造与测试等已有专业了解，按实际机构和项目核对职责。"
+    },
+    {
+      "title": "6G",
+      "nature": "前沿观察方向，不计入岗位数量",
+      "entry": "可从通信、射频、信号处理与网络背景了解研发和测试环节；不以6G概念替代具体岗位要求。"
+    }
+  ],
+  "notes": [
+    "岗位、接单服务、经营方向分别呈现，不把全部名称等同国家职业或实时在招岗位。",
+    "单身经济与偏异步协作仅作内部检索标签，不恢复已移除的页面专题入口。",
+    "前沿方向独立观察，不并入岗位总数。"
+  ],
+  "evidence": [
+    {
+      "topic": "人口结构",
+      "date": "2026-02-28",
+      "source": "国家统计局2025年统计公报",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+      "finding": "2025年末60周岁及以上人口32338万人，占23.0%。",
+      "limit": "可说明照护需求背景，不能推出个体岗位稳定或收入保证。"
+    },
+    {
+      "topic": "工业与设备",
+      "date": "2026-11-16",
+      "source": "国家统计局2026年10月工业数据",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html",
+      "finding": "2026年1—10月工业机器人产量同比增长32.3%。",
+      "limit": "产量指标不是招聘岗位增速，不能用来排名所有职业。"
+    },
+    {
+      "topic": "未来产业",
+      "date": "2026-03",
+      "source": "工业和信息化部地方通信管理局政府工作报告解读",
+      "url": "https://fjca.miit.gov.cn/xwdt/xydt/art/2026/art_6834a0f91f094735947d070620ae14f0.html",
+      "finding": "量子、脑机接口、6G等被列为未来产业方向。",
+      "limit": "政策方向不等于已形成普遍零基础就业入口。"
+    },
+    {
+      "topic": "心理服务边界",
+      "source": "精神卫生法",
+      "url": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html",
+      "finding": "心理咨询人员不得从事心理治疗或者精神障碍的诊断、治疗。",
+      "limit": "心理咨询、心理治疗、诊疗与日常陪伴必须区分，不能用统一持证概括。"
+    },
+    {
+      "topic": "AI内容标识",
+      "source": "国家网信办人工智能生成合成内容标识办法",
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "finding": "办法于2025年9月1日起施行，涉及AI生成合成内容标识。",
+      "limit": "具体义务按服务与传播场景核对，不能把AI配音或二创统一说成无授权风险。"
+    },
+    {
+      "topic": "无人机活动",
+      "source": "民航局无人驾驶航空器飞行管理暂行条例",
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/FLFG/202401/t20240115_222642.html",
+      "finding": "操控员和飞行活动要求依航空器类型、空域与活动条件区分。",
+      "limit": "不采用政策放开所以人人可飞或所有飞行一律需同一种证的表述。"
+    }
+  ],
+  "editorialDecisions": [
+    "不使用AI增速第一、心理需求确定性最强或内容副业首选等无可比口径的排名。",
+    "行业需求背景与具体招聘需求分别呈现；不为390个候选条目统一背书市场需求。",
+    "把网络数据安全从AI分类拆出，EHS和工伤预防留在企业专业；避免因安全二字混合技能路径。",
+    "内容创作中的岗位、接单服务和账号经营区分，小说作者与博主不自动等同企业雇员。",
+    "不恢复独居生活或偏异步协作的页面专题入口；相关服务仍可按所属行业检索。",
+    "传统文化仅以文化史、文献、文创和活动视角整理，不收录预测改运、消灾或诊疗承诺。"
+  ],
+  "sourceCounts": {
+    "userEntries": 272,
+    "legacyRoles": 122,
+    "macroAdditions": 19
+  },
+  "topics": []
 }
