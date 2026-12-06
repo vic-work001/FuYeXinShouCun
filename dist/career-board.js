@@ -19,14 +19,14 @@
   function buildRow(r){const a=node('a','job-row');a.href='#role='+encodeURIComponent(r.id);a.dataset.role=r.id;a.append(node('span','job-name',r.title),node('span','job-meta',groups.get(r.group).name+(r.type==='service'?' · 服务':r.type==='business'?' · 经营':'')));if(state.selected===r.id)a.classList.add('is-selected');a.addEventListener('click',()=>{lastTrigger=a;hideTooltip();if(location.hash==='#role='+r.id)openDetail(r);});if(canHover){a.addEventListener('mouseenter',()=>showTooltip(a,r));a.addEventListener('mouseleave',hideTooltip);}return a;}
   function render(animate=false){hideTooltip();const board=$('job-board');const filtered=data.roles.filter(matches);board.replaceChildren(...filtered.map(buildRow));
     $('empty-results').hidden=filtered.length>0;board.hidden=!filtered.length;
-    const current=state.group?groups.get(state.group).name:'全部方向';
+    const current=state.group?groups.get(state.group).name:'未来高潜力岗位';
     $('selected-category').textContent=current;
     $('result-status').textContent=filtered.length+' 项 · 点击看详情与学习资源';
     $('total-count').textContent=data.roles.length+' 个岗位与服务方向';
     document.querySelectorAll('[data-group]').forEach(b=>{b.setAttribute('aria-pressed',String(state.group===b.dataset.group));b.querySelector('.category-count').textContent=data.roles.filter(r=>!b.dataset.group||r.group===b.dataset.group).length;b.dataset.empty='false';});
     requestAnimationFrame(updateMarker);if(animate&&!reduce){board.getAnimations().forEach(a=>a.cancel());board.animate([{opacity:.55,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:220,easing:'ease-out'});}
     $('mobile-category').value=state.group;
-    $('job-search').placeholder=state.group?'在“'+current+'”中搜索岗位或技能':'搜索全部方向、技能，如：剪辑、RAG、家电清洗';syncUrl();
+    $('job-search').placeholder=state.group?'在“'+current+'”中搜索岗位或技能':'搜索未来高潜力岗位、技能，如：剪辑、RAG、家电清洗';syncUrl();
   }
   function reset(){state.query='';$('job-search').value='';render();$('job-search').focus();}
   function selectGroup(id){state.group=groups.has(id)?id:'';state.query='';$('job-search').value='';if(!new URLSearchParams(location.hash.slice(1)).has('role'))history.replaceState(null,'',location.pathname+location.search);render(true);const top=Math.max(0,document.querySelector('.board-toolbar').getBoundingClientRect().top+scrollY-15);if(scrollY>top)scrollTo({top,behavior:reduce?'instant':'smooth'});}
