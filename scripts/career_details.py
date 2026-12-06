@@ -73,7 +73,11 @@ def complete_catalog(root,review):
   for role in review['roles']:
    role.setdefault('conditions',[]);role.setdefault('conditionNotes',{})
    if role['id'] in explicit or condition.get('fromServiceModes') and 'service' in role['modes']:
-    role['conditions'].append(condition['id']);role['conditionNotes'][condition['id']]=condition['reason']
+    role['conditions'].append(condition['id']);role['conditionNotes'][condition['id']]=condition.get('roleReasons',{}).get(role['id'],condition['reason'])
+ for role in review['roles']:
+  role['conditionStatus']={c['id']:('matched' if c['id'] in role['conditions'] else 'excluded' if role['id'] in c.get('exclusions',{}) else 'unreviewed') for c in tags['conditions']}
+  role['conditionExclusions']={c['id']:c['exclusions'][role['id']] for c in tags['conditions'] if role['id'] in c.get('exclusions',{})}
+  assert not set(role['conditions']) & set(role['conditionExclusions'])
  review['conditionMethod']=tags['method']
  assert len(review['roles'])==390
  assert all(all(r.get(f) for f in ['skills','experience','barrier','trial']) and isinstance(r['learning'],list) for r in review['roles'])

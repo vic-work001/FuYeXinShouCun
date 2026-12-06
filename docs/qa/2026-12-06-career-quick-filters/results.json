@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    "single-select replacement",
+    "counts and disabled zeros",
+    "industry resets filters",
+    "local and pet budget coverage",
+    "matched/excluded/unreviewed explanation",
+    "explicit combination and prospective counts",
+    "combination exit",
+    "legacy multi/mode links",
+    "URL/history",
+    "selected zero remains removable",
+    "reset and keyboard",
+    "320/390/768",
+    "reduced motion",
+    "no JS errors"
+  ]
+}
