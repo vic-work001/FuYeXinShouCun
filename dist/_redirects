@@ -1,0 +1,3 @@
+# Serve the exact Baidu verification URL without HTML normalization.
+/baidu_verify_codeva-8K1gWdhYxU.html /baidu_verify_codeva-8K1gWdhYxU.txt 200
+/baidu_verify_codeva-8K1gWdhYxU /baidu_verify_codeva-8K1gWdhYxU.txt 200

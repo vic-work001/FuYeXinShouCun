@@ -240,3 +240,10 @@
 
 /home-bundle.616a2613b30e.js
   Cache-Control: public, max-age=31536000, immutable
+
+/baidu_verify_codeva-8K1gWdhYxU.html
+  Cache-Control: no-store
+
+/baidu_verify_codeva-8K1gWdhYxU.txt
+  Cache-Control: no-store
+  Content-Type: text/plain; charset=utf-8

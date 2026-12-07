@@ -54,3 +54,5 @@ CMP 需要在 AdSense 后台“隐私权和消息”中针对 fycun.com 发布�
 ## 百度站点验证
 
 `dist/baidu_verify_codeva-8K1gWdhYxU.html` 是百度提供的原始验证文件，部署到域名根目录后需长期保留，不能增添 HTML、广告或其他内容。通用广告和 SEO 处理已排除该验证文件。
+
+百度验证地址通过 `dist/_redirects` 的 200 内部代理规则读取同内容 `.txt` 文件，避免 Cloudflare 自动去掉 `.html` 的 307 跳转。原始 HTML、TXT 和这两条规则需要一起保留。
