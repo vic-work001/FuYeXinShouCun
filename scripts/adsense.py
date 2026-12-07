@@ -59,6 +59,9 @@ def ensure_footer_links(html):
 
 
 def ensure_adsense(html):
+    # Ownership verification files contain an exact plain-text token.
+    if "<" not in html:
+        return html
     html = ensure_footer_links(html)
     info = HeadInfo()
     info.feed(html)

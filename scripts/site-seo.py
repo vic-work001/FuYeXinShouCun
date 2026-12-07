@@ -34,6 +34,7 @@ if 'id="learning-nojs"' not in s:s=s.replace('</main>',fallback+'</main>',1)
 p.write_text(s,encoding='utf8')
 report={'pages':0,'descriptions_added':0,'canonicals_added':0,'social_meta_added':0,'noindex_preserved':0};indexable=[]
 for p in sorted(dist.rglob('*.html')):
+ if p.name.startswith('baidu_verify_'):continue
  s=p.read_text(encoding='utf8');report['pages']+=1
  noindex=bool(re.search(r'<meta[^>]+name="robots"[^>]+content="[^"]*noindex',s,re.I));report['noindex_preserved']+=noindex
  title=plain(re.search(r'<title>(.*?)</title>',s,re.S)[1]);url=canonical(p)

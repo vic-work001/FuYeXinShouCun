@@ -14,6 +14,8 @@ class AdSenseTests(unittest.TestCase):
         files = subprocess.check_output(['git', 'ls-files', 'dist/*.html'], cwd=ROOT, text=True).splitlines()
         count = 0
         for name in files:
+            if Path(name).name.startswith("baidu_verify_"):
+                continue
             source = (ROOT / name).read_text()
             info = ads.HeadInfo()
             info.feed(source)
@@ -57,6 +59,10 @@ class AdSenseTests(unittest.TestCase):
         self.assertIn('/privacy.html', result)
         self.assertNotIn('备案信息待补充', result)
         self.assertEqual(result, ads.ensure_adsense(result))
+
+    def test_plain_text_verification_is_untouched(self):
+        token = 'bd6e20df6a1a6050418b0f7349e17b3f'
+        self.assertEqual(ads.ensure_adsense(token), token)
 
     def test_publisher_matches_ads_txt(self):
         expected = 'google.com, ' + ads.CLIENT.removeprefix('ca-') + ', DIRECT, f08c47fec0942fa0'

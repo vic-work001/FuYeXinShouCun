@@ -50,3 +50,7 @@ learning.html 已切换为五阶段地图、27个问题与文章阅读，不再�
 `python3 scripts/build-site-support.py` 重建隐私与联系页面、隐私设置脚本及全站页脚入口；页面生成后的通用收尾仍为 `python3 scripts/adsense.py`。邮箱：vic_001@126.com。隐私页提供本站统计开关与 Google 广告选择入口，页脚链接支持 Google 官方 CMP 已就绪时重新管理同意。统计开关仅控制当前浏览器、当前域名的 GA 和 Vercount，不代表广告同意。
 
 CMP 需要在 AdSense 后台“隐私权和消息”中针对 fycun.com 发布欧洲法规消息，隐私政策 URL 使用 https://www.fycun.com/privacy.html，配置同意、不同意、管理选项并核实适用地区及服务商。站点接口不会伪造 CMP 或同意记录；后台发布前不能宣称已启用认证 CMP。若使用 Google CMP 对本站 GA 传递同意信号，还需核实后台 Consent Mode 配置。
+
+## 百度站点验证
+
+`dist/baidu_verify_codeva-8K1gWdhYxU.html` 是百度提供的原始验证文件，部署到域名根目录后需长期保留，不能增添 HTML、广告或其他内容。通用广告和 SEO 处理已排除该验证文件。
