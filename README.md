@@ -38,3 +38,9 @@ learning.html 已切换为五阶段地图、27个问题与文章阅读，不再�
 条件查询模块已按用户要求移除，不再显示条件标签、组合筛选、跨行业搜索开关或条件匹配说明。旧链接中的conditions、combine、mode、scope会自动清理，不能继续隐藏方向；关键词q与行业group仍生效。
 
 原标签整理资料保留在content/career-condition-tags.json，作为内部留档，不参与当前页面筛选。
+
+## AdSense 接入
+
+公开且可索引的内容页在 head 中加载一次 AdSense 脚本，发布商 ID 为 `ca-pub-6046057030696136`，与 `dist/ads.txt` 一致。预览稿（noindex）和 meta refresh 跳转页不新增广告代码。已有脚本不重复插入，不创建手动广告位，也不修改后台自动广告设置。
+
+生成或导入页面后执行 `python3 scripts/adsense.py`，或执行原有收尾步骤 `python3 scripts/add-careers-navigation.py`，后者会同时补齐广告代码；热门方向生成器也已接入该步骤。部署前运行 `python3 tests/adsense.test.py` 检查代码位置、唯一性、账号与 ads.txt 一致性。

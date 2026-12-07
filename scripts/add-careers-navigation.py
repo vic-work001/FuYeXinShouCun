@@ -1,6 +1,7 @@
 """Idempotently add the careers section after Projects in every shared header."""
 from pathlib import Path
 import re
+from adsense import ensure_adsense
 root=Path(__file__).resolve().parents[1];dist=root/'dist'
 nav_pattern=re.compile(r'(<nav\b[^>]*aria-label="主导航"[^>]*>)(.*?)(</nav>)',re.S)
 def update(s,active=False):
@@ -11,7 +12,7 @@ def update(s,active=False):
   if project:body=body[:project.end()]+link+body[project.end():]
   else:body+=link
   return m[1]+body+m[3]
- return nav_pattern.sub(replace,s)
+ return ensure_adsense(nav_pattern.sub(replace,s))
 if __name__=='__main__':
  count=0
  for p in dist.rglob('*.html'):

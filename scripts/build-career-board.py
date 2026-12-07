@@ -37,5 +37,5 @@ public=public.replace('</head>','<script type="application/ld+json">'+json.dumps
 for name in ['career-board.css','career-board.js','career-board-data.js']:
  asset=dist/name;payload=asset.read_bytes();version=asset.stem+'.'+hashlib.sha256(payload).hexdigest()[:12]+asset.suffix
  (dist/version).write_bytes(payload);public=public.replace('"'+name+'"','"'+version+'"')
-(dist/'careers.html').write_text(public)
+(dist/'careers.html').write_text(navigation.update(public,True))
 print('已构建岗位看板及热门方向新页面，共',len(data['roles']),'项')
