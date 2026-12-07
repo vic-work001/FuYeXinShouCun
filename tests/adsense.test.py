@@ -30,7 +30,7 @@ class AdSenseTests(unittest.TestCase):
 
     def test_preserves_preview_redirect_and_existing_code(self):
         for head in ['<meta content="noindex,follow" name="robots">',
-                     '<meta http-equiv="refresh" content="0;url=/">', ads.SCRIPT]:
+                     '<meta http-equiv="refresh" content="0;url=/">', '<meta name="village-ads" content="off">', ads.SCRIPT]:
             page = '<html><head>' + head + '</head><body>Content</body></html>'
             self.assertEqual(ads.ensure_adsense(page), page)
 
@@ -39,6 +39,24 @@ class AdSenseTests(unittest.TestCase):
         result = ads.ensure_adsense(page)
         self.assertEqual(result.replace(ads.SCRIPT, ''), page)
         self.assertEqual(ads.ensure_adsense(result), result)
+
+    def test_excluded_pages_remove_existing_loader(self):
+        for head in ['<meta name="robots" content="noindex">', '<meta name="village-ads" content="off">', '<meta http-equiv="refresh" content="0;url=/">']:
+            page = '<html><head>' + head + ads.SCRIPT + '</head><body>Content</body></html>'
+            self.assertNotIn('pagead/js/adsbygoogle.js', ads.ensure_adsense(page))
+
+    def test_runtime_navigation_is_not_monetized(self):
+        for filename in ['resource.b2af60bf767f.js', 'resource.js', 'article-redirect.c0e481df190f.js']:
+            page = '<html><head>' + ads.SCRIPT + '</head><body><script src="' + filename + '"></script></body></html>'
+            self.assertNotIn('pagead/js/adsbygoogle.js', ads.ensure_adsense(page))
+
+    def test_support_links_and_idempotence(self):
+        page = '<html><head></head><body><footer><button data-dialog="contact">联系邮箱</button><button data-dialog="ads">广告说明</button><a href="https://beian.miit.gov.cn/">备案信息待补充</a></footer></body></html>'
+        result = ads.ensure_adsense(page)
+        self.assertIn('/contact.html', result)
+        self.assertIn('/privacy.html', result)
+        self.assertNotIn('备案信息待补充', result)
+        self.assertEqual(result, ads.ensure_adsense(result))
 
     def test_publisher_matches_ads_txt(self):
         expected = 'google.com, ' + ads.CLIENT.removeprefix('ca-') + ', DIRECT, f08c47fec0942fa0'

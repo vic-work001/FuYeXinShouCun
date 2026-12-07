@@ -237,3 +237,6 @@
 
 /home-footer-count.8d06c075dbb0.js
   Cache-Control: public, max-age=31536000, immutable
+
+/home-bundle.616a2613b30e.js
+  Cache-Control: public, max-age=31536000, immutable
