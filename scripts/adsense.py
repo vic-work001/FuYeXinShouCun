@@ -53,6 +53,8 @@ def ensure_footer_links(html):
     html = re.sub(r'<footer\b[^>]*>.*?</footer>', update, html, flags=re.S)
     if 'id="site-privacy-links"' in html and 'privacy-controls.' not in html:
         html = html.replace('</body>', '<script defer src="/' + PRIVACY_ASSET + '"></script></body>', 1)
+    if 'mailto:' in html and 'id="site-email-style"' not in html:
+        html = html.replace('</head>', '<style id="site-email-style">a[href^="mailto:"]{text-decoration:none!important;border-bottom:0!important}</style></head>', 1)
     return html
 
 
