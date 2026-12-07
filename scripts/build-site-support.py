@@ -48,7 +48,7 @@ p=dist/'resource.html';s=p.read_text();s=s if 'name="village-ads"' in s else s.r
 
 # Refresh the homepage bundle without rewriting SEO or authored page content.
 parts=['site-logos.js','channel-data.js','learning-data.js','resource-data.js','media-data.js','hot-data.js','app.js']
-bundle='\n;\n'.join((dist/name).read_text() for name in parts)+'\n'
+bundle='\n;\n'.join((dist/name).read_text() for name in parts).rstrip()+'\n'
 bundle_name='home-bundle.'+hashlib.sha256(bundle.encode()).hexdigest()[:12]+'.js'
 (dist/bundle_name).write_text(bundle)
 p=dist/'index.html';s=p.read_text();s=re.sub(r'home-bundle\.[a-f0-9]+\.js',bundle_name,s);p.write_text(s)
