@@ -11,6 +11,9 @@ def update(s,active=False):
   project=re.search(r'<a\b[^>]*>\s*副业项目(?:库)?\s*</a>',body)
   if project:body=body[:project.end()]+link+body[project.end():]
   else:body+=link
+  if '>免费课程</a>' not in body:
+   course_link='<a href="/free-courses.html">免费课程</a>'
+   body=body.replace(link,link+course_link,1)
   return m[1]+body+m[3]
  return ensure_adsense(nav_pattern.sub(replace,s))
 if __name__=='__main__':

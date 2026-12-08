@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#22241f;--paper:#f8f7ee;--lime:#ddf093}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main.course-main{max-width:880px;margin:20px auto;padding:0 18px 36px}
+.course-heading{margin:0 0 12px}
+.course-heading #article-title{margin:3px 0}
+.course-heading a{text-decoration:underline;text-underline-offset:3px}
+.access{background:#fff;border:1px solid #c3c6b9;border-radius:12px;padding:14px 18px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px 16px}
+.access h2{font-size:20px;margin:0 0 2px}.syllabus h2,.copyright h2{font-size:clamp(21px,3vw,28px);margin:0 0 8px;line-height:1.4}
+.course-main :where(p){margin:0;color:#494c43}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:7px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--ink);color:white;text-decoration:none;font-weight:750}
+.cta:hover{background:var(--lime);color:var(--ink)}
+a:focus-visible{outline:3px solid #2365ce;outline-offset:4px}
+.notice{grid-column:1/-1;padding-top:8px;border-top:1px solid #d9dccf;font-size:15px}
+.notice strong{margin-right:.6em;color:var(--ink)}
+.copyright{margin-top:40px;padding-top:20px;border-top:1px solid #bbbeb0;font-size:15px}
+.copyright h2{font-size:18px}
+.copyright p{max-width:48em;margin-top:8px}
+.copyright a{color:inherit;text-underline-offset:3px}
+.syllabus{margin-top:24px}
+.course-meta{font-size:15px;font-weight:650}
+.intro{max-width:44em;margin:12px 0 24px}
+.chapter{background:white;border:1px solid #b9bcab;border-radius:12px;margin:10px 0}
+.chapter summary{display:grid;grid-template-columns:7em 1fr auto;align-items:center;gap:12px;padding:15px 18px;cursor:pointer;list-style:none}
+.chapter summary::-webkit-details-marker{display:none}
+.chapter summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.chapter[open] summary::after{transform:rotate(225deg)}
+.chapter[open]{border-color:var(--ink)}
+.chapter summary:focus-visible{outline:3px solid #2365ce;outline-offset:2px;border-radius:12px}
+.range{font-size:14px;font-weight:650;color:#40502c}
+.chapter-title{font-size:18px;font-weight:750;line-height:1.45}
+.chapter-body{border-top:1px solid #d9dccf;padding:16px 20px}
+.chapter-body ol{margin:12px 0 0;padding-left:2.3em}
+.chapter-body li{padding:3px 0}
+.chapter-body li::marker{color:#58654a;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.chapter summary{grid-template-columns:1fr auto;gap:4px 12px}.range{grid-column:1}.chapter-title{grid-column:1}.chapter summary::after{grid-column:2;grid-row:1/3}}
+@media(max-width:600px){.access{grid-template-columns:1fr;gap:10px}.cta{width:100%}}
+.course-directory{padding-left:1.5em;margin:12px 0}.course-directory li{margin:7px 0}
