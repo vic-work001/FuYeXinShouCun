@@ -35,7 +35,7 @@ def pick(ident):
     raise RuntimeError(f'{ident} 缺少改写稿')
 
 output.mkdir(parents=True, exist_ok=True)
-header = '<header><a class="brand" href="index.html"><img class="shop-logo" src="assets/side-hustle-shop-logo-selected.4472720fc9.webp" alt="" width="44" height="44"><span>副业新手村<small class="brand-domain">从0到1，打造第二收入</small></span></a><nav aria-label="主导航"><a href="index.html#resources">资源导航</a><a href="learning.html">副业实践</a><a href="cases/authorized/index.html">副业项目</a><a href="about.html">关于村子</a></nav><span class="header-note">给生活，多一个可能</span></header>'
+header = '<header><a class="brand" href="index.html"><img class="shop-logo" src="assets/side-hustle-shop-logo-selected.4472720fc9.webp" alt="" width="44" height="44"><span>副业新手村<small class="brand-domain">www.fycun.com</small></span></a><nav aria-label="主导航"><a href="index.html#resources">资源导航</a><a href="learning.html">副业实践</a><a href="cases/authorized/index.html">副业项目</a><a href="about.html">关于村子</a></nav><span class="header-note">给生活，多一个可能</span></header>'
 style = '<style>.article-wrap{max-width:790px;margin:0 auto;padding:35px 24px 80px}.article-wrap h1{font-size:clamp(28px,4vw,42px);line-height:1.45}.article-wrap p{font-size:18px;line-height:2;color:#34412e;margin:1.1em 0}.article-wrap .label{font-size:15px;color:#637854}.article-wrap a{color:#436431}.mp3-label{display:block;margin:8px 0 20px;color:#617259}.mp3-grid{margin-bottom:28px}.article-wrap strong{color:#243e23}</style>'
 groups = {i: [] for i in range(6)}
 for ident, category in categories.items():

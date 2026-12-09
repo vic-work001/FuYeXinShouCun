@@ -156,3 +156,14 @@ body .policy-preview #policy-preview-title,body .policy-preview #unemployment-fe
 .village-map-link:hover{background:#fff5;box-shadow:inset 0 0 0 2px #65451c}
 .village-map-link:focus-visible{outline:3px solid #2859b8;outline-offset:0;background:#fff6}
 @media(max-width:760px){.village-map{max-width:480px;margin:0 auto}}
+
+/* Match the domain line to the width of the Chinese site name. */
+header .brand > span{width:max-content}
+header .brand small.brand-domain{position:relative;display:block;width:100%;max-width:none;height:25px;margin-top:3px;font:500 19px/25px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:0}
+header .brand .domain-letters{position:absolute;inset:0;display:flex;justify-content:space-between;font:inherit}
+header .brand .domain-letters > span{font:inherit;color:inherit}
+
+/* A restrained domain line, contained within the site name. */
+header .brand small.brand-domain{height:23px;margin-top:4px;overflow:hidden;color:#4b4e48!important;font:600 16px/23px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+header .brand .domain-letters{color:inherit;font:inherit;letter-spacing:0}
+header .brand .domain-letters > span{flex:0 0 auto;font:inherit;color:inherit}
