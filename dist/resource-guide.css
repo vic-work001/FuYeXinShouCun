@@ -1,0 +1,11 @@
+.detail-body section+section{margin-top:26px}
+.detail-body ol{padding-left:1.5em}
+.detail-body li{margin:10px 0;line-height:1.9;overflow-wrap:anywhere}
+.resource-verification{border-top:1px solid #d2d5ca;padding-top:16px;font-size:14px}
+.resource-verification h2{font-size:18px}
+.resource-verification a{text-decoration:underline;text-underline-offset:3px}
+.detail-body p{line-height:1.9}
+
+.resource-screenshot{margin:24px 0}
+.resource-screenshot img{display:block;width:100%;height:auto;border:1px solid #d2d5ca;border-radius:10px}
+.resource-screenshot figcaption{font-size:13px;line-height:1.7;color:#65685f;margin-top:8px}

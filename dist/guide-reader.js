@@ -1,5 +1,5 @@
 'use strict';
-const guideChunkFiles={"change":"guide-content-change.3878824fc67a.js","skills":"guide-content-skills.9c8bc810aa2b.js","experience":"guide-content-experience.97bac7d6eb40.js","home":"guide-content-home.aeaa3579af9e.js","graduate":"guide-content-graduate.ae322cd5e1a5.js","mindset":"guide-content-mindset.9f6dd40cd848.js"};
+const guideChunkFiles={"change":"guide-content-change.80d60cca8a8c.js","skills":"guide-content-skills.1d1293abb5fc.js","experience":"guide-content-experience.73756e062a28.js","home":"guide-content-home.cca7cc0dcf68.js","graduate":"guide-content-graduate.b101707adebb.js","mindset":"guide-content-mindset.35ec5c2f7833.js"};
 (()=>{
  const catalog=JSON.parse(document.getElementById('guide-catalog').textContent),all=catalog.articles,topics=catalog.topics,byId=new Map(all.map(a=>[a.id,a])),size=5;
  const $=id=>document.getElementById(id),reader=$('guide-reader'),list=$('guide-question-list'),status=$('guide-load-status');
